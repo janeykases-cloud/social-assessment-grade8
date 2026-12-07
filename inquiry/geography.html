@@ -1,0 +1,1238 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#113841">
+  <meta name="description" content="八年級地理 L02-1、L02-2。讀圖探索東北亞的自然環境、文化、經濟與挑戰，再完成 25 題學後檢核。">
+  <title>山海之間｜東北亞探究自學</title>
+  <style>
+:root {
+  color-scheme: light;
+  --paper: #f2f6f2;
+  --white: #fff;
+  --ink: #17313a;
+  --muted: #50636a;
+  --deep: #113841;
+  --line: #dce3df;
+  --green: #196053;
+  --mint: #e5f2e9;
+  --gold: #efd893;
+  --shadow: 0 16px 45px #233e4710;
+  font: 17px/1.68 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+main { min-height: 64vh; }
+a { color: inherit; text-underline-offset: .22em; }
+button, textarea { font: inherit; }
+:focus-visible { outline: 3px solid #226e9e; outline-offset: 4px; }
+[hidden] { display: none !important; }
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+h1, h2, h3 { line-height: 1.29; margin: 0; text-wrap: balance; }
+h2 { font-size: 1.34rem; }
+h3 { font-size: 1.08rem; }
+figure { margin: 0; }
+.wrap { margin-inline: auto; width: min(1190px, calc(100% - 3.5rem)); }
+.skip-link { position: absolute; z-index: 3; top: .5rem; left: .5rem; transform: translateY(-180%); background: #fff; padding: .45rem 1rem; }
+.skip-link:focus { transform: none; }
+.topbar { border-bottom: 1px solid #cfd9d3; background: #fafaf6; }
+.top-inner { display: flex; align-items: center; gap: 1.2rem; min-height: 70px; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; font-weight: 760; letter-spacing: .06em; white-space: nowrap; }
+.brand-mark { background: var(--deep); color: var(--gold); border-radius: 8px; width: 2rem; height: 2rem; display: grid; place-items: center; font-family: "Songti TC", "PMingLiU", serif; font-weight: 700; }
+.course-label { color: var(--muted); font-size: .88rem; }
+.top-link { margin-left: auto; font-size: .89rem; font-weight: 700; padding: .42rem .78rem; border: 1px solid #becbc5; border-radius: 8px; text-decoration: none; white-space: nowrap; }
+.top-link span { font-size: .83rem; color: var(--green); margin-left: .25rem; }
+.hero { isolation: isolate; position: relative; display: grid; grid-template-columns: 1.02fr 1fr; overflow: hidden; border-radius: 22px; margin-top: 1.8rem; background: var(--deep); color: #fff; }
+.hero-copy { position: relative; z-index: 1; padding: clamp(1.4rem, 4.1vw, 3.3rem); padding-right: 1.1rem; align-self: center; }
+.hero-kicker { font-size: .91rem; letter-spacing: .16em; color: #f5dfa8; font-weight: 700; margin-bottom: .65rem; }
+.hero h1 { font-family: "Songti TC", "Noto Serif TC", "PMingLiU", serif; font-size: clamp(2.1rem, 4.55vw, 4.15rem); letter-spacing: .035em; line-height: 1.09; }
+.hero h1 span { display: block; margin-top: .45rem; }
+.hero-copy .desc { color: #dce9e7; max-width: 22em; margin-block: 1.05rem 1.32rem; }
+.hero-visual { position: relative; min-height: 350px; }
+.hero-visual img { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 56% 50%; filter: saturate(.85); }
+.hero-visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #113841 0%, #11384133 34%, transparent 68%), linear-gradient(0deg,#113841df 0%, transparent 44%); }
+.hero-visual figcaption { position: absolute; z-index: 1; right: .9rem; bottom: .65rem; background: #113841d9; color: #f3f4ef; padding: .22rem .52rem; border-radius: 5px; font-size: .75rem; }
+.button { display: inline-flex; gap: .4rem; align-items: center; justify-content: center; border: 1px solid transparent; border-radius: 9px; text-decoration: none; min-height: 44px; padding: .53rem .95rem; font-weight: 730; background: var(--deep); color: #fff; cursor: pointer; }
+.button:hover { background: #24525b; }
+.button.light { background: var(--gold); color: #172e35; }
+.button.light:hover { background: #fae8b0; }
+.button.outline { background: #fff; border-color: #b6c9c0; color: var(--deep); }
+.button.outline:hover, .top-link:hover { background: var(--mint); }
+.button:disabled { opacity: .5; cursor: default; }
+.route-head { display: flex; justify-content: space-between; align-items: end; gap: .8rem; margin: 1.65rem 0 .85rem; }
+.route-head p { margin: 0; color: var(--muted); font-size: .88rem; }
+.route { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .9rem; }
+.route li { display: flex; min-width: 0; }
+.route-card { display: flex; flex-direction: column; width: 100%; min-height: 173px; background: #fff; padding: 1rem; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 13px; text-decoration: none; }
+a.route-card:hover { border-color: var(--green); box-shadow: var(--shadow); }
+.route-card .status { margin-top: auto; font-size: .84rem; font-weight: 700; color: var(--green); padding-top: .6rem; }
+.route-card[aria-disabled="true"] { background: #fdfdfa; }
+.route-card[aria-disabled="true"] .status { color: var(--muted); }
+.route-index { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--tint); color: var(--deep); font-size: .88rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.route-card h3 { margin: .65rem 0 .32rem; }
+.route-card p { font-size: .87rem; color: var(--muted); margin: 0; }
+.band { display: flex; align-items: center; justify-content: space-between; gap: .8rem; background: var(--mint); border-radius: 12px; padding: .9rem 1rem; margin-block: 1rem; }
+.band p { margin-top: .2rem; color: var(--muted); font-size: .88rem; }
+.footer { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: .35rem 1.5rem; margin-top: 2rem; border-top: 1px solid #d1dcd5; padding: .9rem 0 1.4rem; color: var(--muted); font-size: .79rem; }
+.layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 1.2rem; align-items: start; margin-top: 1.55rem; }
+.sidebar { display: grid; gap: .34rem; position: sticky; top: 1rem; padding: .9rem; border: 1px solid var(--line); background: #fff; border-radius: 13px; }
+.sidebar > p { margin: 0; font-size: .82rem; color: var(--muted); }
+.sidebar a, .sidebar .blocked { display: flex; align-items: center; gap: .5rem; padding: .4rem .45rem; border-radius: 6px; text-decoration: none; font-size: .87rem; }
+.sidebar a:hover, .sidebar a[aria-current] { background: var(--mint); }
+.sidebar a[aria-current] { color: var(--green); font-weight: 760; }
+.sidebar .blocked { color: var(--muted); }
+.sidebar .number { flex: none; font-size: .82rem; width: 1.48rem; height: 1.48rem; border-radius: 50%; display: grid; place-items: center; background: #eff2ed; }
+progress { width: 100%; height: .52rem; appearance: none; border: 0; border-radius: 100px; background: #e4ede7; overflow: hidden; }
+progress::-webkit-progress-bar { background: #e4ede7; }
+progress::-webkit-progress-value { background: var(--green); }
+progress::-moz-progress-bar { background: var(--green); }
+.stack > * + * { margin-top: 1rem; }
+.lesson-head { background: var(--deep); padding: clamp(1.05rem, 3vw, 1.75rem); color: #fff; border-radius: 15px; }
+.lesson-head .kicker { color: var(--gold); font-size: .87rem; font-weight: 700; margin-bottom: .48rem; }
+.lesson-head h1 { font-size: clamp(1.7rem, 4vw, 2.7rem); margin-bottom: .55rem; }
+.lesson-head p:last-child { color: #dbe9e5; }
+.panel { border: 1px solid var(--line); border-radius: 14px; background: #fff; padding: clamp(1rem, 2.8vw, 1.45rem); }
+.panel h2 { margin-bottom: .52rem; }
+.panel h3 { margin-bottom: .36rem; }
+.muted, .source { color: var(--muted); }
+.source { font-size: .82rem; margin-top: .66rem; }
+.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: .7rem; }
+.fact { background: #f3f6f2; padding: .75rem .9rem; border-left: 3px solid #91b9aa; border-radius: 7px; }
+.fact p { font-size: .94rem; }
+.switcher { display: flex; flex-wrap: wrap; gap: .43rem; margin: .75rem 0 .6rem; }
+.switcher button { border: 1px solid #bdcfc6; border-radius: 7px; background: #fff; color: var(--ink); padding: .36rem .68rem; cursor: pointer; font-size: .89rem; min-height: 44px; }
+.switcher button:hover, .switcher button[aria-pressed="true"] { background: var(--mint); border-color: #488275; color: #174d40; }
+.switcher button[aria-pressed="true"] { font-weight: 750; }
+.reading { padding: .72rem .9rem; border-radius: 8px; min-height: 6rem; background: #f2f6f2; }
+.reading p { margin-bottom: .48rem; }
+.reading p:last-child { margin-bottom: 0; }
+.notes { border-left: 4px solid #c09747; background: #fbf5e4; padding: .68rem .85rem; border-radius: 7px; margin-top: .75rem; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: .52rem .64rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+thead th { background: #eaf2ee; }
+tbody th { min-width: 5.1em; }
+tbody tr:last-child > * { border-bottom: 0; }
+details { padding: .54rem .72rem; border: 1px solid var(--line); border-radius: 7px; margin-top: .49rem; }
+summary { cursor: pointer; font-weight: 700; }
+details > p { margin: .43rem 0 0; }
+textarea { display: block; width: 100%; min-height: 95px; padding: .72rem; border: 1px solid #a6bdb3; color: var(--ink); background: #fcfdfb; border-radius: 8px; margin-top: .32rem; resize: vertical; }
+.actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; align-items: center; margin-top: .9rem; }
+fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
+legend { padding: 0; margin-bottom: .72rem; font-weight: 750; font-size: 1.17rem; }
+.options { display: grid; gap: .47rem; }
+.option { display: flex; align-items: flex-start; gap: .62rem; padding: .56rem .7rem; min-height: 44px; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
+.option:has(input:checked) { border-color: #39796b; background: #eff7f0; }
+.option input { margin: .32em 0 0; accent-color: var(--green); width: 1rem; height: 1rem; flex: none; }
+.option:has(input:disabled) { cursor: default; }
+.option.correct { border-color: #3d8a67; background: #edf8ef; }
+.option.incorrect { border-color: #af6553; background: #fff1eb; }
+.feedback { margin-top: .7rem; border-radius: 8px; padding: .65rem .83rem; background: #f1f5ef; }
+.feedback:empty { display: none; }
+.feedback.good { background: #e6f4e9; }
+.feedback.try { background: #fff1e9; }
+.feedback strong { display: block; margin-bottom: .21rem; }
+.quiz-meta { display: flex; align-items: baseline; justify-content: space-between; gap: .65rem; margin-bottom: .3rem; }
+.quiz-meta strong { font-variant-numeric: tabular-nums; }
+.quiz-progress { margin-bottom: .85rem; }
+.score { display: inline-flex; gap: .4rem; font-size: clamp(2rem, 6vw, 3.6rem); align-items: baseline; line-height: 1; font-variant-numeric: tabular-nums; }
+.score small { font-size: .94rem; }
+.result-bars { margin: .8rem 0 0; padding: 0; list-style: none; display: grid; gap: .55rem; }
+.result-bars li div { display: flex; justify-content: space-between; align-items: center; gap: .45rem; }
+.quiz-review p { margin: .42rem 0 0; }
+@media (max-width: 910px) {
+  .wrap { width: min(1190px, calc(100% - 2rem)); }
+  .layout { grid-template-columns: 175px minmax(0, 1fr); gap: .8rem; }
+  .route { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  :root { font-size: 16px; }
+  .wrap { width: calc(100% - 1.2rem); }
+  .top-inner { gap: .55rem; min-height: 56px; }
+  .top-link { padding: .34rem .42rem; }
+  .top-link span { display: none; }
+  .course-label { font-size: .79rem; }
+  .hero { margin-top: .9rem; grid-template-columns: 1fr; }
+  .hero-copy { padding: 1.2rem 1.15rem; }
+  .hero-visual { min-height: 172px; }
+  .hero-visual::after { background: linear-gradient(180deg,#113841 0%, transparent 42%), linear-gradient(0deg,#113841bd 0%, transparent 42%); }
+  .route { gap: .53rem; }
+  .route-card { min-height: 145px; padding: .68rem; }
+  .route-head { margin-top: 1.15rem; }
+  .band { align-items: flex-start; flex-direction: column; }
+  .layout { grid-template-columns: minmax(0, 1fr); margin-top: .75rem; }
+  .sidebar { position: static; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .34rem; padding: .56rem; }
+  .sidebar > p, .sidebar > progress, .sidebar > .home-link { grid-column: 1/-1; }
+  .sidebar a:not(.home-link), .sidebar .blocked { padding: .2rem; align-items: center; flex-direction: column; text-align: center; gap: .12rem; line-height: 1.34; }
+  .sidebar > .quiz-nav { grid-column: 1/-1; flex-direction: row !important; }
+  th, td { padding: .38rem; }
+  tbody th { min-width: 3.8em; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+.route-thinking { margin: .65rem 0 0; color: var(--muted); font-size: .91rem; }
+.atlas-figure { margin-top: .6rem; margin-bottom: .55rem; }
+.atlas-figure img { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; border: 1px solid var(--line); border-radius: 8px; background: #f6faf8; }
+.media-split { display: grid; grid-template-columns: minmax(145px, 35%) minmax(0, 1fr); gap: .9rem; align-items: start; }
+.media-row figure { display: flex; flex-direction: column; align-items: center; }
+.media-row img { max-height: 265px; }
+.geo-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; padding: 0; margin: .75rem 0 .6rem; list-style: none; }
+.geo-flow li { padding: .55rem .7rem; background: #edf5ef; border-top: 3px solid #6b9c88; border-radius: 5px; text-align: center; }
+.reading + label { display: block; margin-top: .72rem; }
+@media (max-width: 420px) {
+  .course-label { display: none; }
+  .media-split { grid-template-columns: 1fr; }
+  .media-split img { max-width: 260px; }
+  .geo-flow { grid-template-columns: 1fr; }
+}
+.atlas-scroll.expanded { overflow: auto; }
+.atlas-scroll.expanded img { width: auto; min-width: 760px; max-width: none; }
+.figure-button { margin-top: .35rem; border: 1px solid #abc4b9; border-radius: 7px; background: #fff; color: var(--green); min-height: 44px; padding: .3rem .65rem; cursor: pointer; }
+.figure-button:hover { background: var(--mint); }
+
+:root { --paper: #eff4f2; --deep: #113747; --gold: #f2d394; }
+main:focus, legend:focus { outline: none; }
+.brand-mark { background: #123b4b; }
+.hero { grid-template-columns: .95fr 1.15fr; border-radius: 19px; }
+.hero-copy .desc { max-width: 26em; }
+.hero-visual.atlas-cover { min-height: 395px; display: grid; align-items: stretch; }
+.atlas-cover::after { background: linear-gradient(90deg, var(--deep) 0%, #11374719 36%, transparent 60%); pointer-events: none; }
+.cover-map { position: relative; height: 100%; min-height: 295px; overflow: hidden; }
+.cover-map svg { display: block; width: 100%; height: 100%; min-height: 295px; }
+.cover-label { position: absolute; z-index: 2; border-radius: 100px; padding: .18rem .65rem; border: 1px solid #f7d380; color: #ffedc3; background: #173b4b; font-size: .81rem; font-weight: 750; letter-spacing: .06em; white-space: nowrap; }
+.cover-peninsula { left: 25%; top: 41%; }
+.cover-japan { left: 66%; top: 28%; }
+.route-stage { color: var(--green); font-size: .78rem; font-weight: 800; letter-spacing: .11em; }
+.route-card h3 { margin-top: .25rem; }
+.route-card { min-height: 150px; }
+.teacher-guide { background: #fff; padding: .8rem 1rem; margin-block: 1rem; }
+.teacher-guide p, .teacher-guide .table-wrap { margin-top: .8rem; }
+.caption, caption { text-align: left; font-weight: 740; color: var(--deep); padding: .5rem 0 .55rem; }
+.map-plate { position: relative; margin-block: .5rem .75rem; overflow: hidden; border-radius: 11px; background: #123a49; }
+.map-plate svg { display: block; width: 100%; }
+.coastline { fill: #5e8d82; stroke: #b6d8bb; stroke-width: 1.1; stroke-linejoin: round; fill-rule: evenodd; }
+.graticule path { stroke: #e1f4e5; stroke-opacity: .26; fill: none; stroke-dasharray: 4 6; }
+.graticule text { fill: #d1e6e4; opacity: .86; font-size: 17px; font-weight: 600; }
+.map-labels { fill: #e7f2ec; font-size: 22px; font-weight: 650; paint-order: stroke; stroke: #1a4350; stroke-width: 3; }
+.compass path { stroke: #f4dc9a; stroke-width: 2.5; fill: #f4dc9a; }
+.compass text, .snow-wind text { fill: #f4dc9a; font-size: 22px; font-weight: 750; }
+.snow-wind path { fill: none; stroke: #f4dc9a; stroke-width: 3; stroke-dasharray: 9 6; }
+.snow-wind path + path { stroke-dasharray: none; }
+.trade-route path { fill: none; stroke: #e9c783; stroke-width: 3; stroke-dasharray: 7 7; }
+.trade-route text { font-size: 20px; fill: #fff1c5; }
+.map-prompt { margin-bottom: .45rem; }
+.map-pin { position: absolute; left: var(--x); top: var(--y); transform: translate(-50%, -50%);
+  width: 32px; height: 32px; display: grid; place-items: center; padding: 0;
+  color: #133b47; background: #f5e8ba; border: 2px solid #133b47; border-radius: 50%;
+  font-size: .78rem; font-weight: 850; cursor: pointer; box-shadow: 0 0 0 2px #fff4d695; }
+.map-pin.mountain { background: #f5d8ad; }
+.map-pin.plain { background: #e3f0d0; }
+.map-pin[aria-pressed="true"] { color: #fff; background: #953d22; z-index: 1; }
+.map-pin:focus-visible { z-index: 2; outline-color: #fff1b4; }
+.map-pin.map-number { cursor: default; }
+.pin-legend { display: flex; flex-wrap: wrap; gap: .32rem; margin-bottom: .55rem; }
+.pin-legend button, .static-legend span { background: #f3f7f5; border: 1px solid #cdded7; border-radius: 7px; color: var(--deep); padding: .28rem .5rem; font-size: .83rem; font-weight: 660; }
+.pin-legend button { min-height: 42px; cursor: pointer; }
+.pin-legend button[aria-pressed="true"] { background: #e2efe8; border-color: #28685c; }
+.pin-legend button span { color: #305f56; }
+.map-reading { min-height: 0; }
+.map-reading p { margin: .25rem 0 0; }
+.inquiry-panel { border-top: 4px solid #51877a; }
+.thinking-grid { display: grid; grid-template-columns: repeat(var(--steps), minmax(0, 1fr)); gap: .55rem; padding: 0; list-style: none; margin: .65rem 0 .8rem; }
+.thinking-cell { padding: .54rem; background: #ecf4ef; border: 1px solid #cadfd5; border-radius: 9px; position: relative; }
+.thinking-cell + .thinking-cell::before { content: "→"; position: absolute; left: -.74rem; top: .48rem; color: #196053; font-weight: 850; background: #fff; }
+.thinking-cell label, .tour-field label { display: block; font-weight: 720; margin-bottom: .27rem; }
+.inquiry-panel select { display: block; width: 100%; max-width: 100%; min-height: 45px; border: 1px solid #9bb8ad; border-radius: 6px; background: #fff; color: var(--ink); font: inherit; font-size: .9rem; padding: .25rem .45rem; }
+.cell-feedback { display: block; font-size: .82rem; padding-top: .12rem; }
+.cell-feedback[data-state="try"] { color: #843d29; }
+.cell-feedback[data-state="good"] { color: #1e684f; }
+.inquiry-panel .feedback:not(:empty) { margin-bottom: .65rem; }
+.comparison-table[data-row="0"] tbody tr:nth-child(1),
+.comparison-table[data-row="1"] tbody tr:nth-child(2),
+.comparison-table[data-row="2"] tbody tr:nth-child(3) { background: #edf7ed; }
+.comparison-table th, .comparison-table td { min-width: 6.2rem; }
+.night-row { display: grid; gap: .8rem; grid-template-columns: minmax(140px, 31%) 1fr; align-items: center; margin-bottom: .8rem; }
+.night-evidence img { display: block; width: min(100%, 300px); height: auto; border-radius: 9px; }
+.quiz-evidence .night-evidence img { max-width: 220px; }
+.evidence-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; margin-block: .65rem .4rem; }
+.evidence-columns > div { border-top: 3px solid #659183; background: #edf5ef; padding: .47rem .55rem; border-radius: 6px; }
+.evidence-columns p, .verification-note { font-size: .86rem; }
+.verification-note { margin: 0 0 .5rem; color: var(--muted); }
+.evidence-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(6rem, 17%); align-items: center; gap: .25rem .6rem; border-bottom: 1px solid var(--line); padding: .55rem 0; }
+.evidence-card .cell-feedback { grid-column: 1 / -1; }
+.evidence-card:last-of-type { margin-bottom: .6rem; }
+.tour-field { margin-block: .63rem; }
+.tour-field label { font-weight: 450; }
+.feedback ul { margin: .35rem 0 0; padding-left: 1.4rem; }
+.quiz-evidence { border: 1px solid var(--line); padding: .8rem; border-radius: 9px; margin-bottom: .8rem; }
+.quiz-evidence .map-plate { max-width: 520px; }
+.quiz-meta .source { margin: 0; }
+@media (max-width: 830px) {
+  .thinking-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .thinking-cell:nth-child(odd)::before { display: none; }
+}
+@media (max-width: 640px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-visual.atlas-cover, .cover-map, .cover-map svg { height: 235px; min-height: 0; }
+  .atlas-cover::after { background: linear-gradient(180deg, var(--deep) 0%, transparent 27%); }
+  .map-pin { width: 23px; height: 23px; font-size: .68rem; }
+  .map-plate { margin-block: .4rem .55rem; }
+}
+@media (max-width: 430px) {
+  .thinking-grid { grid-template-columns: 1fr; }
+  .thinking-cell + .thinking-cell::before { display: block; content: "↓"; top: -.81rem; left: auto; right: .45rem; padding: 0 .2rem; }
+  .night-row { grid-template-columns: 1fr; }
+  .night-row img { max-width: 220px; }
+}
+
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="topbar">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">地</span><span>東北亞探究</span></a>
+      <span class="course-label">八年級地理 <span aria-hidden="true">·</span> L02-1、L02-2</span>
+      <a class="top-link" href="#quiz">學後檢核 <span>25 題</span></a>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1"></main>
+  <footer class="wrap footer">
+    <span>教材｜L02-1 東北亞的自然環境與文化（第 54–63 頁）・L02-2 東北亞的經濟發展與挑戰（第 64–75 頁）</span>
+    <span>進度儲存在此瀏覽器。</span>
+  </footer>
+  <noscript>請啟用 JavaScript 以使用自學活動與測驗。</noscript>
+<script>
+"use strict";
+
+const stations = [
+  {title:"同在東北亞，冬天為何不同？",short:"位置・地形・氣候",stage:"投入",concept:"位置與空間分布",summary:"定位日本群島與朝鮮半島，從地形和氣候圖解讀差異。",color:"#388084",tint:"#e2f2f0"},
+  {title:"人們怎麼把自然條件變成生活方法？",short:"農業・生活文化",stage:"聚焦",concept:"環境與調適",summary:"比較梯田、漁業、泡菜與溫突，找出人們回應環境的做法。",color:"#688553",tint:"#eaf1e2"},
+  {title:"港灣、資源和政策如何影響經濟？",short:"產業・區域比較",stage:"組織",concept:"區位與產業發展",summary:"比較日本、南韓、北韓的產業路徑，練習以圖判讀。",color:"#6286a4",tint:"#e6eff7"},
+  {title:"產業遇到挑戰，地方可以怎麼選？",short:"挑戰・地方遷移",stage:"遷移",concept:"變遷與取捨",summary:"分析高齡化、產業集中與文化觀光，再設計宜蘭小旅行。",color:"#ac7956",tint:"#f7ecdf"}
+];
+
+const lessonViews = {
+  land: [
+    ["日本群島","四大島由北向南是北海道、本州、四國、九州。山地廣，人口多集中在沿海平原，例如東京所在的關東平原。","位在環太平洋火山地震帶，板塊交會使地震和火山活動頻繁；部分海底地震可能引發海嘯，地熱也提供溫泉資源。"],
+    ["朝鮮半島","半島向南伸入海中，西臨黃海，東側與日本群島隔海。半島地勢整體北高南低，北部有高原，太白山脈偏東，西南沿海有較多平原。","地圖上可以用北部蓋馬高原和南部金堤一帶作對照。平原有利耕作與聚居；城市位置也受交通等其他條件影響。"]
+  ],
+  weather: [
+    ["海陸位置","圖上由西向東比較天津、首爾、仙台：年降水量依序是 605、1,233、1,380 毫米，年溫差依序是 30.3、28.3、23.8°C。","在這組資料中，越接近海洋影響較大的地區，年降水量越多、年溫差越小。日本四面環海，黑潮也影響沿岸氣候。"],
+    ["緯度與地勢","日本南北跨距長，北海道緯度高，冬季較冷、較長；較低緯的九州相對暖溼。","半島北部冬季較寒長，同時受到較高緯度與較高地勢的影響。半島南部較暖溼。"],
+    ["季風與迎風坡","冬季西北季風越過日本海補充水氣，遇山抬升，冬季容易在部分迎風山區下雪。","立山的雪牆可用「冬季風向 → 經過海洋 → 迎風抬升」來解釋。日本夏秋也可能受颱風影響。"]
+  ],
+  adaptations: [
+    ["溫泉與地方觀光","日本位於板塊交會帶，火山及地熱活動為不少地方提供溫泉資源。","把溫泉發展成日常休閒或旅遊活動，還需要交通、設施與地方經營。"],
+    ["梯田與集約農業","日本平地有限，部分丘陵坡地修築梯田；集約農業在有限土地上投入較多勞力、設備或技術，提高產量或品質。","以課本的日本丸山千枚田與臺灣貢寮為例，維護良好的水梯田除了種稻，也能蓄水、減緩逕流並保存農業文化。"],
+    ["漁業與魚料理","日本四面環海，鄰近西北太平洋漁場，曲折海岸與寒暖流交會等條件有利漁業。","居民把漁獲加工、運銷與入菜，環境資源因此和市場、餐桌文化連在一起。"],
+    ["泡菜與溫突","朝鮮半島冬季寒冷，新鮮蔬菜來源較受季節限制。人們利用發酵保存蔬菜，泡菜成為共同的飲食傳統。","溫突把爐灶熱量傳到地板下，使室內暖和。泡菜回應食物保存，溫突回應保暖，分別解決不同的生活需求。"],
+    ["文化交流","日本、朝鮮半島、臺灣可見部分共同的文化影響，如日韓傳統建築的飛簷、斗栱等特徵。","交流也會產生地方特色。例如日本把外來的歐姆蛋做法與米飯結合成蛋包飯。可從歷史交流解釋這類做法。"]
+  ],
+  economy: [
+    ["日本｜進口原料、出口產品","礦產與能源多需進口，臨海的工業區可利用港口進出貨物。日本以技術勞工和研發生產汽車、電子儀器、電玩等產品。","在高工資與勞力不足下，部分勞力密集生產移往海外，日本國內加強研發、自動化與科技照護，也有臺日合作的熊本晶圓廠案例。"],
+    ["南韓｜從加工出口到高科技","戰後曾運用相對低廉的勞力發展加工出口，後來發展電子、汽車與高科技；大型財閥在產業規模化與拓展市場上有影響。","韓劇、音樂可帶動時裝、彩妝和拍攝地觀光。少數大型企業若占很重要的位置，其中一家公司遇到危機時，影響可能擴大。"],
+    ["北韓｜有礦產，貿易仍受限制","煤、鐵資源提供重工業發展條件。政府投入大量資源發展國防工業，而民生工業優先性較低。","國際制裁與貿易受限也影響發展；仍有與中國的邊境貿易。比較時記得把原料、政策與外部貿易環境放在一起。"]
+  ],
+  challenges: [
+    ["日本｜人口老化","課本圖示 1950 年老年人口占 5%，2024 年升至 29%；幼年人口比例由 35% 降至 11%。這些數字是課本的兩個時間點。","照護需求會增加，產業也須因應人力短缺。自動設備可分擔部分工作，遠距看診和外骨骼輔具則是回應照護需求的例子。"],
+    ["南韓｜產業集中與居住負擔","大型企業有規模優勢，也可能使就業或供應鏈較依賴少數企業。南北長期對峙也帶來區域不確定性。","課本的首爾半地下屋案例提醒我們：地形、住宅政策、快速都市化與租金負擔會交互影響居住選擇。遇豪雨時，低樓層還可能面臨淹水。"],
+    ["臺灣・日本・南韓｜文化往來","日本動漫和南韓影視音樂能結合觀光、周邊與地方商業。臺灣也可主動介紹自己的文化，例如京都文化祭以日文說明臺灣媽祖信仰。","想評估交流有沒有帶給地方長久效益，可以看旅客如何到達、誰提供導覽和商品、收益是否留在社區。"]
+  ]
+};
+
+const checkpoints = [
+  ["讀表比較天津、首爾、仙台。從年降水量與年溫差的變化，哪個解釋最合理？",
+   ["由西向東海拔一定逐步升高。","由西向東，海洋影響大致增強。","三地的緯度差異足以解釋全部變化。","三地同屬溫帶季風氣候，所以數據應該相同。"],1,
+   "先用數據確定變化方向，再連回位置。島嶼一側受海洋調節較明顯，這組比較呈現降水較多、年溫差較小。"],
+  ["朝鮮半島北部冬季寒長、平地較少。關於耕作和生活，哪項解釋最完整？",
+   ["北部生長季較長，因而較能複作。","南北都有泡菜文化，可以判定兩地耕作條件相同。","北部耕作季較短；泡菜則是回應冬季蔬菜供應的長期做法，南北都有這項傳統。","北部礦產較多，因此冬天可以在戶外種植更多蔬菜。"],2,
+   "耕作季反映緯度與地勢；泡菜文化還和食物保存技術及共同的生活歷史有關。"],
+  ["北韓有煤、鐵，南韓的礦產較少。為什麼兩地仍走向不同的經濟發展？",
+   ["需要把資源、政策選擇與進出口條件一起比較。","礦產多的一方一定比較富裕。","因為同在半島，兩地的經濟條件應相同。","夜間影像的亮度可以直接算出兩地的所得差。"],0,
+   "北韓的礦產有助重工業，但政策與貿易限制影響經濟；南韓則從加工出口逐步發展高科技。"],
+  ["宜蘭一個有梯田的社區希望增加收入，也想維護田埂與耕作。哪個方案最能同時照顧兩個目標？",
+   ["將梯田全部鋪成遊覽車停車場。","只在假日開放不限人數的遊客進田拍照。","把全部經費投入廣告，等觀光人數增加再討論復耕。","由農家帶領小團導覽與季節農事體驗，把部分費用用於維護梯田。"],3,
+   "小團體驗讓農家提供服務並增加收入，也能把部分收益回到農地保養。方案同時考慮觀光和環境維護。"]
+];
+
+const quiz = [
+  [0,"從地圖由北向南巡覽日本四大島，哪個順序正確？",
+   ["本州、北海道、四國、九州","北海道、九州、四國、本州","北海道、本州、四國、九州","本州、四國、北海道、九州"],2,
+   "北海道在最北，往南是本州、四國和九州。用地圖的方位確認順序。","L02-1 第 56–57 頁"],
+  [0,"兩學生想解釋日本地震、火山活動較頻繁，最應查閱哪一份資料？",
+   ["板塊邊界與火山地震帶分布圖","年降水量分布圖","主要工業區分布圖","農業人口統計圖"],0,
+   "日本位於環太平洋火山地震帶，板塊交會的位置可解釋地震與火山活動。","L02-1 第 56–57 頁"],
+  [0,"依地圖上的金堤平原、蓋馬高原與太白山脈，若要找較利大面積耕作的平原，優先查看哪裡？",
+   ["半島北部的蓋馬高原","半島東側的太白山脈山區","半島北側的長白山高處","半島西南沿海"],3,
+   "半島北高南低，太白山脈偏東。西南沿海較多平原，較利耕作與聚居。","L02-1 第 56–57 頁"],
+  [0,"根據表格，哪句正確描述天津、首爾、仙台的年溫差？",
+   ["三地年溫差越向東越大。","三地年溫差由天津到仙台逐步縮小。","首爾的年溫差比天津、仙台都小。","仙台年均溫最低，所以年溫差也最大。"],1,
+   "30.3 大於 28.3，28.3 大於 23.8。年溫差與年均溫是不同的指標。","L02-1 第 59 頁圖 2-1-10"],
+  [0,"日本一個山區冬季經常積雪。圖示冬季風先跨過日本海再迎面吹向山坡，哪個因果最合適？",
+   ["冬季風經海面補充水氣，迎風坡抬升冷卻，容易下雪。","夏季風由太平洋來，造成當年冬天直接降雪。","海拔降低使氣溫下降，因此谷地一定比山腰雪多。","年溫差較大就會下雪，迎風位置不影響。"],0,
+   "讀圖要連結季節、風向、水氣和地形。冬季風跨海後到迎風坡抬升，有利降雪。","L02-1 第 58–59 頁"],
+  [0,"北海道與九州都屬日本群島，北海道冬季通常較冷、較長。哪一項最能解釋這個南北差異？",
+   ["兩地四面環海，所以冬溫沒有差異。","北海道離赤道較近，冬季陽光較弱。","北海道緯度較高，冬季日照與太陽高度條件較不利於升溫。","九州位在半島北部高原，海洋調節較強。"],2,
+   "北海道在較高緯度，九州較低緯，這有助解釋兩地冬季差異。","L02-1 第 58 頁"],
+  [1,"某村平地少，居民修築梯田，使用灌溉設備和細緻管理提高稻米品質。最貼近這個案例的概念是什麼？",
+   ["粗放牧業","都市服務業","港口轉運","集約農業"],3,
+   "有限土地上增加管理、技術或設備投入，提高品質或單位面積產出，是集約農業思考。","L02-1 第 60、63 頁"],
+  [1,"下列哪組最能連起日本的自然條件和漁產加工？",
+   ["山多 → 耕地增加 → 漁業擴大","環海、鄰近漁場 → 漁獲可供應市場 → 發展加工與魚料理","煤鐵豐富 → 冶煉增加 → 形成近海漁場","冬季積雪 → 新鮮漁獲無法流通 → 魚料理必然消失"],1,
+   "環海、寒暖流交會等提供漁業條件，人們再以捕撈、加工與運銷發展產業和料理。","L02-1 第 60 頁"],
+  [1,"比較朝鮮半島南北，哪一組條件較能解釋南部一般較有利耕作、可有較多收穫次數？",
+   ["緯度較低、平原較廣，暖季條件較有利。","緯度較高、冬季較長，平原較少。","地勢普遍較高，因此農作物生長更快。","南北飲食相近，因此耕作季一定相同。"],0,
+   "較低緯和較廣平原有利南部耕作。北部仍須同時考慮技術與糧食貿易條件。","L02-1 第 61 頁"],
+  [1,"泡菜與溫突都能看出人們回應冬季環境的方式。它們分別解決哪一種問題？",
+   ["增加冬季作物產量；減少住宅淹水","改善室內取暖；延長蔬菜保存","延長蔬菜保存；讓室內地板供暖","節省漁船燃料；減少農田缺水"],2,
+   "泡菜用發酵保存蔬菜，溫突把熱量傳到地板下。兩者各自回應冬季的不同需要。","L02-1 第 61 頁"],
+  [1,"日本蛋包飯將外來的歐姆蛋料理與米飯結合。這個例子最能說明什麼？",
+   ["緯度決定每個地方的料理做法。","原有的飲食必須先消失，才會接觸外來文化。","只有本地食材才能形成地方文化。","人們會調整外來元素，使它成為在地飲食的一部分。"],3,
+   "這是文化傳入後在地化的例子。影響生活文化的因素也包括人與地方之間的往來。","L02-1 第 60、62 頁"],
+  [1,"社區想保留坡地水梯田以減緩豪雨時的逕流，哪個做法直接利用了梯田的功能？",
+   ["拆除田埂，讓雨水迅速沿坡流下。","維護各層田埂與蓄水構造，分段暫留雨水。","用水泥封住所有田面，加速排到同一出口。","關閉梯田所有排水孔，在任何雨勢下都不管理水位。"],1,
+   "維護良好的水梯田可分層滯蓄雨水、減緩地表逕流。仍須依現地條件管理水位和田埂。","L02-1 第 63 頁"],
+  [2,"日本工業區多分布在沿海，哪個理由最能同時說明進口與出口？",
+   ["港口讓原料能源海運進口，也便於製成品運往海外。","沿海地區普遍擁有足夠礦產，所以不需進口。","沿海氣溫較低，因此汽車需要在碼頭組裝。","只有靠海才能雇用技術勞工。"],0,
+   "日本多仰賴進口能源與原料。海運能降低大量貨物進出成本，使部分工業在港口附近聚集。","L02-2 第 65–66 頁"],
+  [2,"一間日本企業把部分需要大量人力的組裝移到海外，在國內保留研發。什麼情況最能解釋這樣的分工？",
+   ["國內勞力充足、工資下降，研發也沒有需求。","公司希望停止所有跨國貿易與合作。","國內工資較高且缺工，企業用跨地區分工並維持技術優勢。","原料與產品都必須在同一國完成才能獲利。"],2,
+   "高工資及勞力不足讓部分企業調整生產地點，國內仍可專注高技術與高附加價值工作。","L02-2 第 67 頁"],
+  [2,"北韓有煤、鐵等重工業資源，民生工業和貿易卻受到限制。哪一項分析最完整？",
+   ["以礦藏多寡即可預測人民收入。","只看地圖上是否有港灣，就能推算全部貿易。","夜間較暗，因此可以確定沒有任何工業。","礦產提供原料，國防優先的政策與國際貿易限制也影響發展。"],3,
+   "具備資源只是條件之一。政策的資源配置與市場、貿易限制會改變實際成果。","L02-2 第 70 頁"],
+  [2,"南韓以加工出口起步，後來發展電子零件、汽車等產品。這反映了哪種轉變？",
+   ["從高科技逐步退回以耕作為主。","由運用較低成本的勞動力，進一步投入技術與研發。","以煤鐵進口取代加工與出口。","由文化觀光完全取代實體商品出口。"],1,
+   "加工出口是早期路徑；電子和汽車等發展顯示技術投入和產業升級。","L02-2 第 71–72 頁"],
+  [2,"一家大企業接單減少，許多供應商與員工也受到影響。這個情境最適合解釋哪個區域經濟議題？",
+   ["港灣是否潮差過大","寒暖流交會使魚群聚集","產業集中於少數大型企業，企業危機可能擴散","文化交流使料理在地化"],2,
+   "當就業與供應鏈依賴少數企業，這些企業的變動較可能牽動其他廠商和勞工。","L02-2 第 71–72 頁"],
+  [2,"觀察朝鮮半島的夜間影像。哪句有效區分影像觀察與原因解釋？",
+   ["可觀察夜間燈光分布差異；要解釋原因，可再查用電、人口與產業資料。","較亮的一方每個人的收入都一定較高。","可直接用數出亮點的方式計算各國 GDP。","較暗的區域都沒有居民或工業活動。"],0,
+   "影像提供亮度與分布的線索。所得、用電、人口和活動原因須用相關資料交叉查證。","L02-2 第 70 頁圖 2-2-15"],
+  [2,"同學從課本看到臺灣企業和日本企業合作，在熊本設晶圓廠。這個例子最能說明什麼？",
+   ["只要臨海，所有產業都會採相同分工。","跨國合作只發生在文化和觀光。","研發與製造一定全由同一國負責。","臺灣與日本可藉企業合作連結科技製造與供應鏈。"],3,
+   "設廠合作是跨地區產業連結的一個實例，可用來討論技術、供應與市場如何合作。","L02-2 第 67 頁圖 2-2-6"],
+  [3,"依課本日本人口組成圖，老年人口比例從 1950 年的 5% 增至 2024 年的 29%。哪一個方案最直接對應人口結構變化帶來的照護需求？",
+   ["只增加港口能停靠的貨輪數。","發展照護輔具與遠距服務，並支援照護人力。","全面停止人力密集產業的國際合作。","增加動漫授權，取代照護服務。"],1,
+   "人口老化常帶動照護需求。輔具、遠距服務與人力支援可改善照護能力。","L02-2 第 67 頁"],
+  [3,"遊客看韓劇後去拍攝地，還購買當地品牌商品。哪些產業串連最明顯？",
+   ["影視內容、地方觀光與商品行銷","發電、養殖與冶鐵","造船、地下住宅與灌溉","汽車運輸、礦產開採與製鋼"],0,
+   "影視能增加拍攝地知名度，也可連動商品與地方消費，形成新的文化產業價值。","L02-2 第 68、71 頁"],
+  [3,"首爾有居民選擇租金較低的半地下屋。哪組資料最能同時分析「為何入住」與「豪雨有何風險」？",
+   ["國際遊客來源與航空票價","社區夜間光點與各地電影票房","住戶所得和租金負擔、住屋高程與歷次淹水紀錄","產業出口總額與主要港口船班"],2,
+   "租金與所得說明負擔能力；高程和淹水紀錄補足環境風險的證據。","L02-2 第 73 頁"],
+  [3,"臺灣團隊在京都文化祭放上日文說明，介紹臺灣媽祖信仰。這個例子的重點是什麼？",
+   ["互動的兩地最後會形成完全相同的宗教習俗。","跨地文化往來只靠外國文化傳進臺灣。","只要觀光客增加，就能推定在地收益平均分配。","臺灣也能主動把地方文化帶到海外，用說明與體驗促進理解。"],3,
+   "文化交流可以雙向進行。日文介紹讓不同語言的參與者接觸臺灣地方文化。","L02-2 第 74–75 頁"],
+  [3,"宜蘭社區想用農事與地方故事吸引旅客，也希望收益留在地方。哪個方案最符合這兩個目標？",
+   ["讓外地公司複製相同活動，居民只提供場地。","由在地農家與店家共同規畫小團體驗、提供導覽，並公開收益分配。","設全區通用拍照牆，以拍照人數當作唯一指標。","把主要費用全用於遠地廣告，不蒐集社區意見。"],1,
+   "在地農家和店家負責內容與服務，收益分配可被清楚檢查，兩個目標都有具體做法。","生活遷移｜第 4 站"],
+  [3,"若想檢核地方小旅行是否可持續，哪組資料最適合一起使用？",
+   ["社群貼文數與單日最大排隊人數","主持人的知名度與宣傳海報數量","在地店家收入變化、居民意見、活動後環境巡查紀錄","合作廠商的數量與活動前的天氣預報"],2,
+   "營收、居民回饋和環境紀錄能分別檢核經濟效益、社區接受度與環境負擔。","生活遷移｜第 4 站"]
+];
+
+</script>
+<script>
+const coastline = "M186.5,508.3L162.5,508.3L160.6,496.0L173.9,474.3L192.0,457.6L202.3,464.2L198.4,477.5ZM489.0,261.9L491.9,269.5L479.2,282.9L469.9,275.8L458.3,280.9L452.3,293.8L437.6,287.5L437.8,277.1L450.3,263.9L463.1,266.4L472.4,257.1ZM632.3,195.8L623.8,213.4L627.7,224.5L615.9,240.0L587.0,250.4L547.3,251.8L515.1,277.0L499.9,268.5L499.0,252.0L459.7,256.9L432.9,267.3L406.5,267.7L429.4,284.0L414.3,321.5L399.7,330.8L388.8,322.3L394.3,302.3L380.0,295.9L370.8,280.8L392.2,273.9L404.1,260.1L426.8,248.6L443.4,233.5L488.3,226.9L512.5,231.5L536.2,192.2L551.2,202.7L584.4,180.6L597.2,172.0L611.4,145.0L607.6,120.2L617.1,106.2L641.1,102.1L653.5,132.8L652.8,150.7L631.9,173.0ZM698.6,40.4L714.5,45.1L730.5,35.7L735.5,60.5L701.9,66.6L682.2,88.5L646.6,73.4L634.3,97.6L609.2,97.9L606.1,75.9L617.3,58.9L641.4,57.7L648.0,27.1L654.7,9.9L681.2,32.9ZM658.1,0.0L657.5,0.7L657.3,0.0ZM0.0,508.3L0.0,0.0L561.9,0.0L539.3,18.9L508.8,44.4L494.3,57.5L464.1,70.5L449.9,70.8L435.7,60.0L405.4,76.2L401.8,83.5L393.2,82.2L383.4,89.7L376.7,97.2L377.5,113.1L365.9,118.0L361.8,121.9L353.3,128.4L338.3,132.0L328.5,138.0L327.7,147.5L325.1,150.0L334.1,153.6L346.9,163.3L366.4,189.3L372.0,203.7L372.2,229.1L363.7,241.3L343.2,245.5L325.1,254.7L304.8,256.6L302.3,244.5L306.4,228.0L296.5,205.0L313.2,201.2L297.7,182.3L286.8,178.1L284.0,182.3L277.4,184.1L276.6,180.0L270.8,177.9L264.7,174.4L270.9,164.7L276.2,162.1L274.2,158.0L279.9,146.1L278.5,142.5L265.3,140.1L254.6,134.2L223.0,140.6L206.4,150.9L182.0,157.0L194.0,146.7L189.3,138.1L207.2,123.3L195.3,111.7L175.6,119.5L150.1,134.9L136.1,149.1L114.0,150.2L102.4,160.5L114.3,175.4L132.8,179.1L133.6,189.0L151.5,195.4L176.8,179.7L196.9,188.3L211.5,188.9L215.2,200.4L183.2,206.6L172.6,218.5L150.6,229.6L139.0,245.1L163.3,257.2L172.2,279.0L186.0,299.2L201.3,316.2L201.0,332.6L186.8,338.7L192.2,350.4L205.5,357.3L202.0,375.3L196.3,392.8L183.6,394.8L167.1,418.7L148.8,447.7L127.8,474.1L96.8,494.5L73.4,508.3Z";
+
+const atlasLayers = {
+  land: {
+    label: "地形與位置", prompt: "找出半島、群島與兩地的平原。平地分布和聚落位置可能有什麼關係？",
+    points: [
+      ["北海道", 142.5, 43.4, "日本四大島最北，緯度較高，冬季較寒長。","mountain"],
+      ["關東平原", 139.4, 36.0, "在本州東部。平原、港口與交通等條件共同支持東京一帶的聚落發展。","plain"],
+      ["四國", 133.6, 33.7, "在本州南方，隔瀨戶內海與本州相望。","island"],
+      ["九州", 130.5, 31.8, "位於四國西南側，和北海道相比，氣候相對暖溼。","island"],
+      ["蓋馬高原", 128.2, 41.1, "朝鮮半島北部地勢較高，較高緯度與地勢使冬季更寒冷。","mountain"],
+      ["太白山脈", 128.8, 37.3, "山脈偏半島東側，西南沿海有較廣的平原。","mountain"],
+      ["金堤平原", 126.85, 35.8, "位在朝鮮半島西南部，較平坦、適合耕作。","plain"]
+    ]
+  },
+  climate: {
+    label: "季風與氣候", prompt: "依序點天津、首爾與仙台，比較年降水量與年溫差。再沿著藍線找日本冬季的水氣來源。",
+    points: [
+      ["天津", 117.2, 39.1, "年降水量 605 mm，年溫差 30.3°C。三地中較靠大陸側。"],
+      ["首爾", 127.0, 37.57, "年降水量 1,233 mm，年溫差 28.3°C。位於朝鮮半島西側。"],
+      ["仙台", 140.87, 38.27, "年降水量 1,380 mm，年溫差 23.8°C。這組資料中居海洋影響較強的一側。"],
+      ["立山", 137.62, 36.58, "冬季風越過日本海取得水氣，遇山地抬升並冷卻。在低溫條件下容易降雪。"]
+    ]
+  },
+  trade: {
+    label: "港口與產業", prompt: "比較港口、邊境貿易與科技設廠三種空間連結，看看產業需要哪些不同的條件。",
+    points: [
+      ["橫濱港", 139.65, 35.45, "東京灣的港口，能支援原料與能源進口、汽車等製成品出口。"],
+      ["釜山港", 129.04, 35.1, "位於朝鮮半島東南部，港灣有利船舶停靠與貨運，也可連結腹地的產業。"],
+      ["熊本", 130.72, 32.8, "臺日企業在九州熊本設晶圓廠，呈現技術與製造合作。"],
+      ["新義州", 124.39, 40.10, "位於鴨綠江畔，面向中國丹東。即使整體貿易受限，北韓仍有邊境貿易。"],
+      ["清津", 129.8, 41.8, "北韓的煉鋼工業據點。礦產可提供原料，政策與進出口條件同樣影響成果。"],
+      ["宜蘭", 121.75, 24.76, "臺灣東北部。回到生活任務，試著讓海外訪客透過農事與解說理解在地文化。"]
+    ]
+  }
+};
+
+const atlasState = { land: 0, climate: 0, trade: 0 };
+// Project the Natural Earth coastline and map markers with the same bounds.
+const xy = (lon, lat) => [(lon - 113) * 22.6, (46 - lat) * 22.1];
+const point = (lon, lat) => xy(lon, lat).join(" ");
+let figureCount = 0;
+
+function atlasDrawing(layer) {
+  const meridians = [120, 130, 140].map(lon => {
+    const [x] = xy(lon, 0);
+    return `<path d="M${x} 0V508"/><text x="${x + 5}" y="497">${lon}°E</text>`;
+  }).join("");
+  const parallels = [25, 30, 35, 40, 45].map(lat => {
+    const [,y] = xy(0, lat);
+    return `<path d="M0 ${y}H757"/><text x="10" y="${y - 5}">${lat}°N</text>`;
+  }).join("");
+  const labels = [
+    ["亞洲大陸", 117.3, 42.7], ["黃海", 122.2, 35.1], ["日本海", 134.1, 40.8],
+    ["太平洋", 143.5, 28.4], ["臺灣", 121.1, 24.0], ["本州", 138.2, 37.9]
+  ].map(([label, lon, lat]) => {
+    const [x, y] = xy(lon, lat);
+    return `<text x="${x}" y="${y}">${label}</text>`;
+  }).join("");
+  const snow = layer === "climate" ? `<g class="snow-wind">
+    <path d="M${point(129.3,43.3)} Q${point(132.0,40.3)} ${point(137.2,37.1)}"/>
+    <path d="M${point(133.8,39.35)} l-10 -1 m10 1 l-3 -9"/>
+    <text x="330" y="78">冬季西北季風</text></g>` : "";
+  const routes = layer === "trade" ? `<g class="trade-route">
+    <path d="M${point(139.65,35.45)} Q${point(145.2,30.6)} ${point(146.45,24.1)}"/>
+    <path d="M${point(129.04,35.1)} Q${point(134.5,24.9)} ${point(146.45,24.1)}"/>
+    <text x="490" y="441">海運連結示意</text></g>` : "";
+  const mapId = "atlas-sea-" + (++figureCount);
+  return `<svg viewBox="0 0 757 508" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="${mapId}" x2="1" y2="1"><stop stop-color="#133e50"/><stop offset="100%" stop-color="#0b2b3e"/></linearGradient></defs>
+    <rect width="757" height="508" fill="url(#${mapId})"/>
+    <path class="coastline" d="${coastline}"/><g class="graticule">${meridians}${parallels}</g>
+    <g class="map-labels">${labels}</g><g class="compass"><path d="M716 92V56l-7 12h14l-7-12"/><text x="716" y="46" text-anchor="middle">北</text></g>
+    ${snow}${routes}</svg>`;
+}
+
+function heroAtlas() {
+  return `<figure class="hero-visual atlas-cover">
+    <div class="cover-map">${atlasDrawing("cover")}
+      <span class="cover-label cover-peninsula">朝鮮半島</span>
+      <span class="cover-label cover-japan">日本群島</span>
+    </div><figcaption>東北亞區位圖 · 底圖 Natural Earth</figcaption></figure>`;
+}
+
+function atlasBody(layer) {
+  const config = atlasLayers[layer];
+  const selected = atlasState[layer];
+  const [label, , , detail] = config.points[selected];
+  const pins = config.points.map(([name, lon, lat, , terrain], i) => {
+    const [x, y] = xy(lon, lat);
+    return `<button type="button" class="map-pin ${terrain ?? ""}" style="--x:${x / 757 * 100}%;--y:${y / 508 * 100}%" data-pin="${i}" aria-label="${name}" aria-pressed="${i === selected}"><span>${i + 1}</span></button>`;
+  }).join("");
+  return `<p class="map-prompt">${config.prompt}</p>
+    <div class="map-plate">${atlasDrawing(layer)}${pins}</div>
+    <div class="pin-legend" role="group" aria-label="地圖地點">
+      ${config.points.map(([name], i) => `<button type="button" data-pin="${i}" aria-pressed="${i === selected}"><span>${i + 1}</span> ${name}</button>`).join("")}
+    </div>
+    <div class="reading map-reading" role="status"><strong>${label}</strong><p>${detail}</p></div>`;
+}
+
+function interactiveAtlas(layer) {
+  const options = Object.entries(atlasLayers).map(([id, item]) => `<button type="button" data-layer="${id}" aria-pressed="${id === layer}">${item.label}</button>`).join("");
+  return `<div class="interactive-atlas" data-atlas="${layer}">
+    <div class="switcher" role="group" aria-label="地圖圖層">${options}</div>
+    <div class="atlas-body">${atlasBody(layer)}</div>
+    <p class="source">底圖 Natural Earth 1:110m · 標記與路線為教學示意</p>
+  </div>`;
+}
+
+function atlasSnapshot(layer) {
+  const points = atlasLayers[layer].points;
+  return `<figure><div class="map-plate">${atlasDrawing(layer)}
+    ${points.map(([, lon, lat], i) => {
+      const [x, y] = xy(lon, lat);
+      return `<span class="map-pin map-number" aria-hidden="true" style="--x:${x / 757 * 100}%;--y:${y / 508 * 100}%">${i + 1}</span>`;
+    }).join("")}
+    </div><figcaption class="pin-legend static-legend">
+    ${points.map(([name], i) => `<span>${i + 1}. ${name}</span>`).join("")}
+    </figcaption></figure>`;
+}
+
+function selectAtlasPoint(atlas, index) {
+  const layer = atlas.dataset.atlas;
+  const [label, , , detail] = atlasLayers[layer].points[index];
+  atlasState[layer] = index;
+  for (const pin of atlas.querySelectorAll("[data-pin]")) {
+    pin.setAttribute("aria-pressed", String(Number(pin.dataset.pin) === index));
+  }
+  const card = atlas.querySelector(".map-reading");
+  card.querySelector("strong").textContent = label;
+  card.querySelector("p").textContent = detail;
+}
+
+const climateRows = [["天津", "605", "30.3"], ["首爾", "1,233", "28.3"], ["仙台", "1,380", "23.8"]];
+
+function evidenceTable(caption, columns, rows) {
+  return `<div class="table-wrap"><table><caption>${caption}</caption>
+    <thead><tr>${columns.map(value => `<th scope="col">${value}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map(([name, ...values]) => `<tr><th scope="row">${name}</th>${values.map(value => `<td>${value}</td>`).join("")}</tr>`).join("")}</tbody>
+  </table></div>`;
+}
+
+function climateEvidence() {
+  return evidenceTable("由西向東比較三地氣候", ["城市", "年降水量（mm）", "年溫差（°C）"], climateRows);
+}
+
+const ages = [["1950 年", "35%", "60%", "5%"], ["2024 年", "11%", "60%", "29%"]];
+
+function ageEvidence() {
+  return evidenceTable("課本的日本人口組成圖節錄", ["年份", "幼年人口", "壯年人口", "老年人口"], ages);
+}
+
+</script>
+<script>
+"use strict";
+
+const diagrams = {
+  snow: {
+    title: "因果圖｜為什麼立山會積雪？",
+    intro: "沿著地圖的冬季風路徑，替每個方框選出符合的位置或過程。",
+    boxes: [
+      ["起點", ["夏季東南季風", "冬季西北季風", "河谷白天的暖氣流"], 1, "先從季節與風向找起。"],
+      ["水氣來源", ["經過日本海後獲得水氣", "沿岸城市讓風變暖", "高緯度自動增加水氣"], 0, "找風向路徑跨過的海域。"],
+      ["遇到山地", ["背風坡氣流下沉", "低地吸收了全部水氣", "濕空氣遇迎風坡抬升冷卻"], 2, "想像風迎面吹向山坡時，空氣往哪裡移動？"],
+      ["看到的現象", ["在低溫條件下容易降雪、累積", "只要年溫差大就有大量降雪", "夏天的降雨直接變成雪牆"], 0, "同時需要水氣和低溫。"]
+    ],
+    takeaway: "海洋供應水氣，山地讓氣流抬升冷卻，冬季低溫有利降雪。用多個條件一起解釋，才能說清楚雪牆如何形成。"
+  },
+  terrace: {
+    title: "因果圖｜從坡地到水梯田",
+    intro: "先分辨自然條件與人的行動，再找這項行動可能帶來的影響。",
+    boxes: [
+      ["地方條件", ["廣大平原可直接整地", "坡地多，可用的平地有限", "地震後所有山坡都變平"], 1, "回想日本群島整體的地形特色。"],
+      ["生活需求", ["在有限的土地上耕作", "增加港口停泊空間", "把稻作季節完全移到冬季"], 0, "條件和要解決的問題必須互相對應。"],
+      ["人們的選擇", ["移除田埂，讓水快速流下", "把坡地變成單一斜面", "修築階梯狀田面，維護田埂與灌溉"], 2, "哪種做法能創造可耕作、可蓄水的田面？"],
+      ["可能的影響", ["不需維護也不會淹水", "能利用坡地種稻，分層暫留部分雨水", "所有山區農業都改用梯田"], 1, "說出一項生產效益，再找一項環境效益。"]
+    ],
+    takeaway: "梯田提供耕作空間。田埂與排水維護得當時，也能分層暫蓄雨水，減緩部分地表逕流。"
+  },
+  port: {
+    title: "流程圖｜一輛車怎麼從工廠走到海外？",
+    intro: "把日本臨海工業的進料、生產、出貨依順序排進方框。",
+    boxes: [
+      ["取得原料", ["原料已在消費市場組裝完成", "由港口海運進口部分原料與能源", "先出口汽車，再找生產原料"], 1, "日本不少能源與原料需要從海外取得。"],
+      ["生產與加值", ["把原料運到工業區，結合技術與勞力生產", "將進口原料原封不動運回產地", "把港口停泊空間改成零售市場"], 0, "指出哪一步讓原料轉成產品。"],
+      ["產品行銷", ["成品集中在工廠，等待原料進口", "只在工廠附近販售，避免跨境", "利用海運把製成品送往海外市場"], 2, "回想橫濱港的汽車出口案例。"]
+    ],
+    takeaway: "港口讓原料進得來、產品出得去。技術、勞力、交通與市場等條件，也影響工業如何分布。"
+  }
+};
+
+function organizer(name) {
+  const diagram = diagrams[name];
+  const saved = data.organizers[name] ?? [];
+  return `<section class="panel inquiry-panel">
+    <h2>${diagram.title}</h2><p>${diagram.intro}</p>
+    <form data-organizer="${name}">
+      <ol class="thinking-grid" style="--steps:${diagram.boxes.length}">
+        ${diagram.boxes.map(([label, options], i) => `<li class="thinking-cell">
+          <label for="${name}-${i}">${label}</label>
+          <select id="${name}-${i}" required><option value="">請選一張卡</option>
+            ${options.map((option, j) => `<option value="${j}" ${saved[i] === j ? "selected" : ""}>${option}</option>`).join("")}
+          </select>
+          <small class="cell-feedback" aria-live="polite"></small>
+        </li>`).join("")}
+      </ol>
+      <div class="feedback" role="status" tabindex="-1"></div>
+      <button type="submit" class="button outline">核對思考圖</button>
+    </form>
+  </section>`;
+}
+
+function checkOrganizer(form) {
+  const { boxes, takeaway } = diagrams[form.dataset.organizer];
+  const selections = Array.from(form.querySelectorAll("select"), select => select.value === "" ? null : Number(select.value));
+  let correct = 0;
+  form.querySelectorAll(".cell-feedback").forEach((label, i) => {
+    const matches = selections[i] === boxes[i][2];
+    label.textContent = matches ? "連結合理" : boxes[i][3];
+    label.dataset.state = matches ? "good" : "try";
+    if (matches) correct += 1;
+  });
+  const feedback = form.querySelector(".feedback");
+  feedback.className = correct === boxes.length ? "feedback good" : "feedback try";
+  feedback.textContent = correct === boxes.length ? takeaway : `已接對 ${correct}／${boxes.length} 個方框。看各欄提示後再試一次。`;
+  feedback.focus();
+}
+
+const comparison = {
+  rows: [
+    ["自然資源與區位", ["沿海多港口，部分能源與原料須進口", "礦產相對少，可利用臨海港口與運輸", "煤與鐵較豐富，可提供重工業原料"]],
+    ["產業做法", ["結合技術與研發，出口汽車、電子等產品", "加工出口起步，後投入科技與影視等產業", "投入重工業與國防工業，民生工業相對受限"]],
+    ["發展與挑戰", ["高工資和高齡化帶來轉型與照護需求", "大型企業可擴張規模，供應鏈也可能過度依賴", "貿易限制影響進出口，仍有與中國的邊境貿易"]]
+  ]
+};
+
+function comparativeEvidence() {
+  return evidenceTable("日本、南韓、北韓的經濟路徑", ["面向", "日本", "南韓", "北韓"], comparison.rows.map(([label, cells]) => [label, ...cells]));
+}
+
+function compareActivity() {
+  return `<section class="panel inquiry-panel">
+    <h2>交叉比對表｜為什麼三地的產業不同？</h2>
+    <p>橫向比較三地的同一種條件，再直向追蹤同一地如何發展。點選面向，在表中標出要比較的證據。</p>
+    <div class="switcher comparison-tabs" role="group" aria-label="標出比較面向">
+      ${comparison.rows.map(([name], index) => `<button type="button" data-comparison="${index}" aria-pressed="${index === 0}">${name}</button>`).join("")}
+    </div>
+    <div class="comparison-table" data-row="0">${comparativeEvidence()}</div>
+    <details><summary>橫向比一比</summary><p>日本和南韓部分原料須由海外取得，兩地能靠臨海區位以及技術、勞力發展出口產業。北韓的煤鐵供應是另一種優勢，但不同的政策選擇及貿易條件帶來不同結果。</p></details>
+    <details><summary>直向連一連</summary><p>以南韓為例，從早期加工出口到科技和文化產業，技術投入與政策扶植是重要條件。大型企業可能同時帶來規模優勢和產業集中的風險。</p></details>
+  </section>`;
+}
+
+const sortCards = [
+  ["影像上半島南部有較多密集的亮點。", 0, "這是可以直接從影像指出的分布。"],
+  ["亮區可能與都市人口密集及夜間活動有關。", 1, "這是一種解釋，仍需要其他資料。"],
+  ["查閱南北韓的人口分布圖與用電統計。", 2, "這兩種資料可拿來檢驗解釋。"]
+];
+
+function sortEvidence() {
+  return `<section class="panel inquiry-panel">
+    <h2>證據 T 圖｜夜間亮點能告訴我們什麼？</h2>
+    <div class="night-row">${nightEvidence()}<p>看看影像上哪些地方較亮。把敘述分到「觀察」或「推論」，再指出哪一項可以用來查證。</p></div>
+    <form data-sort>
+      <div class="evidence-columns">
+        ${[["觀察", "影像上可直接看到"], ["推論", "對現象可能的解釋"]].map(([name, definition]) => `<div><h3>${name}</h3><p>${definition}</p></div>`).join("")}
+      </div>
+      <p class="verification-note">想確認推論是否合理，再找另一份資料來查證。</p>
+      ${sortCards.map(([statement], i) => `<div class="evidence-card"><label for="sort-${i}">${statement}</label>
+        <select id="sort-${i}" required><option value="">請分類</option>
+          ${["觀察", "推論", "查證資料"].map((label, j) => `<option value="${j}" ${data.sort[i] === j ? "selected" : ""}>${label}</option>`).join("")}
+        </select><small class="cell-feedback" aria-live="polite"></small></div>`).join("")}
+      <div class="feedback" role="status" tabindex="-1"></div><button type="submit" class="button outline">核對分類</button>
+    </form><p class="source">資料依據 · L02-2 第 70 頁圖 2-2-15</p>
+  </section>`;
+}
+
+function checkSort(form) {
+  let total = 0;
+  for (const [i, [, answer, explanation]] of sortCards.entries()) {
+    const output = form.querySelectorAll(".cell-feedback")[i];
+    const correct = data.sort[i] === answer;
+    if (correct) total += 1;
+    output.dataset.state = correct ? "good" : "try";
+    output.textContent = correct ? `分類正確。${explanation}` : explanation;
+  }
+  const feedback = form.querySelector(".feedback");
+  feedback.className = total === sortCards.length ? "feedback good" : "feedback try";
+  feedback.textContent = total === sortCards.length ? "亮度可用來觀察夜間燈光分布。要解釋產業或收入差異，還需要相對應的資料。" : "先問自己：這句話是眼睛可以直接看到的，還是用來說明或查證原因的？";
+  feedback.focus();
+}
+
+const tour = [
+  ["主張", "我會設計什麼活動？誰來帶領？", "例如：由在地農家帶領小團走讀，雨天改成食農教室。"],
+  ["證據", "我用到哪一項東北亞案例，以及哪一項宜蘭情境資料？", "例如：日本的梯田認養案例。情境中的社區有農家、梯田，步道雨天易滑。"],
+  ["推理", "為什麼這項做法能幫助社區？我要怎麼評估效果？", "例如：讓收益回到農家，記錄田埂損壞情形，並蒐集居民意見。"]
+];
+
+function lifeTask() {
+  return `<section class="panel inquiry-panel">
+    <h2>主張・證據・推理｜幫宜蘭社區設計半日走讀</h2>
+    <div class="reading"><p>假設宜蘭一個社區有水梯田、擅長種稻的農家與一段雨天易滑的步道。社區想接待臺灣與東北亞的旅客，增加農家收入，也希望維持耕作與生活品質。</p>
+    <p>可參考日本的梯田認養、南韓以影視連結地方觀光，或臺灣在京都以日文介紹媽祖文化的案例。</p></div>
+    <form data-tour>
+      ${tour.map(([label, prompt, hint], i) => `<div class="tour-field">
+        <label for="tour-${i}"><strong>${label}</strong>　${prompt}</label>
+        <textarea id="tour-${i}" data-tour-field="${i}" maxlength="360" required placeholder="${hint}">${escapeHtml(data.tour[i] ?? "")}</textarea></div>`).join("")}
+      <div class="feedback" role="status" tabindex="-1"></div>
+      <button type="submit" class="button outline">儲存並自我檢核</button>
+    </form>
+    <details><summary>參考一個做法</summary><p>農家帶領分時小團認識水梯田，提供日／中雙語圖卡，雨天改為室內米食體驗。部分費用用於田埂維護。活動後記錄農家收入、田埂情形與居民回饋，再決定是否調整團次。</p></details>
+  </section>`;
+}
+
+const skillBands = ["位置與概念", "證據判讀", "因果與區域比較", "生活應用與評估"];
+const quizSkills = [0,1,0,1,2,2,0,2,2,0,2,3,2,2,2,2,2,1,0,3,2,1,3,3,3];
+
+function quizMaterial(index) {
+  switch (index) {
+    case 0:
+    case 2: return atlasSnapshot("land");
+    case 3: return climateEvidence();
+    case 4: return atlasSnapshot("climate");
+    case 14:
+    case 15: return comparativeEvidence();
+    case 17: return nightEvidence();
+    case 19: return ageEvidence();
+    case 24: return evidenceTable("社區希望兼顧的三個面向", ["面向", "目標"], [
+      ["經濟", "農家與在地店家能受惠"], ["生活", "居民能接受活動造成的改變"], ["環境", "活動後田埂和步道維持良好"]
+    ]);
+    default: return "";
+  }
+}
+
+</script>
+<script>
+"use strict";
+
+const storageKey = "northeast-asia-inquiry-l02-v2";
+const root = document.querySelector("main");
+const optionLetters = ["A", "B", "C", "D"];
+let data = readProgress();
+let submittedQuestion = null;
+
+function readProgress() {
+  const empty = { completed: [], answers: [], organizers: {}, sort: [], tour: [] };
+  try {
+    const stored = JSON.parse(localStorage.getItem(storageKey));
+    if (!stored || typeof stored !== "object") return empty;
+    const completed = Array.isArray(stored.completed) ? stored.completed.slice(0, stations.length) : [];
+    const firstGap = completed.findIndex((item, i) => item !== i);
+    if (firstGap >= 0) completed.length = firstGap;
+    const answers = Array.isArray(stored.answers)
+      ? stored.answers.slice(0, quiz.length).filter(item => Number.isInteger(item) && item >= 0 && item < 4)
+      : [];
+    const organizers = Object.fromEntries(Object.entries(diagrams).map(([key, {boxes}]) => [
+      key, boxes.map(([, options], i) => selection(stored.organizers?.[key]?.[i], options.length))
+    ]));
+    const sort = sortCards.map((_, i) => selection(stored.sort?.[i], 3));
+    const tour = Array.from({length: 3}, (_, i) =>
+      typeof stored.tour?.[i] === "string" ? stored.tour[i].slice(0, 360) : "");
+    return { completed, answers, organizers, sort, tour };
+  } catch {
+    return empty;
+  }
+}
+
+function selection(value, count) {
+  return Number.isInteger(value) && value >= 0 && value < count ? value : null;
+}
+
+function saveProgress() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(data));
+  } catch {
+    // In restricted browsing contexts, progress stays available for the current page session.
+  }
+}
+
+function stationUrl(index) {
+  return `#station-${index + 1}`;
+}
+
+function escapeHtml(value) {
+  return value.replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]);
+}
+
+function quizLinkLabel() {
+  if (data.answers.length === quiz.length) return "查看檢核結果";
+  return data.answers.length > 0 ? "繼續 25 題檢核" : "開始 25 題檢核";
+}
+
+function nextStudyLink() {
+  return data.completed.length === stations.length
+    ? `<a class="button light" href="#quiz">${quizLinkLabel()}</a>`
+    : `<a class="button light" href="${stationUrl(data.completed.length)}">${data.completed.length ? `繼續第 ${data.completed.length + 1} 站` : "從第 1 站開始"}</a>`;
+}
+
+function showHome() {
+  const route = stations.map((station, i) => {
+    const finished = i < data.completed.length;
+    const unlocked = i <= data.completed.length;
+    const content = `<span class="route-stage">${station.stage}</span><h3>${station.short}</h3><p>${station.summary}</p>
+      <span class="status">${finished ? "已完成 · 可複習" : unlocked ? "可以開始" : "完成前一站後開放"}</span>`;
+    const style = `style="--accent:${station.color};--tint:${station.tint}"`;
+    const card = unlocked
+      ? `<a class="route-card" ${style} href="${stationUrl(i)}">${content}</a>`
+      : `<div class="route-card" ${style} aria-disabled="true">${content}</div>`;
+    return `<li>${card}</li>`;
+  }).join("");
+
+  return `
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="hero-kicker">八年級地理自學</p>
+        <h1 id="page-title">山海之間<span>讀懂東北亞</span></h1>
+        <p class="desc">同樣山多、臨海，日本、南韓與北韓為何走向不同的生活與產業？</p>
+        ${nextStudyLink()}
+      </div>
+      ${heroAtlas()}
+    </section>
+    <section aria-labelledby="route-title">
+      <div class="route-head"><h2 id="route-title">你的學習路線</h2><p>已完成 ${data.completed.length}／${stations.length} 站</p></div>
+      <ol class="route">${route}</ol><p class="route-thinking">從地圖和資料中找線索，解釋人們怎麼選，再用新情境檢驗自己的推論。</p>
+    </section>
+    <section class="band">
+      <div><h2>學後檢核 · 25 題</h2><p>完成四站後，練習讀圖表、比較地區與分析生活情境。每題作答後可看解析。</p></div>
+      ${data.completed.length === stations.length ? `<a class="button" href="#quiz">${quizLinkLabel()}</a>` : ""}
+    </section>
+    <details class="teacher-guide">
+      <summary>教師參考｜教材分析與 108 課綱對照</summary>
+      <p><strong>統整理解</strong>　自然環境提供機會與限制。居民還會運用技術、文化與政策作出選擇，所以相似的環境可能產生不同的發展結果。</p>
+      ${evidenceTable("兩課教材如何重組為四站", ["探究階段", "概念與文本", "學生的學習證據"], [
+        ["投入", "空間分布 · L02-1 第 54–59 頁 · 地 Bd-IV-1", "點選地圖並比較三地氣候，完成跨海季風因果圖。"],
+        ["聚焦", "人地互動 · L02-1 第 60–63 頁 · 地 Bd-IV-2", "用同一架構解釋梯田、泡菜、溫突與漁業，分辨地方條件和人的選擇。"],
+        ["組織", "區位、連結與發展 · L02-2 第 64–72 頁 · 地 Bd-IV-2、3", "完成港口流程圖、三地比較表與觀察推論分類。"],
+        ["遷移", "變遷與取捨 · L02-2 第 67–75 頁 · 地 Bd-IV-3、4", "引用文本和宜蘭情境的證據設計走讀，提出檢核成效的指標。"]
+      ])}
+      <p><strong>學習表現</strong>　地 1b-IV-1、地 1b-IV-2（解析與歸納人地互動），社 3b-IV-2、社 3b-IV-3（整理、判斷並運用圖文資料），社 1b-IV-1（把概念應用到生活）。</p>
+      <p><strong>評量</strong>　四站各有形成性練習。25 題學後檢核提供逐題解析、主題與能力表現、錯題回顧。宜蘭走讀是開放作答，使用自我檢核。</p>
+      <p><a href="https://stv.naer.edu.tw/data/course_outline/pta_18535_6408773_60398.pdf" target="_blank" rel="noopener">國教院｜十二年國教社會領域課綱</a></p>
+    </details>`;
+}
+
+function sidebar(active) {
+  const links = stations.map((station, i) => {
+    const number = i < data.completed.length ? '<span aria-label="已完成">✓</span>' : i + 1;
+    const content = `<span class="number">${number}</span><span>${station.short}</span>`;
+    return i <= data.completed.length
+      ? `<a href="${stationUrl(i)}"${i === active ? ' aria-current="step"' : ""}>${content}</a>`
+      : `<span class="blocked" title="完成前一站後開放">${content}</span>`;
+  }).join("");
+  return `<nav class="sidebar" aria-label="學習路線">
+    <a class="home-link" href="#home">自學首頁</a>
+    <p>學習進度 ${data.completed.length}／${stations.length} 站</p>
+    <progress value="${data.completed.length}" max="${stations.length}" aria-label="學習進度"></progress>
+    ${links}
+    <a class="quiz-nav" href="#quiz"${active === "quiz" ? ' aria-current="page"' : ""}>學後檢核 · 25 題</a>
+  </nav>`;
+}
+
+function layout(active, content) {
+  return `<div class="layout">${sidebar(active)}<div class="study stack">${content}</div></div>`;
+}
+
+function switches(key, prompt) {
+  const [first] = lessonViews[key];
+  return `<div class="switcher" role="group" aria-label="${prompt}">
+    ${lessonViews[key].map(([label], i) =>
+      `<button type="button" data-view="${key}" data-index="${i}" aria-controls="read-${key}" aria-pressed="${i === 0}">${label}</button>`
+    ).join("")}
+  </div>
+  <div class="reading" id="read-${key}" aria-live="polite">${reading(first)}</div>`;
+}
+
+function reading([, ...paragraphs]) {
+  return paragraphs.map(line => `<p>${line}</p>`).join("");
+}
+
+function nightEvidence() {
+  return `<figure class="night-evidence"><img src="data:image/jpeg;base64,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" width="300" height="309"
+    alt="朝鮮半島夜間衛星影像。北韓平壤有亮點，半島南部的亮點更加密集。">
+    <figcaption class="source">課本第 70 頁圖 2-2-15 節錄</figcaption></figure>`;
+}
+
+function showLessonContent(index) {
+  if (index === 0) return `
+    <section class="panel">
+      <h2>看地圖，找出半島與群島</h2>
+      <p>東北亞位在亞洲東北部，主要在中緯度。以朝鮮半島為起點，向東跨海找到日本群島。再比較兩地的平原與高地位置。</p>
+      ${interactiveAtlas("land")}
+      ${switches("land", "比較兩個地形區")}
+      <p class="source">教材 · L02-1 第 56–57 頁</p>
+    </section>
+    <section class="panel">
+      <h2>比較數值，再解釋差異</h2>
+      <p>年降水量是一年降水的總量。年溫差是最暖月和最冷月的平均氣溫之差。先讀表，說出三地由西向東的變化方向，再切換地圖上的「季風與氣候」找原因。</p>
+      ${climateEvidence()}
+      ${switches("weather", "解釋氣候的三種條件")}
+      <p class="source">教材 · L02-1 第 58–59 頁，圖 2-1-10</p>
+    </section>${organizer("snow")}`;
+
+  if (index === 1) return `
+    <section class="panel">
+      <h2>從兩地餐桌，追出環境與生活的關係</h2>
+      <p>看到魚料理和泡菜，先問當地容易取得什麼，以及人們需要解決什麼問題。再從溫泉、溫突、蛋包飯等例子找出其他線索。</p>
+      ${switches("adaptations", "生活調適案例")}
+      ${evidenceTable("同一種比較方法，讀懂不同案例", ["案例", "條件或來源", "人的回應"], [
+        ["日本魚料理", "環海、鄰近漁場", "加工、運銷並發展料理"],
+        ["朝鮮半島泡菜", "冬季寒冷，新鮮蔬菜供應較受限", "用發酵延長蔬菜保存"],
+        ["朝鮮半島溫突", "冬季室內需要保暖", "把爐灶的熱量傳到地板下"],
+        ["日本蛋包飯", "外來料理與本地飲食相遇", "把歐姆蛋與米飯做法結合"]
+      ])}
+      <p class="notes">半島北部冬季較寒長，南部暖季與平原條件通常較利耕作。南北都傳承泡菜文化，因為文化也會透過共同歷史與地方往來延續。</p>
+      <p class="source">教材 · L02-1 第 60–63 頁</p>
+    </section>${organizer("terrace")}`;
+
+  if (index === 2) return `
+    <section class="panel">
+      <h2>找港口、邊境與科技設廠的位置</h2>
+      <p>一輛出口汽車從哪裡出海？礦產較多的地方，為何仍可能面臨貿易限制？先在地圖上定位，再用區域比較表找解釋。</p>
+      ${interactiveAtlas("trade")}
+      ${switches("economy", "比較日本、南韓、北韓的經濟路徑")}
+      <p class="source">教材 · L02-2 第 65–72 頁</p>
+    </section>
+    ${organizer("port")}
+    ${compareActivity()}
+    ${sortEvidence()}`;
+
+  return `
+    <section class="panel">
+      <h2>發展帶來哪些新課題？</h2>
+      <p>先比較圖表的兩個時間點，再閱讀三個案例。找出各種做法回應了什麼需求，又需要考慮哪些人的處境。</p>
+      ${ageEvidence()}
+      ${switches("challenges", "發展挑戰與交流案例")}
+      <p class="source">教材 · L02-2 第 67–68、71–75 頁</p>
+    </section>${lifeTask()}`;
+}
+
+function optionsHtml(options, selected = null, correct = null) {
+  return options.map((label, i) => {
+    const answered = selected !== null;
+    const state = answered && i === correct ? " correct"
+      : answered && i === selected ? " incorrect" : "";
+    return `<label class="option${state}"><input type="radio" name="answer" value="${i}" required${i === selected ? " checked" : ""}${answered ? " disabled" : ""}>
+      <span><strong>${optionLetters[i]}.</strong> ${label}</span></label>`;
+  }).join("");
+}
+
+function showStation(index) {
+  const station = stations[index];
+  const [question, options] = checkpoints[index];
+  const finished = index < data.completed.length;
+  const next = index === stations.length - 1 ? "#quiz" : stationUrl(index + 1);
+  const nextLabel = index === stations.length - 1 ? "前往 25 題檢核" : `前往第 ${index + 2} 站`;
+  const lesson = `<header class="lesson-head">
+    <p class="kicker">第 ${index + 1} 站 · ${station.stage} · ${station.concept}</p>
+    <h1>${station.title}</h1><p>${station.summary}</p>
+  </header>
+  ${showLessonContent(index)}
+  <section class="panel">
+    <h2>過站練習</h2>
+    <form data-check="${index}">
+      <fieldset><legend>${question}</legend><div class="options">${optionsHtml(options)}</div></fieldset>
+      <div class="feedback" id="checkpoint-feedback" role="status" tabindex="-1"></div>
+      <div class="actions">
+        <button type="submit" class="button outline">核對答案</button>
+        ${finished ? `<a class="button" href="${next}">${nextLabel}</a>` :
+          `<button type="button" class="button" data-finish="${index}" disabled>完成本站並${nextLabel}</button>`}
+      </div>
+    </form>
+  </section>`;
+  return layout(index, lesson);
+}
+
+function showQuizLocked() {
+  return layout("quiz", `<header class="lesson-head"><p class="kicker">學後檢核</p><h1>完成四站，開啟 25 題</h1><p>接著完成第 ${data.completed.length + 1} 站，就能繼續下一步。</p></header>
+    <section class="panel"><a class="button" href="${stationUrl(data.completed.length)}">前往第 ${data.completed.length + 1} 站</a></section>`);
+}
+
+function showQuiz() {
+  if (data.completed.length < stations.length) return showQuizLocked();
+  if (data.answers.length === quiz.length && submittedQuestion === null) return showResults();
+  const index = submittedQuestion ?? data.answers.length;
+  const [, question, options, correct, explanation, source] = quiz[index];
+  const answered = submittedQuestion !== null;
+  const selected = answered ? data.answers[index] : null;
+  const material = quizMaterial(index);
+  const feedback = answered ? `<div class="feedback ${selected === correct ? "good" : "try"}" id="quiz-feedback" tabindex="-1">
+    <strong>${selected === correct ? "答對了！" : `答錯了。正確答案是 ${optionLetters[correct]}. ${options[correct]}`}</strong>
+    <p>${explanation}</p><p class="source">複習線索 · ${source}</p></div>` : "";
+
+  return layout("quiz", `<header class="lesson-head"><p class="kicker">四站學習完成</p><h1>學後檢核</h1><p>每題 4 分。選好並送出後，閱讀解析再進入下一題。</p></header>
+    <section class="panel">
+      <div class="quiz-meta"><strong>第 ${index + 1}／${quiz.length} 題</strong><span class="source">${skillBands[quizSkills[index]]}</span></div>
+      <progress class="quiz-progress" value="${data.answers.length}" max="${quiz.length}" aria-label="作答進度"></progress>
+      ${material ? `<div class="quiz-evidence"><h2>題目資料</h2>${material}</div>` : ""}
+      <form data-quiz="${index}">
+        <fieldset><legend id="quiz-question" tabindex="-1">${question}</legend><div class="options">${optionsHtml(options, selected, correct)}</div></fieldset>
+        ${feedback}
+        <div class="actions">${answered
+          ? `<button type="button" class="button" id="next-question">${index === quiz.length - 1 ? "看成績與複習提醒" : "下一題"}</button>`
+          : '<button type="submit" class="button">送出答案</button>'}
+        </div>
+      </form>
+    </section>`);
+}
+
+function showResults() {
+  const correctTotal = quiz.filter((item, i) => item[3] === data.answers[i]).length;
+  const categories = stations.map((station, n) => {
+    const items = quiz.map((item, i) => ({ item, i })).filter(({ item }) => item[0] === n);
+    const good = items.filter(({ item, i }) => item[3] === data.answers[i]).length;
+    return `<li><div><a href="${stationUrl(n)}">${station.short}</a><strong>${good}／${items.length}</strong></div>
+      <progress value="${good}" max="${items.length}" aria-label="${station.short}答對題數"></progress></li>`;
+  }).join("");
+  const abilities = skillBands.map((label, group) => {
+    const items = quizSkills.flatMap((skill, i) => skill === group ? [i] : []);
+    const correct = items.filter(i => quiz[i][3] === data.answers[i]).length;
+    return [label, String(items.length), String(correct)];
+  });
+  const corrections = quiz.map(([station, question, options, correct, explanation, source], i) => {
+    const picked = data.answers[i];
+    if (picked === correct) return "";
+    return `<details><summary>第 ${i + 1} 題 · ${question}</summary>
+      <p>你的答案：${optionLetters[picked]}. ${options[picked]}</p>
+      <p><strong>正確答案：${optionLetters[correct]}. ${options[correct]}</strong></p>
+      <p>${explanation}</p><p class="source">${source} · <a href="${stationUrl(station)}">回第 ${station + 1} 站複習</a></p></details>`;
+  }).join("");
+
+  return layout("quiz", `<header class="lesson-head"><p class="kicker">已作答 ${quiz.length} 題</p><h1>你的學習結果</h1>
+      <p class="score"><strong>${correctTotal * 4}</strong><small>分／100 分</small></p><p>答對 ${correctTotal}／${quiz.length} 題。</p></header>
+    <section class="panel"><h2>各主題答對題數</h2><p>點主題名稱可以回該站複習。</p><ul class="result-bars">${categories}</ul></section>
+    <section class="panel">${evidenceTable("各項能力表現", ["能力", "題數", "答對"], abilities)}</section>
+    <section class="panel quiz-review"><h2>錯題回顧</h2>
+      ${corrections || "<p>全部答對。試著用一張地圖和一個案例，向同學解釋東北亞的人們如何利用環境、發展產業。</p>"}
+      <div class="actions"><a class="button outline" href="#home">回到自學首頁</a><button class="button" type="button" id="restart-quiz">重新作答 25 題</button></div>
+    </section>`);
+}
+
+function render(focus = false) {
+  const hash = location.hash;
+  const match = hash.match(/^#station-([1-4])$/);
+  const index = match ? Number(match[1]) - 1 : null;
+  if (index !== null && index > data.completed.length) {
+    location.replace(stationUrl(data.completed.length));
+    return;
+  }
+  root.innerHTML = index !== null ? showStation(index) : hash === "#quiz" ? showQuiz() : showHome();
+  if (focus) {
+    window.scrollTo(0, 0);
+    root.focus({ preventScroll: true });
+  }
+}
+
+function focusOn(id) {
+  document.getElementById(id)?.focus();
+}
+
+root.addEventListener("click", event => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  const view = button.dataset.view;
+  if (view) {
+    const group = button.closest(".switcher");
+    group.querySelector('[aria-pressed="true"]').setAttribute("aria-pressed", "false");
+    button.setAttribute("aria-pressed", "true");
+    const index = Number(button.dataset.index);
+    document.getElementById(`read-${view}`).innerHTML = reading(lessonViews[view][index]);
+  }
+  const atlas = button.closest("[data-atlas]");
+  if (atlas && button.hasAttribute("data-layer")) {
+    const layer = button.dataset.layer;
+    atlas.dataset.atlas = layer;
+    for (const choice of atlas.querySelectorAll("[data-layer]")) {
+      choice.setAttribute("aria-pressed", String(choice === button));
+    }
+    atlas.querySelector(".atlas-body").innerHTML = atlasBody(layer);
+  }
+  if (atlas && button.hasAttribute("data-pin")) {
+    selectAtlasPoint(atlas, Number(button.dataset.pin));
+  }
+  if (button.hasAttribute("data-comparison")) {
+    const group = button.closest(".comparison-tabs");
+    for (const choice of group.querySelectorAll("button")) {
+      choice.setAttribute("aria-pressed", String(choice === button));
+    }
+    group.nextElementSibling.dataset.row = button.dataset.comparison;
+  }
+  if (button.hasAttribute("data-finish") && !button.disabled) {
+    const index = Number(button.dataset.finish);
+    if (index === data.completed.length) {
+      data.completed.push(index);
+      saveProgress();
+      location.hash = index === stations.length - 1 ? "#quiz" : stationUrl(index + 1);
+    }
+  }
+  if (button.id === "next-question") {
+    submittedQuestion = null;
+    render();
+    if (data.answers.length < quiz.length) {
+      document.getElementById("quiz-question").scrollIntoView({ block: "center" });
+      focusOn("quiz-question");
+    }
+    else {
+      window.scrollTo(0, 0);
+      root.focus({ preventScroll: true });
+    }
+  }
+  if (button.id === "restart-quiz") {
+    data.answers = [];
+    submittedQuestion = null;
+    saveProgress();
+    render(true);
+  }
+});
+
+root.addEventListener("input", event => {
+  const field = event.target;
+  if (field.hasAttribute("data-tour-field")) {
+    field.setCustomValidity("");
+    data.tour[Number(field.dataset.tourField)] = field.value;
+    saveProgress();
+  }
+});
+
+root.addEventListener("change", event => {
+  const field = event.target;
+  if (field.tagName !== "SELECT") return;
+  const form = field.form;
+  const values = Array.from(form.querySelectorAll("select"), select => select.value === "" ? null : Number(select.value));
+  if (form.dataset.organizer) data.organizers[form.dataset.organizer] = values;
+  if (form.hasAttribute("data-sort")) data.sort = values;
+  const fieldFeedback = field.closest("li, .evidence-card")?.querySelector(".cell-feedback");
+  if (fieldFeedback) fieldFeedback.textContent = "";
+  const feedback = form.querySelector(".feedback");
+  if (feedback) feedback.textContent = "";
+  saveProgress();
+});
+
+root.addEventListener("submit", event => {
+  event.preventDefault();
+  const form = event.target;
+  if (form.dataset.organizer) return checkOrganizer(form);
+  if (form.hasAttribute("data-sort")) return checkSort(form);
+  if (form.hasAttribute("data-tour")) {
+    const fields = Array.from(form.querySelectorAll("textarea"));
+    const empty = fields.find(field => !field.value.trim());
+    if (empty) {
+      empty.setCustomValidity("請寫下這一欄的想法。");
+      empty.reportValidity();
+      return;
+    }
+    data.tour = fields.map(field => field.value);
+    saveProgress();
+    form.querySelector(".feedback").innerHTML = `<strong>已儲存你的方案</strong>
+      <ul><li>我指出了活動內容、帶領者及雨天做法。</li>
+      <li>我說出一項東北亞案例和一項宜蘭情境證據。</li>
+      <li>我用一項可觀察的指標檢查我的方案是否達成目標。</li></ul>`;
+    form.querySelector(".feedback").focus();
+    return;
+  }
+  const submitted = new FormData(form).get("answer");
+  if (submitted === null) return;
+  const selected = Number(submitted);
+  if (form.hasAttribute("data-check")) {
+    const station = Number(form.dataset.check);
+    const [, , correct, explanation] = checkpoints[station];
+    const feedback = document.getElementById("checkpoint-feedback");
+    const isCorrect = selected === correct;
+    feedback.className = `feedback ${isCorrect ? "good" : "try"}`;
+    feedback.innerHTML = `<strong>${isCorrect ? "答對了，可以前往下一步。" : "再試一次，先看這個線索。"}</strong><p>${explanation}</p>`;
+    const next = form.querySelector("[data-finish]");
+    if (next) next.disabled = !isCorrect;
+    feedback.focus();
+  }
+  if (form.hasAttribute("data-quiz") && submittedQuestion === null) {
+    const index = Number(form.dataset.quiz);
+    if (index !== data.answers.length) return;
+    data.answers.push(selected);
+    submittedQuestion = index;
+    saveProgress();
+    render();
+    focusOn("quiz-feedback");
+  }
+});
+
+window.addEventListener("hashchange", () => {
+  if (location.hash === "#main") {
+    root.focus();
+    return;
+  }
+  render(true);
+});
+render();
+
+</script>
+</body>
+</html>
