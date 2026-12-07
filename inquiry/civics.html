@@ -1,0 +1,1368 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#243751">
+  <meta name="description" content="八年級公民 L05、L06，自學地方政府和政治參與。四站探究與 25 題學後檢核。">
+  <title>公民行動站｜八年級公民自學</title>
+  <style>
+:root {
+  color-scheme: light;
+  --paper: #f4f5f8;
+  --white: #fff;
+  --ink: #17313a;
+  --muted: #50636a;
+  --deep: #243751;
+  --line: #dce3df;
+  --green: #196053;
+  --mint: #e5f2e9;
+  --gold: #efd893;
+  --shadow: 0 16px 45px #233e4710;
+  font: 17px/1.68 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+main { min-height: 64vh; }
+a { color: inherit; text-underline-offset: .22em; }
+button, textarea { font: inherit; }
+:focus-visible { outline: 3px solid #226e9e; outline-offset: 4px; }
+[hidden] { display: none !important; }
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+h1, h2, h3 { line-height: 1.29; margin: 0; text-wrap: balance; }
+h2 { font-size: 1.34rem; }
+h3 { font-size: 1.08rem; }
+figure { margin: 0; }
+.wrap { margin-inline: auto; width: min(1190px, calc(100% - 3.5rem)); }
+.skip-link { position: absolute; z-index: 3; top: .5rem; left: .5rem; transform: translateY(-180%); background: #fff; padding: .45rem 1rem; }
+.skip-link:focus { transform: none; }
+.topbar { border-bottom: 1px solid #cfd9d3; background: #fafaf6; }
+.top-inner { display: flex; align-items: center; gap: 1.2rem; min-height: 70px; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; font-weight: 760; letter-spacing: .06em; white-space: nowrap; }
+.brand-mark { background: var(--deep); color: var(--gold); border-radius: 8px; width: 2rem; height: 2rem; display: grid; place-items: center; font-family: "Songti TC", "PMingLiU", serif; font-weight: 700; }
+.course-label { color: var(--muted); font-size: .88rem; }
+.top-link { margin-left: auto; font-size: .89rem; font-weight: 700; padding: .42rem .78rem; border: 1px solid #becbc5; border-radius: 8px; text-decoration: none; white-space: nowrap; }
+.top-link span { font-size: .83rem; color: var(--green); margin-left: .25rem; }
+.hero { isolation: isolate; position: relative; display: grid; grid-template-columns: 1.02fr 1fr; overflow: hidden; border-radius: 22px; margin-top: 1.8rem; background: var(--deep); color: #fff; }
+.hero-copy { position: relative; z-index: 1; padding: clamp(1.4rem, 4.1vw, 3.3rem); padding-right: 1.1rem; align-self: center; }
+.hero-kicker { font-size: .91rem; letter-spacing: .16em; color: #f5dfa8; font-weight: 700; margin-bottom: .65rem; }
+.hero h1 { font-family: "Songti TC", "Noto Serif TC", "PMingLiU", serif; font-size: clamp(2rem, 4vw, 3.6rem); letter-spacing: .035em; line-height: 1.09; }
+.hero h1 span { display: block; margin-top: .45rem; }
+.hero-copy .desc { color: #dce9e7; max-width: 22em; margin-block: 1.05rem 1.32rem; }
+.hero-visual { position: relative; min-height: 350px; }
+.hero-visual img { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 56% 50%; filter: saturate(.85); }
+.hero-visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #243751 0%, #24375133 34%, transparent 68%), linear-gradient(0deg,#243751df 0%, transparent 44%); }
+.hero-visual figcaption { position: absolute; z-index: 1; right: .9rem; bottom: .65rem; background: #243751d9; color: #f3f4ef; padding: .22rem .52rem; border-radius: 5px; font-size: .75rem; }
+.button { display: inline-flex; gap: .4rem; align-items: center; justify-content: center; border: 1px solid transparent; border-radius: 9px; text-decoration: none; min-height: 44px; padding: .53rem .95rem; font-weight: 730; background: var(--deep); color: #fff; cursor: pointer; }
+.button:hover { background: #24525b; }
+.button.light { background: var(--gold); color: #172e35; }
+.button.light:hover { background: #fae8b0; }
+.button.outline { background: #fff; border-color: #b6c9c0; color: var(--deep); }
+.button.outline:hover, .top-link:hover { background: var(--mint); }
+.button:disabled { opacity: .5; cursor: default; }
+.route-head { display: flex; justify-content: space-between; align-items: end; gap: .8rem; margin: 1.65rem 0 .85rem; }
+.route-head p { margin: 0; color: var(--muted); font-size: .88rem; }
+.route { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .9rem; }
+.route li { display: flex; min-width: 0; }
+.route-card { display: flex; flex-direction: column; width: 100%; min-height: 173px; background: #fff; padding: 1rem; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 13px; text-decoration: none; }
+a.route-card:hover { border-color: var(--green); box-shadow: var(--shadow); }
+.route-card .status { margin-top: auto; font-size: .84rem; font-weight: 700; color: var(--green); padding-top: .6rem; }
+.route-card[aria-disabled="true"] { background: #fdfdfa; }
+.route-card[aria-disabled="true"] .status { color: var(--muted); }
+.route-index { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--tint); color: var(--deep); font-size: .88rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.route-card h3 { margin: .65rem 0 .32rem; }
+.route-card p { font-size: .87rem; color: var(--muted); margin: 0; }
+.band { display: flex; align-items: center; justify-content: space-between; gap: .8rem; background: var(--mint); border-radius: 12px; padding: .9rem 1rem; margin-block: 1rem; }
+.band p { margin-top: .2rem; color: var(--muted); font-size: .88rem; }
+.footer { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: .35rem 1.5rem; margin-top: 2rem; border-top: 1px solid #d1dcd5; padding: .9rem 0 1.4rem; color: var(--muted); font-size: .79rem; }
+.layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 1.2rem; align-items: start; margin-top: 1.55rem; }
+.sidebar { display: grid; gap: .34rem; position: sticky; top: 1rem; padding: .9rem; border: 1px solid var(--line); background: #fff; border-radius: 13px; }
+.sidebar > p { margin: 0; font-size: .82rem; color: var(--muted); }
+.sidebar a, .sidebar .blocked { display: flex; align-items: center; gap: .5rem; padding: .4rem .45rem; border-radius: 6px; text-decoration: none; font-size: .87rem; }
+.sidebar a:hover, .sidebar a[aria-current] { background: var(--mint); }
+.sidebar a[aria-current] { color: var(--green); font-weight: 760; }
+.sidebar .blocked { color: var(--muted); }
+.sidebar .number { flex: none; font-size: .82rem; width: 1.48rem; height: 1.48rem; border-radius: 50%; display: grid; place-items: center; background: #eff2ed; }
+progress { width: 100%; height: .52rem; appearance: none; border: 0; border-radius: 100px; background: #e4ede7; overflow: hidden; }
+progress::-webkit-progress-bar { background: #e4ede7; }
+progress::-webkit-progress-value { background: var(--green); }
+progress::-moz-progress-bar { background: var(--green); }
+.stack > * + * { margin-top: 1rem; }
+.lesson-head { background: var(--deep); padding: clamp(1.05rem, 3vw, 1.75rem); color: #fff; border-radius: 15px; }
+.lesson-head .kicker { color: var(--gold); font-size: .87rem; font-weight: 700; margin-bottom: .48rem; }
+.lesson-head h1 { font-size: clamp(1.7rem, 4vw, 2.7rem); margin-bottom: .55rem; }
+.lesson-head p:last-child { color: #dbe9e5; }
+.panel { border: 1px solid var(--line); border-radius: 14px; background: #fff; padding: clamp(1rem, 2.8vw, 1.45rem); }
+.panel h2 { margin-bottom: .52rem; }
+.panel h3 { margin-bottom: .36rem; }
+.muted, .source { color: var(--muted); }
+.source { font-size: .82rem; margin-top: .66rem; }
+.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: .7rem; }
+.fact { background: #f3f6f2; padding: .75rem .9rem; border-left: 3px solid #91b9aa; border-radius: 7px; }
+.fact p { font-size: .94rem; }
+.switcher { display: flex; flex-wrap: wrap; gap: .43rem; margin: .75rem 0 .6rem; }
+.switcher button { border: 1px solid #bdcfc6; border-radius: 7px; background: #fff; color: var(--ink); padding: .36rem .68rem; cursor: pointer; font-size: .89rem; min-height: 44px; }
+.switcher button:hover, .switcher button[aria-pressed="true"] { background: var(--mint); border-color: #488275; color: #174d40; }
+.switcher button[aria-pressed="true"] { font-weight: 750; }
+.reading { padding: .72rem .9rem; border-radius: 8px; min-height: 6rem; background: #f2f6f2; }
+.reading p { margin-bottom: .48rem; }
+.reading p:last-child { margin-bottom: 0; }
+.notes { border-left: 4px solid #c09747; background: #fbf5e4; padding: .68rem .85rem; border-radius: 7px; margin-top: .75rem; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: .52rem .64rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+thead th { background: #eaf2ee; }
+tbody th { min-width: 5.1em; }
+tbody tr:last-child > * { border-bottom: 0; }
+details { padding: .54rem .72rem; border: 1px solid var(--line); border-radius: 7px; margin-top: .49rem; }
+summary { cursor: pointer; font-weight: 700; }
+details > p { margin: .43rem 0 0; }
+textarea { display: block; width: 100%; min-height: 95px; padding: .72rem; border: 1px solid #a6bdb3; color: var(--ink); background: #fcfdfb; border-radius: 8px; margin-top: .32rem; resize: vertical; }
+.actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; align-items: center; margin-top: .9rem; }
+fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
+legend { padding: 0; margin-bottom: .72rem; font-weight: 750; font-size: 1.17rem; }
+.options { display: grid; gap: .47rem; }
+.option { display: flex; align-items: flex-start; gap: .62rem; padding: .56rem .7rem; min-height: 44px; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
+.option:has(input:checked) { border-color: #39796b; background: #eff7f0; }
+.option input { margin: .32em 0 0; accent-color: var(--green); width: 1rem; height: 1rem; flex: none; }
+.option:has(input:disabled) { cursor: default; }
+.option.correct { border-color: #3d8a67; background: #edf8ef; }
+.option.incorrect { border-color: #af6553; background: #fff1eb; }
+.feedback { margin-top: .7rem; border-radius: 8px; padding: .65rem .83rem; background: #f1f5ef; }
+.feedback:empty { display: none; }
+.feedback.good { background: #e6f4e9; }
+.feedback.try { background: #fff1e9; }
+.feedback strong { display: block; margin-bottom: .21rem; }
+.quiz-meta { display: flex; align-items: baseline; justify-content: space-between; gap: .65rem; margin-bottom: .3rem; }
+.quiz-meta strong { font-variant-numeric: tabular-nums; }
+.quiz-progress { margin-bottom: .85rem; }
+.score { display: inline-flex; gap: .4rem; font-size: clamp(2rem, 6vw, 3.6rem); align-items: baseline; line-height: 1; font-variant-numeric: tabular-nums; }
+.score small { font-size: .94rem; }
+.result-bars { margin: .8rem 0 0; padding: 0; list-style: none; display: grid; gap: .55rem; }
+.result-bars li div { display: flex; justify-content: space-between; align-items: center; gap: .45rem; }
+.quiz-review p { margin: .42rem 0 0; }
+@media (max-width: 910px) {
+  .wrap { width: min(1190px, calc(100% - 2rem)); }
+  .layout { grid-template-columns: 175px minmax(0, 1fr); gap: .8rem; }
+  .route { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  :root { font-size: 16px; }
+  .wrap { width: calc(100% - 1.2rem); }
+  .top-inner { gap: .55rem; min-height: 56px; }
+  .top-link { padding: .34rem .42rem; }
+  .top-link span { display: none; }
+  .course-label { font-size: .79rem; }
+  .hero { margin-top: .9rem; grid-template-columns: 1fr; }
+  .hero-copy { padding: 1.2rem 1.15rem; }
+  .hero-visual { min-height: 172px; }
+  .hero-visual::after { background: linear-gradient(180deg,#243751 0%, transparent 42%), linear-gradient(0deg,#243751bd 0%, transparent 42%); }
+  .route { gap: .53rem; }
+  .route-card { min-height: 145px; padding: .68rem; }
+  .route-head { margin-top: 1.15rem; }
+  .band { align-items: flex-start; flex-direction: column; }
+  .layout { grid-template-columns: minmax(0, 1fr); margin-top: .75rem; }
+  .sidebar { position: static; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .34rem; padding: .56rem; }
+  .sidebar > p, .sidebar > progress, .sidebar > .home-link { grid-column: 1/-1; }
+  .sidebar a:not(.home-link), .sidebar .blocked { padding: .2rem; align-items: center; flex-direction: column; text-align: center; gap: .12rem; line-height: 1.34; }
+  .sidebar > .quiz-nav { grid-column: 1/-1; flex-direction: row !important; }
+  th, td { padding: .38rem; }
+  tbody th { min-width: 3.8em; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+.route-thinking { margin: .65rem 0 0; color: var(--muted); font-size: .91rem; }
+.atlas-figure { margin-top: .6rem; margin-bottom: .55rem; }
+.atlas-figure img { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; border: 1px solid var(--line); border-radius: 8px; background: #f6faf8; }
+.geo-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; padding: 0; margin: .75rem 0 .6rem; list-style: none; }
+.geo-flow li { padding: .55rem .7rem; background: #edf5ef; border-top: 3px solid #6b9c88; border-radius: 5px; text-align: center; }
+.reading + label { display: block; margin-top: .72rem; }
+@media (max-width: 420px) {
+  .course-label { display: none; }
+  .geo-flow { grid-template-columns: 1fr; }
+}
+.atlas-scroll.expanded { overflow: auto; }
+.atlas-scroll.expanded img { width: auto; min-width: 760px; max-width: none; }
+.figure-button { margin-top: .35rem; border: 1px solid #abc4b9; border-radius: 7px; background: #fff; color: var(--green); min-height: 44px; padding: .3rem .65rem; cursor: pointer; }
+.figure-button:hover { background: var(--mint); }
+.case-prompt { margin: .8rem 0 .2rem; }
+.vote-inputs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; }
+.vote-inputs label { display: grid; gap: .25rem; font-weight: 720; }
+.vote-inputs input { font: inherit; min-height: 44px; width: 100%; color: var(--ink); background: #fff; border: 1px solid #a6bdb3; border-radius: 8px; padding: .45rem .66rem; }
+.calc-submit { margin-top: .68rem; }
+.official { flex: 1 0 100%; margin: .15rem 0 0; }
+.official p { line-height: 1.85; }
+@media (max-width: 480px) {
+  .vote-inputs { grid-template-columns: 1fr; }
+}
+
+:root {
+  --paper: #f0f4f7;
+  --deep: #152e46;
+  --ink: #1f3447;
+  --muted: #4b6174;
+  --mint: #e7f2f0;
+  --line: #d4dfe9;
+  --green: #20645b;
+  --gold: #f2d688;
+}
+main:focus, legend:focus { outline: none; }
+.hero { background: var(--deep); grid-template-columns: 1fr 1.04fr; border-radius: 20px; }
+.hero-copy .desc { max-width: 26em; }
+.hero h1 { font-size: clamp(2rem, 4.5vw, 4rem); }
+.hero-visual.civic-cover { display: grid; place-items: center; min-height: 375px; overflow: hidden; }
+.civic-cover::after {
+  background: linear-gradient(90deg, var(--deep), transparent 30%),
+    linear-gradient(0deg, #152e46a0, transparent 26%);
+  pointer-events: none;
+}
+.civic-cover svg { width: min(100%, 500px); height: 100%; max-height: 405px; display: block; }
+.civic-cover .map-label text { font-size: 15px; }
+.civic-cover .civic-water { fill: #152e46; }
+.civic-cover .region.selected { fill: #ebd38f; }
+.civic-cover figcaption { background: #0e2538e9; }
+.route-card { min-height: 158px; }
+.route-stage { color: var(--green); font-size: .79rem; font-weight: 800; letter-spacing: .11em; }
+.route-card h3 { margin-top: .25rem; }
+.teacher-guide { background: #fff; padding: .75rem 1rem; margin-block: 1rem; }
+.teacher-guide > p, .teacher-guide .table-wrap { margin-top: .8rem; }
+.table-wrap + p, .table-wrap + details, .reading + details { margin-top: .75rem; }
+table caption { text-align: left; font-weight: 755; padding: .55rem 0; color: var(--deep); }
+thead th { background: #e7eff5; }
+.source a:focus-visible { outline-offset: 2px; }
+.topic-marker {
+  display: inline-block; margin: 0 0 .55rem; color: #63480b; background: #f8eac6;
+  border-radius: 6px; padding: .17rem .5rem; font-size: .83rem; font-weight: 750;
+}
+.civic-news { border-top: 4px solid #b89852; }
+.map-layout { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); gap: .9rem; align-items: start; }
+.map-layout svg, .quiz-map svg { display: block; width: 100%; height: auto; border-radius: 12px; }
+.quiz-map svg { max-width: 390px; }
+.civic-water { fill: #1b3c56; }
+.civic-grid path { stroke: #8fabb8; stroke-width: .8; stroke-opacity: .35; stroke-dasharray: 4 5; fill: none; }
+.region { stroke: #234b5e; stroke-width: .95; stroke-linejoin: round; }
+.region.metro, .chip.metro { fill: #9abbd1; background: #9abbd1; }
+.region.county, .chip.county { fill: #92bdaf; background: #92bdaf; }
+.region.city, .chip.city { fill: #eed7a4; background: #eed7a4; }
+.region.town, .chip.town { fill: #93b7d4; background: #93b7d4; }
+.region.rural, .chip.rural { fill: #a8cab4; background: #a8cab4; }
+.region.selected { fill: #ffedbf; stroke: #122d49; stroke-width: 1.9; }
+.region[data-place], .map-label[data-place] { cursor: pointer; }
+.region[data-place]:hover { fill: #f9e6b5; stroke: #17384c; stroke-width: 2.1; }
+.map-label text { fill: #f7fbfc; font-size: 12px; font-weight: 760; text-anchor: middle;
+  dominant-baseline: central; paint-order: stroke; stroke: #20384d; stroke-width: 3px; stroke-linejoin: round; }
+.map-label path { stroke: #ffedc4; stroke-width: 1.2; }
+.map-label circle { fill: #fff0bf; stroke: #243b4d; stroke-width: 1.2; }
+.map-sea-label, .map-north text { fill: #c5dce4; font-size: 13px; font-weight: 700; text-anchor: middle; }
+.map-north path { fill: #e8d6a5; stroke: #e8d6a5; stroke-width: 1.4; }
+.map-colors, .category-bank { list-style: none; display: flex; flex-wrap: wrap; gap: .36rem .6rem; padding: 0; margin: .52rem 0 .68rem; }
+.map-colors li { display: flex; align-items: center; gap: .3rem; font-size: .85rem; }
+.chip { width: .83rem; height: .83rem; border-radius: .18rem; border: 1px solid #597078; }
+.place-controls { display: flex; flex-wrap: wrap; gap: .35rem; }
+.place-controls button {
+  border: 1px solid #bacbd9; border-radius: 7px; min-height: 42px; padding: .32rem .52rem;
+  color: var(--ink); background: #f4f8fb; font-size: .87rem; cursor: pointer;
+}
+.place-controls button:is(:hover,[aria-pressed="true"]) { background: #f8e8c1; border-color: #94733f; color: #422e13; }
+.place-controls button[aria-pressed="true"] { font-weight: 780; }
+.place-card { min-height: auto; margin-top: .63rem; }
+.place-card .place-offices { margin: .27rem 0; color: var(--green); font-weight: 700; }
+.place-card .place-note { margin-top: 0; }
+.inquiry-panel { border-top: 4px solid #507a88; }
+.category-bank li { padding: .27rem .56rem; background: #e7f0f6; border-radius: 6px; font-size: .88rem; font-weight: 650; }
+.thinking-grid { display: grid; grid-template-columns: repeat(var(--steps), minmax(0, 1fr));
+  gap: .55rem; padding: 0; list-style: none; margin: .75rem 0 .8rem; }
+.thinking-cell { padding: .6rem; background: #edf4f7; border: 1px solid #cbdde7; border-radius: 8px; position: relative; }
+.has-flow .thinking-cell + .thinking-cell::before { content: "→"; position: absolute; left: -.73rem; top: .45rem; color: #20645b; background: #fff; font-weight: 850; }
+.thinking-cell label { display: block; font-weight: 720; margin-bottom: .38rem; }
+.thinking-cell select { display: block; width: 100%; min-height: 45px; border-radius: 6px; padding: .2rem .36rem;
+  border: 1px solid #9db7c9; background: #fff; color: var(--ink); font: inherit; font-size: .89rem; }
+.cell-feedback { display: block; margin-top: .26rem; font-size: .83rem; }
+.cell-feedback[data-state="try"] { color: #8a4233; }
+.cell-feedback[data-state="good"] { color: #206044; }
+.calculation-actions { justify-content: flex-start; }
+.vote-inputs input { font-variant-numeric: tabular-nums; }
+.sketch { margin-bottom: .9rem; }
+.sketch-display { position: relative; width: 100%; max-width: 760px; border-radius: 12px; overflow: hidden; }
+.sketch-display svg { display: block; width: 100%; height: auto; }
+.sketch-pin {
+  position: absolute; transform: translate(-50%, -50%); border: 1px solid #314d59; border-radius: 6px;
+  min-height: 41px; padding: .24rem .44rem; color: #17374b; background: #fff; font-weight: 740;
+  font-size: clamp(.72rem, 1.7vw, .93rem); cursor: pointer; box-shadow: 0 2px 6px #253a4c33; white-space: nowrap;
+}
+.sketch-pin[data-sketch-point="0"] { left: 18%; top: 20%; }
+.sketch-pin[data-sketch-point="1"] { left: 42%; top: 81%; }
+.sketch-pin[data-sketch-point="2"] { left: 83%; top: 22%; }
+.sketch-pin[aria-pressed="true"] { background: #fedc8c; color: #39290c; border-color: #9a682e; }
+.sketch-result { min-height: 0; margin-top: .47rem; }
+.plan-field { margin: .68rem 0; }
+.plan-field label { display: block; }
+.feedback ul { margin: .2rem 0 0; padding-inline-start: 1.3rem; }
+.quiz-evidence { border: 1px solid var(--line); padding: .75rem; border-radius: 9px; margin-bottom: .86rem; }
+.quiz-evidence h2 { font-size: 1rem; }
+.quiz-meta .source { margin: 0; }
+@media (max-width: 880px) {
+  .thinking-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .has-flow .thinking-cell:nth-child(odd)::before { display: none; }
+}
+@media (max-width: 700px) {
+  .map-layout { grid-template-columns: 1fr; gap: .4rem; }
+  .map-layout svg { max-width: 420px; }
+}
+@media (max-width: 640px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-visual.civic-cover { min-height: 220px; height: 220px; }
+  .civic-cover svg { width: auto; max-width: 100%; height: 235px; }
+  .civic-cover::after { background: linear-gradient(180deg, var(--deep) 0%, transparent 28%); }
+}
+@media (max-width: 420px) {
+  .thinking-grid { grid-template-columns: minmax(0, 1fr); }
+  .has-flow .thinking-cell:nth-child(n+2)::before { display: block; content: "↓"; left: auto; right: .45rem; top: -.79rem; padding-inline: .18rem; }
+}
+
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="topbar">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">公</span><span>公民行動站</span></a>
+      <span class="course-label">八年級公民 <span aria-hidden="true">·</span> L05、L06</span>
+      <a class="top-link" href="#quiz">學後檢核 <span>25 題</span></a>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1"></main>
+  <footer class="wrap footer">
+    <span>教材｜L05 地方政府（第 184–193 頁）・L06 政治參與（第 194–207 頁）</span>
+    <span>進度儲存在此瀏覽器。</span>
+    <details class="official">
+      <summary>查閱法規原文</summary>
+      <p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003">地方制度法</a> · <a href="https://www.president.gov.tw/Page/94">憲法本文</a> · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000002">憲法增修條文</a> · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010">公職人員選舉罷免法</a> · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050">公民投票法</a> · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0110022">天然災害停止上班及上課作業辦法</a></p>
+    </details>
+  </footer>
+  <noscript>請啟用 JavaScript 以使用自學活動與測驗。</noscript>
+<script>
+"use strict";
+
+const stations = [
+  {title:"這件事，該由哪一級政府處理？",short:"中央與地方",stage:"投入",concept:"權責與地方自治",summary:"從颱風停課與雙層行政區地圖，辨認中央與地方的權責。",color:"#477d88",tint:"#e4f0f2"},
+  {title:"誰規畫、誰執行、誰監督？",short:"行政與立法",stage:"聚焦",concept:"分權與制衡",summary:"讀羅東通學說明會資料，用流程圖釐清縣府與議會的職責。",color:"#9a7842",tint:"#f6efdb"},
+  {title:"選人、決定事情，投票有什麼不同？",short:"投票與公平",stage:"組織",concept:"人民主權與程序公平",summary:"讀 115 年選舉與公投公告，用實際票數驗算兩道門檻。",color:"#6c77a1",tint:"#eeeef7"},
+  {title:"還不能投票，現在可以做什麼？",short:"公民行動",stage:"遷移",concept:"參與與公共利益",summary:"操作模擬路口圖，寫出有證據、能送到合適管道的方案。",color:"#a57364",tint:"#f7ece6"}
+];
+
+const lessonViews = {
+  powers: [
+    ["全國一致｜中央為主","外交與國防需要全國一致的決策與執行，主要由中央處理。","分辨中央與地方的權限，是在看政府不同層級之間的垂直分權。"],
+    ["因地制宜｜地方處理","同一場颱風，各地風雨和交通條件可能不同。地方政府可依相關規定與當地情況研判是否停止上班上課。","自治讓地方能回應居民需求，仍要依法律行使權限。"],
+    ["跨區問題｜中央地方合作","河川整治、空氣汙染等問題可能跨區或需要大量資源。中央可協調或提供補助，地方則從現地需求規畫並執行。","課本的雲林溪案例中，環境部補助、雲林縣政府辦理整治。"]
+  ],
+  services: [
+    ["身分證或戶籍","辦理初領身分證、遷徙登記等戶籍服務，可認識戶政事務所的業務。"],
+    ["房屋或土地登記","房屋移轉或土地權利登記，屬於地政事務所的業務。"],
+    ["疫苗與公共衛生","衛生所提供公共衛生服務，例如依安排辦理預防接種等。"],
+    ["交通與福利","地方行政機關可規畫交通、文化或社會福利服務。要找負責單位，可先確認地點、公共設施的管理機關及事項性質。"]
+  ],
+  votes: [
+    ["選舉｜選出人","選民依法選出行政首長或民意代表，由當選人處理公務或監督施政。例如選縣長、縣議員。"],
+    ["罷免｜決定現任者是否去職","符合規定時，選民可透過法定提議、連署和投票等程序，決定特定現任公職人員是否在任期內去職。"],
+    ["公投｜對事情表態","合乎法定範圍的公共議題，可以依法進入公民投票，由投票權人對特定議題表態。公投有自己的資格、程序與通過條件。"]
+  ],
+  fairness: [
+    ["普通｜誰能投？","凡符合法定資格的人都有投票機會。資格以法定條件判定，性別、宗教或財產多寡不能成為額外門檻。"],
+    ["平等｜每票怎麼算？","同一項投票中，每位有投票權者的選票價值相同，不能因身分而加權。同一天的不同選舉或不同票種，應分開理解。"],
+    ["直接｜誰做選擇？","由選民自己對候選人或議題作選擇。本人作決定可避免由代理者替選民改變選擇。"],
+    ["無記名｜誰知道我的選擇？","設置遮蔽圈選處，選票上不加姓名或身分記號，保障個別選擇的祕密。開票時可以公開統計總數，不公開個人的投票內容。"]
+  ],
+  voices: [
+    ["學生與行人","希望車輛停讓，有清楚的穿越動線。可以觀察放學時段的車流和人車交會位置。"],
+    ["接送家長","希望有明確的接送區，避免臨時停車影響過馬路的人。可比較不同接送點的步行距離與安全。"],
+    ["居民與商家","希望可出入住家、進貨，也需要行人安全。可提出分時停靠、改用其他卸貨點等調整方案。"],
+    ["學校與道路管理機關","學校可協助彙整校內需求。道路管理機關可檢視路口、標線和工程條件，再與相關單位協作。"]
+  ]
+};
+
+const checkpoints = [
+  ["甲涉及全國的外交政策，乙涉及不同縣市依當地風雨研判是否停止上班上課。哪個分法最合理？",
+    ["甲、乙都由每一鄉鎮自行決定。","甲主要由中央處理，乙由地方依法按情況研判。","甲由地方處理，乙主要由中央逐校決定。","甲和乙是在同一層級的行政機關、立法機關間分工。"],1,
+    "這是中央與地方之間的垂直分權。外交需要全國一致，地方災害措施要考慮不同地區的風雨和通行情況。"],
+  ["縣府編列改善通學步道的預算。後續最符合行政與立法分工的是什麼？",
+    ["縣議會負責發包，縣府負責對議員質詢。","法院審議縣府的年度工程預算。","縣議會審議預算並監督，縣府依預算辦理工程。","縣府與縣議會人員各施工一半。"],2,
+    "議會審議預算與監督，行政機關規畫及執行。兩者處在同一層級，形成水平分權。"],
+  ["模擬投票中，工作人員要求同學把姓名寫在選票上。哪一項公平原則最直接受到影響？",
+    ["無記名","普通","平等","直接"],0,
+    "寫上姓名會讓他人辨識個別選擇。無記名能保障投票祕密，減少選民受到施壓的可能。"],
+  ["學生希望改善校門外的縣管道路。哪個行動最能讓意見進入公共決策？",
+    ["只在同學群組抱怨，等待其他人代為處理。","立刻讓全班投票，要求縣府照票數施工。","只蒐集一位同學的看法，就說附近所有人都同意。","先整理人車交會時段與位置，聽取其他用路人意見，再向學校與道路管理機關提出具體建議。"],3,
+    "有效參與包括提出可查證的資料、考慮不同使用者，並把建議送到有權評估的機關。"]
+];
+
+const quiz = [
+  [0,"颱風靠近時，兩縣市參考各自風雨與交通條件，作出不同的停班停課決定。最能說明哪個概念？",
+   ["全國統一，所有地方應採相同措施","行政機關與立法機關交換職權","地方依法因地制宜，回應不同地區的情況","跨縣市的事務只能由鄉鎮公所處理"],2,
+   "各地風雨和通行情形可能不同。地方機關依規定研判，是因地制宜的例子。","L05 第 185–186 頁"],
+  [0,"哪一組最能呈現中央與地方之間的垂直分權？",
+   ["中央主管國防，地方辦理社區公共服務。","縣政府編列預算，縣議會審議預算。","鄉公所執行工程，鄉民代表會監督。","同一縣府兩個單位協調活動日期。"],0,
+   "垂直分權比較政府不同層級。縣政府和縣議會是在同層級分工。","L05 第 186 頁"],
+  [0,"根據地圖圖例與宜蘭市的位置，三個名稱都有「市」的行政區，哪組層級配對正確？",
+   ["新北市是縣轄市，基隆市是直轄市。","基隆市和宜蘭市都與縣同級。","宜蘭市是直轄市，新北市與鄉鎮同級。","新北市是直轄市，基隆市與縣同級，宜蘭市隸屬宜蘭縣。"],3,
+   "行政區名稱相同，層級可能不同。宜蘭市是縣轄市，層級與鄉、鎮相同。","L05 第 186–187 頁"],
+  [0,"直轄市一般區和直轄市山地原住民區的主要差異是什麼？",
+   ["兩種區都一律屬地方自治團體。","一般區區長由市長依法任用，山地原住民區依法設民選區長與區民代表。","兩種區都一律由市長任用區長，而且都設代表會。","一般區可選區長，山地原住民區則沒有區公所。"],1,
+   "一般區公所是行政派出機關。山地原住民區是地方自治團體，設區公所與區民代表會。","L05 第 186、192 頁；《地方制度法》第 58、83-2 條"],
+  [0,"宜蘭縣兩個鄉鎮共用的河川出現汙染，整治同時涉及上游、下游和不同管理單位。哪種做法較適當？",
+   ["先確認權責與汙染範圍，再由相關地方與中央機關按需要協調和分工。","由其中一個鄉在行政區界線上停止調查。","由縣議會代替所有管理機關直接辦理施工。","無論範圍與權責，一律由最靠近河口的居民自行處理。"],0,
+   "跨區河川問題需要比對流域與管理權責。中央和地方可協調資源，分工執行。","L05 第 191 頁"],
+  [0,"村（里）長通常由居民依法選出。只憑這個線索，能判定村（里）也是地方自治團體嗎？",
+   ["能，所有有民選職務的區域都必然是自治團體。","能，村（里）長與縣長擁有相同的自治權限。","不能，還要看法定地位；村（里）並不因設有村（里）長而成為地方自治團體。","不能，因為村（里）長一定由縣議會指派。"],2,
+   "要依法律辨別自治團體。村（里）長是基層民選職務，辦理村（里）公務及交辦事項。","L05 第 186 頁；《地方制度法》第 14、59 條"],
+  [1,"哪一個機關配對符合宜蘭縣和羅東鎮各自的地方立法機關？",
+   ["宜蘭縣政府、羅東鎮公所","宜蘭縣議會、羅東鎮公所","宜蘭縣政府、羅東鎮民代表會","宜蘭縣議會、羅東鎮民代表會"],3,
+   "縣的立法機關是縣議會，鎮的立法機關是鎮民代表會。縣政府與鎮公所分別是行政機關。","L05 第 186、190 頁"],
+  [1,"民眾要申請初領國民身分證，哪一個機關最符合這項業務？",
+   ["地政事務所","戶政事務所","衛生所","縣議會"],1,
+   "身分證件和戶籍登記屬戶政業務。地政事務所處理土地、房屋等登記。","L05 第 189、191 頁"],
+  [1,"縣府要增加偏鄉公車班次，預算由縣議會審議，議員也追問執行成果。這是哪種關係？",
+   ["水平分權，地方行政與地方立法分工並互相監督。","垂直分權，由中央指揮地方辦理公車。","直接民主，由全縣公民投票決定每班時刻。","司法監督，由縣議會行使法院的審判權。"],0,
+   "縣政府與縣議會同層級。縣府規畫和執行，議會審議預算並監督施政。","L05 第 186、188、190 頁"],
+  [1,"某縣議會通過一項自治條例，由縣政府公布。下列哪句最正確？",
+   ["同一條例公布後，全臺各縣市自動適用。","議會一通過，自治條例就可優先於牴觸的法律。","條例針對該自治團體事項，須遵守上位法規的界線。","它是縣議會的施政命令，可以直接取代法院裁判。"],2,
+   "自治條例可回應地方需求，仍須符合憲法、法律及其他適用的上位法規。","L05 第 190 頁；《地方制度法》第 25、30 條"],
+  [1,"從宜蘭通學改善的公告摘要，哪項說明最符合所列的中央與地方分工？",
+   ["中央辦理地方說明會，縣府只決定經費要補助給誰。","縣議會依公告規畫接送動線，中央到現場施工。","縣府單獨籌措全部經費，中央未參與。","國土管理署提供補助，縣政府負責在地規畫與溝通。"],3,
+   "從公告可找出誰核定補助、誰規畫與舉辦說明會。資源協助與地方執行是不同的工作。","L05 第 191 頁｜宜蘭縣政府公告"],
+  [1,"公園增設無障礙坡道後，議員想知道完成度與使用情形。最符合議員職權的做法是什麼？",
+   ["以施工承包商名義調整工程。","請行政機關說明預算支出、進度與改善效果。","改由議會受理所有坡道施工承包資格。","以法院名義裁判施工廠商違約。"],1,
+   "議員可質詢並監督施政，行政機關負責工程規畫及執行。","L05 第 190 頁"],
+  [2,"下列哪項最適合用「選舉」完成？",
+   ["選出下一任縣長。","決定某位在任民意代表是否依法提前去職。","對符合規定的地方重大政策投同意或不同意。","對地方公共設施提出使用意見。"],0,
+   "選舉用來選出公職人員。提前去職屬罷免；依規定對政策投票屬公投。","L06 第 197–198 頁"],
+  [2,"區域立委選舉的候選人票與政黨票，分別用來做什麼？",
+   ["候選人票選縣長，政黨票選村（里）長。","兩票都圈同一位區域立委候選人，該人可得兩票。","候選人票決定區域席次的當選人，政黨票用於分配不分區席次。","候選人票決定不分區席次，政黨票決定選民對政策案的同意。"],2,
+   "以區域立委選民為例，候選人票與政黨票各有用途。政黨票不會加到區域候選人的個人得票上。","L06 第 197 頁；《憲法增修條文》第 4 條"],
+  [2,"小晴於 115 年 11 月 28 日投票時為 19 歲，符合第 22 案公投其他法定資格。從資料判斷，她當天能領哪種票？",
+   ["地方公職選舉與一般公投都須等到 20 歲。","兩種投票的年齡門檻都已達到。","能投地方公職選舉，但未達一般公投年齡。","可參與一般公投，但未達地方公職選舉年齡。"],3,
+   "一般公投年齡門檻為 18 歲，一般公職選舉為 20 歲，各自還有其他法定資格。","L06 第 199 頁；《公民投票法》第 7–8 條、《公職人員選舉罷免法》第 14 條"],
+  [2,"依第 22 案公告的票數，哪句話能同時用到兩道門檻，解釋公投結果？",
+   ["通過，只要同意票多於不同意票即可。","通過，同意票較多，且達全體投票權人四分之一。","不通過，因同意票未超過全體投票權人一半。","不通過，因不同意票也必須達全體投票權人四分之一。"],1,
+   "有效同意票 7,434,677 票多於不同意票 4,557,768 票，且達全體投票權人的四分之一（至少 5,000,959 票）。","L06 第 198 頁｜中選會第 22 案結果公告"],
+  [2,"模擬公投的結果如表。有人說「同意票比不同意票多，所以通過」。這個判斷漏掉了什麼？",
+   ["還需確認同意票至少 600 票。","還需確認不同意票是否少於 200 票。","還需檢查同意票是否至少 300 票。","還需檢查同意票是否達到有效票總和的四分之一。"],2,
+   "四分之一的分母是 1,200 名投票權人，門檻是 300 票。同意票 280 票雖然較多，模擬案仍未通過。","L06 第 198 頁｜《公民投票法》第 29 條"],
+  [2,"若模擬投票規定每組由一人代替其他組員決定投給哪個提案，最直接影響哪個原則？",
+   ["直接","普通","平等","無記名"],0,
+   "直接原則重視每位投票權人親自作選擇。題幹的關鍵是他人代為決定投票內容。","L06 第 200 頁"],
+  [2,"宣布模擬投票結果時，想兼顧透明與選票保密。哪項做法最適當？",
+   ["公布每位投票者姓名及選擇。","只告知勝出的方案，省略計票總數和程序。","允許投票者亮票，作為計票透明的依據。","公開計票程序與各選項總票數，保護個人的選擇。"],3,
+   "公共計票可以核對程序和總票數；個人投票選擇仍受無記名原則保障。","L06 第 200–203 頁"],
+  [3,"國中生還不能參加一般公職人員選舉。下列哪個做法仍屬參與公共事務？",
+   ["請家長依自己的指示替自己投票。","查閱公車路線與需求，和同學整理建議送給負責機關。","等到有選舉權再開始關心公車政策。","只把活動照片收藏起來，完全不討論公共問題。"],1,
+   "政治參與包含關注議題、討論和表達意見。學生也能以資料和具體建議影響公共事務。","L06 第 196、207 頁"],
+  [3,"地方候選人聲稱當選議員後要「親自發包」「立即施工」。若學生想評估政見可行性，最合適的做法是什麼？",
+   ["查核議員的法定職權，以及相關預算和施工機關。","只比較政見海報的美觀度。","把留言最多的說法當成已通過的預算。","認為所有公職人員都有完全相同的行政權限。"],0,
+   "政見要和職權、財源及執行條件一起看。議員能審議、監督，工程執行由行政機關處理。","L05 第 188–190 頁；L06 第 201 頁"],
+  [3,"讀表比較接送區的兩份資料。若想知道附近用路人的看法，接下來怎麼查證最適當？",
+   ["只要甲被轉貼得夠多，就能當成各方共識。","乙寫了日期，足以推論所有居民都同意。","追查甲的原始來源，並補訪乙未涵蓋的學生、商家和居民。","只保留與原本看法相同的留言，作為全區意見。"],2,
+   "查證資訊要看來源與調查方法，也要確認資料有沒有代表相關群體。","L06 第 196、201 頁；第 4 站"],
+  [3,"選舉期間有人提出「收下禮券並承諾支持某人」。什麼回應符合民主素養？",
+   ["只要大家收到同額禮券，選舉就仍然公平。","把收禮券當成比較候選人政見的方法。","認為只要在圈票處保密，票與禮券交換就合理。","拒絕以利益交換選票，依可信資訊與政見自主判斷。"],3,
+   "以利益影響選民會損害自由選擇及公平性。選民應查閱政見與可靠資料。","L06 第 200–201 頁"],
+  [3,"由表可見，模擬校門口的人車交會次數最多。學生希望行走安全，店家也需卸貨。哪一項能兼顧資料與兩方需求？",
+   ["只記錄公車站，因為那裡的交會次數最少。","先觀察校門口的尖峰動線，再與店家討論分時卸貨或替代停靠。","校門口最多，就要求整條街全天不得卸貨。","因為各方意見不同，暫時捨棄所有觀察資料。"],1,
+   "先釐清各方需求，再調整時段或地點，能把討論從選邊站帶向可執行的方案。","生活應用｜第 4 站"],
+  [3,"道路標線改善後，學生想知道是否達到預期效果。最適合怎麼做？",
+   ["只看工程是否拍了完工照片。","向同學詢問有沒有收到施工通知。","在相近時段比較改善前後的人車衝突，蒐集不同使用者回饋，再向主管機關詢問後續。","只統計社群上對工程貼文按讚的人數。"],2,
+   "把改善前後的現場證據和使用者回饋放在一起，能檢驗效果並提出後續調整。","生活應用｜第 4 站"]
+];
+
+</script>
+<script>
+"use strict";
+// Simplified teaching outlines derived from g0v/twgeojson, released under CC0.
+const civicGeography = {"north":{"桃園市":"M27.9,72.1L27.6,74.4L30.2,76.7L32.1,76.1L33.4,78.5L39.7,79.9L43.8,82.7L45.8,82.7L48.3,88.6L54.7,88.3L58.1,89.9L57.7,91.7L60.7,93.0L60.8,99.6L64.6,103.3L60.4,103.9L61.7,109.3L52.3,116.3L44.8,114.6L40.4,115.9L41.1,119.5L40.6,125.1L37.1,128.4L39.7,133.2L37.6,135.4L40.1,137.7L38.4,140.5L42.2,143.2L44.7,142.9L45.7,146.9L48.2,149.0L45.7,150.6L47.9,153.6L46.1,157.6L53.5,161.1L59.4,158.2L62.1,158.4L65.8,160.8L66.1,164.0L68.1,164.1L71.7,168.2L72.3,173.6L75.5,176.4L68.6,182.4L67.9,184.1L71.3,192.8L75.6,201.7L82.5,204.8L82.2,206.7L84.1,211.8L78.4,212.0L74.9,217.0L76.0,219.0L72.8,224.1L69.3,233.1L64.9,233.9L62.1,237.7L57.7,239.3L53.4,236.9L50.8,234.1L49.5,229.6L51.4,225.4L49.2,224.5L47.6,220.9L47.9,214.2L44.0,212.9L43.7,210.0L41.1,206.4L37.8,204.2L33.7,205.8L32.5,204.6L34.8,197.3L32.2,193.8L34.8,186.2L33.0,183.7L26.0,181.2L21.2,177.7L21.5,175.2L17.5,172.9L16.9,169.8L10.1,172.2L8.9,168.1L6.1,169.8L4.9,166.6L-3.6,163.4L-2.8,162.0L-9.8,158.3L-7.2,153.3L-8.7,146.7L-13.6,146.1L-14.5,147.5L-22.3,144.9L-22.1,141.2L-27.3,142.6L-29.4,140.9L-33.0,140.7L-36.5,138.3L-36.0,134.2L-36.9,130.2L-42.6,126.0L-47.9,127.8L-51.3,126.0L-52.5,127.9L-57.4,128.1L-55.7,124.9L-52.6,122.2L-49.8,117.2L-50.4,113.1L-46.1,105.3L-39.1,96.4L-29.4,92.6L-27.2,89.6L-19.0,85.5L-3.7,82.0L7.4,74.8L16.2,72.8L21.3,70.6L27.9,72.1Z","新北市":"M84.1,211.8L82.2,206.7L82.5,204.8L75.6,201.7L71.3,192.8L67.9,184.1L68.6,182.4L75.5,176.4L72.3,173.6L71.7,168.2L68.1,164.1L66.1,164.0L65.8,160.8L62.1,158.4L59.4,158.2L53.5,161.1L46.1,157.6L47.9,153.6L45.7,150.6L48.2,149.0L45.7,146.9L44.7,142.9L42.2,143.2L38.4,140.5L40.1,137.7L37.6,135.4L39.7,133.2L37.1,128.4L40.6,125.1L41.1,119.5L40.4,115.9L44.8,114.6L52.3,116.3L61.7,109.3L60.4,103.9L64.6,103.3L60.8,99.6L60.7,93.0L57.7,91.7L58.1,89.9L54.7,88.3L48.3,88.6L45.8,82.7L43.8,82.7L39.7,79.9L33.4,78.5L32.1,76.1L30.2,76.7L27.6,74.4L27.9,72.1L34.0,69.3L35.5,70.2L42.0,69.8L47.0,68.2L57.4,63.2L61.4,60.3L64.9,56.2L63.1,54.3L63.8,49.8L66.3,47.8L70.8,41.0L72.5,40.1L74.9,31.6L82.2,28.9L84.0,24.6L93.6,19.1L97.7,19.1L101.5,16.1L107.3,17.1L109.4,15.3L112.6,15.1L123.6,21.6L128.1,27.2L128.4,33.6L130.9,36.3L133.2,36.3L134.0,41.0L139.0,45.3L145.4,43.5L145.8,45.1L143.2,49.3L145.1,52.3L149.8,53.8L140.9,60.0L135.3,61.1L132.8,63.4L128.5,63.7L127.0,66.8L131.0,68.8L132.6,76.9L134.6,79.6L147.1,87.8L150.8,87.6L156.5,92.5L159.7,92.5L164.2,90.3L165.1,91.1L169.0,87.0L164.9,84.4L163.3,74.9L168.2,71.2L173.0,73.6L175.3,73.0L177.3,69.7L176.9,66.3L182.0,66.8L181.6,70.4L183.2,70.8L187.9,68.5L195.5,70.5L206.4,70.7L209.6,72.2L211.3,75.9L208.5,82.2L211.9,87.9L213.4,88.9L212.5,94.5L213.8,98.7L217.5,102.4L227.1,101.0L232.2,103.2L235.1,105.7L234.6,108.1L232.1,108.5L228.7,111.6L223.5,114.4L222.6,113.0L217.2,112.9L214.2,115.1L208.2,115.9L201.3,120.6L196.5,121.4L193.4,120.5L189.5,121.6L187.8,123.4L187.3,127.2L191.3,132.6L184.9,139.0L181.2,139.7L179.2,138.5L170.7,143.9L171.1,148.7L168.9,151.5L167.1,151.3L164.8,154.2L159.3,155.5L156.0,154.6L143.7,164.2L143.9,167.0L140.6,167.6L138.4,166.4L136.0,168.6L132.1,167.7L131.7,169.0L126.0,169.3L126.0,173.5L121.3,174.0L116.7,176.1L117.9,180.7L115.4,186.2L117.5,188.4L116.9,194.3L114.9,197.2L112.7,196.5L110.1,199.2L102.3,201.8L100.3,207.2L96.8,208.8L93.3,208.5L87.8,212.0L84.1,211.8ZM97.8,113.2L99.5,111.5L105.1,115.2L107.5,120.2L111.4,119.5L117.7,121.5L124.2,119.4L121.9,117.1L118.6,116.3L119.2,112.1L117.4,107.7L117.9,104.4L119.8,103.0L125.3,103.6L127.9,101.0L137.0,101.7L137.2,99.7L133.0,100.4L124.9,96.5L123.3,93.9L124.9,90.2L123.2,88.9L126.8,81.9L126.1,78.9L117.3,73.4L119.8,66.1L117.4,63.8L115.1,57.7L112.0,56.5L113.8,53.3L113.8,47.6L110.8,47.6L107.8,43.1L105.7,43.4L102.2,49.5L96.2,52.6L95.6,55.8L90.7,54.4L86.3,61.4L85.0,61.7L78.3,70.6L77.6,74.6L80.2,77.0L86.7,78.4L90.7,82.8L91.9,86.6L90.8,93.8L86.3,97.7L86.8,104.7L87.9,106.1L92.9,102.2L95.6,103.0L98.7,106.0L99.3,108.4L97.8,113.2Z","臺北市":"M97.8,113.2L99.3,108.4L98.7,106.0L95.6,103.0L92.9,102.2L87.9,106.1L86.8,104.7L86.3,97.7L90.8,93.8L91.9,86.6L90.7,82.8L86.7,78.4L80.2,77.0L77.6,74.6L78.3,70.6L85.0,61.7L86.3,61.4L90.7,54.4L95.6,55.8L96.2,52.6L102.2,49.5L105.7,43.4L107.8,43.1L110.8,47.6L113.8,47.6L113.8,53.3L112.0,56.5L115.1,57.7L117.4,63.8L119.8,66.1L117.3,73.4L126.1,78.9L126.8,81.9L123.2,88.9L124.9,90.2L123.3,93.9L124.9,96.5L133.0,100.4L137.2,99.7L137.0,101.7L127.9,101.0L125.3,103.6L119.8,103.0L117.9,104.4L117.4,107.7L119.2,112.1L118.6,116.3L121.9,117.1L124.2,119.4L117.7,121.5L111.4,119.5L107.5,120.2L105.1,115.2L99.5,111.5L97.8,113.2Z","基隆市":"M176.9,66.3L177.3,69.7L175.3,73.0L173.0,73.6L168.2,71.2L163.3,74.9L164.9,84.4L169.0,87.0L165.1,91.1L164.2,90.3L159.7,92.5L156.5,92.5L150.8,87.6L147.1,87.8L134.6,79.6L132.6,76.9L131.0,68.8L127.0,66.8L128.5,63.7L132.8,63.4L135.3,61.1L140.9,60.0L149.8,53.8L149.3,57.1L154.4,57.1L161.0,59.8L165.4,57.5L168.7,61.0L170.8,61.5L176.9,66.3Z","宜蘭縣":"M223.0,160.3L216.4,160.0L218.4,156.2L220.8,156.6L223.0,160.3ZM168.4,325.0L164.2,325.1L160.0,322.3L151.1,321.1L146.6,318.8L144.0,319.0L143.2,316.8L140.3,317.7L136.9,314.1L132.5,313.9L127.5,307.3L124.8,308.6L124.4,315.3L119.8,320.4L119.0,325.0L107.1,322.3L106.1,320.0L102.6,317.6L101.2,318.2L97.1,316.2L89.5,317.2L85.8,314.2L79.9,312.1L75.9,308.9L74.7,305.7L73.2,306.3L71.8,303.3L58.2,305.7L55.7,308.3L53.5,307.9L50.9,301.3L48.2,300.1L43.4,301.1L40.3,298.5L40.3,287.2L37.4,284.9L39.4,280.1L43.0,276.7L45.6,271.5L49.0,270.9L53.0,267.1L53.6,263.5L56.5,263.4L58.6,259.3L61.7,257.3L60.3,254.0L59.8,248.9L62.4,244.9L64.7,243.5L62.1,237.7L64.9,233.9L69.3,233.1L72.8,224.1L76.0,219.0L74.9,217.0L78.4,212.0L84.1,211.8L87.8,212.0L93.3,208.5L96.8,208.8L100.3,207.2L102.3,201.8L110.1,199.2L112.7,196.5L114.9,197.2L116.9,194.3L117.5,188.4L115.4,186.2L117.9,180.7L116.7,176.1L121.3,174.0L126.0,173.5L126.0,169.3L131.7,169.0L132.1,167.7L136.0,168.6L138.4,166.4L140.6,167.6L143.9,167.0L143.7,164.2L156.0,154.6L159.3,155.5L164.8,154.2L167.1,151.3L168.9,151.5L171.1,148.7L170.7,143.9L179.2,138.5L181.2,139.7L184.9,139.0L191.3,132.6L187.3,127.2L187.8,123.4L189.5,121.6L193.4,120.5L196.5,121.4L201.3,120.6L208.2,115.9L214.2,115.1L217.2,112.9L222.6,113.0L223.5,114.4L220.9,114.5L212.2,118.7L210.2,123.1L202.8,127.8L200.5,130.7L200.3,134.9L194.8,139.6L186.1,150.1L182.9,162.9L181.4,172.7L181.4,185.3L183.3,193.0L186.4,199.2L186.6,210.0L188.3,219.2L192.3,229.2L195.1,233.4L193.0,233.9L194.7,240.1L196.6,239.9L195.8,244.4L197.1,255.6L195.9,257.6L187.9,260.1L187.4,267.1L189.3,267.6L190.6,271.6L185.4,276.6L181.7,278.7L182.1,280.2L179.5,284.3L176.2,287.3L174.0,292.7L172.9,298.2L172.3,306.5L167.5,318.9L168.4,325.0Z","花蓮縣":"M-45.3,645.5L-44.1,643.3L-40.1,641.7L-39.4,636.6L-46.3,632.0L-47.7,628.7L-50.6,630.0L-53.1,626.8L-57.1,626.0L-56.8,622.3L-51.2,617.2L-45.7,611.2L-45.1,605.9L-49.0,601.9L-43.5,598.7L-38.6,597.0L-36.5,593.5L-42.2,589.7L-38.1,585.4L-38.3,583.6L-35.6,581.8L-33.8,575.7L-27.0,576.9L-25.5,574.7L-23.7,575.6L-18.9,574.9L-14.5,576.7L-11.3,573.0L-10.1,567.3L-11.5,564.3L-8.4,562.8L-7.4,559.6L-9.9,558.2L-9.4,554.2L-2.1,555.2L-1.9,553.2L2.3,549.9L5.8,551.3L7.8,549.9L8.9,545.4L11.1,541.5L10.8,537.9L14.2,530.3L13.2,525.8L15.2,522.7L15.7,515.6L12.2,504.5L5.8,498.8L5.3,495.8L12.1,491.7L11.8,484.5L13.8,483.3L15.2,474.3L18.0,470.7L19.2,465.6L22.6,464.1L23.5,460.8L21.4,454.7L25.7,452.5L25.9,448.4L24.6,443.5L26.3,434.8L25.1,431.9L22.5,431.8L21.4,425.9L24.0,421.9L25.9,416.4L28.4,411.7L27.8,407.0L31.4,403.9L32.3,404.6L34.9,401.0L39.2,397.3L38.1,394.1L40.0,391.7L40.8,388.0L37.2,387.4L31.3,382.3L27.3,381.4L29.3,374.4L28.7,368.2L34.3,367.3L39.8,362.3L46.8,360.7L46.7,357.6L44.8,353.5L47.5,350.0L47.5,347.1L51.6,344.5L56.8,343.6L55.5,335.9L61.8,330.8L62.6,326.8L67.8,326.7L71.0,322.3L70.4,320.1L71.2,314.4L73.0,310.8L75.9,308.9L79.9,312.1L85.8,314.2L89.5,317.2L97.1,316.2L101.2,318.2L102.6,317.6L106.1,320.0L107.1,322.3L119.0,325.0L119.8,320.4L124.4,315.3L124.8,308.6L127.5,307.3L132.5,313.9L136.9,314.1L140.3,317.7L143.2,316.8L144.0,319.0L146.6,318.8L151.1,321.1L160.0,322.3L164.2,325.1L168.4,325.0L167.1,328.6L163.5,332.2L160.7,336.8L160.0,341.4L155.4,346.6L152.3,347.5L148.9,353.0L140.0,358.5L136.9,362.6L135.4,367.6L135.9,372.9L137.7,377.2L136.7,381.7L133.8,386.1L128.1,390.2L123.7,397.4L123.0,401.7L124.6,409.1L126.8,413.8L130.9,418.0L132.1,421.4L130.8,424.2L128.7,423.5L128.5,427.6L124.3,430.8L120.3,438.2L121.8,444.8L120.1,450.6L119.6,459.9L118.0,468.0L114.9,477.8L110.9,486.1L110.0,493.1L110.8,499.5L107.1,509.3L105.2,510.8L103.9,514.6L105.2,519.0L103.1,525.7L102.0,533.4L100.5,534.1L98.6,541.5L98.4,551.0L97.4,557.1L93.2,564.6L90.7,576.2L91.8,584.2L93.8,586.9L90.7,592.1L88.7,602.1L84.3,603.4L82.3,600.3L79.0,600.6L74.9,599.3L73.0,602.4L70.8,602.7L66.9,607.0L64.2,613.4L61.3,617.6L63.4,624.2L67.8,625.6L61.9,633.8L61.2,637.2L58.5,638.1L57.8,641.2L54.5,645.9L54.9,654.1L49.6,659.5L50.2,661.3L47.7,666.2L48.8,668.8L45.9,670.7L46.1,673.1L42.5,683.0L39.4,682.9L37.6,687.3L40.4,691.1L38.4,695.6L39.1,701.3L37.2,704.2L33.4,704.1L28.2,705.5L24.7,708.2L22.4,706.3L23.1,703.0L18.0,697.6L15.0,698.5L12.8,695.2L7.3,693.6L7.5,690.3L3.7,683.9L3.4,679.6L1.3,675.3L-3.0,672.9L-7.1,674.1L-8.7,676.0L-13.3,675.6L-16.3,668.7L-22.3,668.7L-26.9,665.4L-30.6,665.7L-35.5,655.3L-35.6,651.1L-37.2,647.7L-42.3,644.4L-45.3,645.5Z","新竹縣":"M-57.4,128.1L-52.5,127.9L-51.3,126.0L-47.9,127.8L-42.6,126.0L-36.9,130.2L-36.0,134.2L-36.5,138.3L-33.0,140.7L-29.4,140.9L-27.3,142.6L-22.1,141.2L-22.3,144.9L-14.5,147.5L-13.6,146.1L-8.7,146.7L-7.2,153.3L-9.8,158.3L-2.8,162.0L-3.6,163.4L4.9,166.6L6.1,169.8L8.9,168.1L10.1,172.2L16.9,169.8L17.5,172.9L21.5,175.2L21.2,177.7L26.0,181.2L33.0,183.7L34.8,186.2L32.2,193.8L34.8,197.3L32.5,204.6L33.7,205.8L37.8,204.2L41.1,206.4L43.7,210.0L44.0,212.9L47.9,214.2L47.6,220.9L49.2,224.5L51.4,225.4L49.5,229.6L50.8,234.1L53.4,236.9L57.7,239.3L62.1,237.7L64.7,243.5L62.4,244.9L59.8,248.9L60.3,254.0L61.7,257.3L58.6,259.3L56.5,263.4L53.6,263.5L53.0,267.1L49.0,270.9L45.6,271.5L43.0,276.7L39.4,280.1L37.4,284.9L33.9,287.7L23.6,289.4L21.0,288.9L20.6,285.1L21.9,280.6L20.6,278.1L16.7,276.0L13.9,270.4L9.3,267.1L10.7,264.6L4.2,262.9L0.1,264.8L-2.4,264.1L-4.9,265.7L-10.3,264.5L-11.8,262.8L-14.1,264.4L-17.9,263.4L-25.2,267.6L-28.7,266.2L-32.8,267.1L-34.2,259.4L-31.0,257.5L-30.4,253.6L-35.4,248.5L-33.2,246.6L-31.8,241.0L-29.6,238.2L-32.3,230.9L-35.5,228.2L-38.1,230.2L-41.0,226.5L-45.0,224.7L-46.2,222.1L-51.1,221.1L-50.4,217.3L-54.2,217.8L-59.9,211.7L-60.2,208.8L-63.2,208.3L-60.8,204.5L-61.5,199.6L-66.3,202.1L-67.8,200.1L-71.9,199.6L-71.2,194.2L-68.8,189.3L-66.6,189.9L-62.7,185.8L-62.0,183.0L-59.3,183.6L-57.1,182.0L-57.5,179.3L-55.4,178.1L-49.5,181.2L-47.7,185.5L-44.0,184.0L-45.5,177.5L-47.5,173.9L-48.2,169.7L-53.3,165.1L-66.2,161.2L-72.4,155.4L-72.3,152.3L-69.0,148.5L-66.9,143.0L-64.8,140.3L-63.2,135.3L-58.9,128.2L-57.4,128.1Z"},"yilan":{"頭城鎮":"M325.3,145.9L323.4,145.6L319.2,136.0L310.9,132.1L303.0,122.6L289.7,121.0L303.5,114.8L307.2,110.0L306.4,101.8L312.1,96.3L321.0,92.7L330.8,93.6L341.5,82.8L334.7,73.6L338.4,64.0L345.2,62.2L350.1,63.7L362.6,60.3L365.4,56.5L380.2,52.9L385.5,49.2L396.1,51.7L391.9,51.9L376.9,59.1L371.9,68.5L361.1,74.6L357.1,79.5L356.8,86.5L336.7,106.9L330.3,122.3L325.3,145.9ZM395.3,129.8L384.2,129.2L387.5,122.8L395.3,129.8Z","礁溪鄉":"M289.7,121.0L303.0,122.6L310.9,132.1L319.2,136.0L323.4,145.6L317.2,153.2L312.5,152.0L301.7,165.0L296.8,160.1L289.1,160.2L283.1,166.5L273.1,160.2L259.6,157.7L253.8,158.5L241.8,152.4L229.5,152.7L230.6,145.0L247.3,143.7L251.5,140.7L261.0,141.1L260.6,136.4L270.4,129.0L281.6,120.1L289.7,121.0Z","壯圍鄉":"M323.4,145.6L325.3,145.9L324.1,162.3L325.5,177.0L332.4,194.3L321.3,196.8L303.7,195.4L304.1,182.7L308.3,182.5L309.8,175.0L301.7,165.0L312.5,152.0L317.2,153.2L323.4,145.6Z","宜蘭市":"M301.7,165.0L309.8,175.0L308.3,182.5L304.1,182.7L303.7,195.4L296.3,194.3L295.6,191.3L285.1,189.0L283.5,178.4L279.9,173.8L283.1,166.5L289.1,160.2L296.8,160.1L301.7,165.0Z","員山鄉":"M229.5,152.7L241.8,152.4L253.8,158.5L259.6,157.7L273.1,160.2L283.1,166.5L279.9,173.8L283.5,178.4L285.1,189.0L295.6,191.3L296.3,194.3L289.8,193.3L286.5,198.1L272.8,203.1L256.3,202.9L248.6,201.1L236.3,212.1L229.0,213.0L231.3,211.4L223.6,202.5L215.6,198.5L211.6,192.5L215.2,187.6L216.1,177.4L212.6,173.7L216.8,164.4L214.8,156.5L229.5,152.7Z","羅東鎮":"M291.6,206.5L294.6,199.6L297.6,207.7L316.6,219.1L315.3,222.5L303.0,219.7L294.1,220.9L290.9,217.7L291.6,206.5Z","五結鄉":"M296.3,194.3L303.7,195.4L321.3,196.8L332.4,194.3L333.8,217.0L337.4,232.8L332.3,233.6L326.4,227.9L322.1,229.1L321.0,218.2L316.6,219.1L297.6,207.7L294.6,199.6L286.5,198.1L289.8,193.3L296.3,194.3Z","三星鄉":"M286.5,198.1L294.6,199.6L291.6,206.5L278.6,211.4L277.7,219.3L283.1,219.5L278.3,228.9L269.6,230.0L267.3,234.6L256.9,236.6L241.0,237.4L231.9,235.9L229.6,243.2L221.8,237.1L216.1,239.7L212.8,235.6L200.7,234.2L215.3,221.7L229.0,213.0L236.3,212.1L248.6,201.1L256.3,202.9L272.8,203.1L286.5,198.1Z","冬山鄉":"M291.6,206.5L290.9,217.7L294.1,220.9L303.0,219.7L315.3,222.5L316.6,219.1L321.0,218.2L322.1,229.1L327.3,235.2L326.5,242.4L321.1,245.0L319.5,252.1L313.3,256.0L312.1,257.1L294.3,246.6L278.6,246.9L262.8,242.6L256.9,236.6L267.3,234.6L269.6,230.0L278.3,228.9L283.1,219.5L277.7,219.3L278.6,211.4L291.6,206.5Z","大同鄉":"M211.6,192.5L215.6,198.5L223.6,202.5L231.3,211.4L229.0,213.0L215.3,221.7L200.7,234.2L212.8,235.6L216.1,239.7L221.8,237.1L229.6,243.2L231.9,235.9L241.0,237.4L256.9,236.6L262.8,242.6L278.6,246.9L278.3,252.2L283.3,260.9L295.8,270.8L289.9,275.1L284.0,274.8L278.2,268.9L275.9,271.6L269.0,266.9L261.2,271.1L256.8,277.6L241.4,277.0L233.2,281.3L225.8,280.2L209.1,299.7L203.3,298.7L200.3,305.2L192.1,312.4L182.3,312.2L177.0,321.6L167.1,325.6L161.1,323.4L157.3,328.7L158.6,334.0L154.0,344.1L149.3,348.1L149.0,355.9L143.7,359.0L138.8,372.6L115.3,376.7L107.3,380.5L103.1,369.3L98.6,367.2L90.2,368.9L85.0,364.5L85.1,345.3L80.1,341.4L83.6,333.3L89.6,327.5L94.4,318.6L99.8,317.6L106.7,311.2L107.6,305.1L112.5,304.8L116.1,298.0L121.4,294.5L118.1,280.5L126.5,271.2L122.0,261.2L126.9,254.8L134.2,253.3L140.3,238.0L145.6,229.4L143.8,225.7L149.7,217.5L159.5,217.2L165.6,217.5L175.0,211.6L187.0,209.5L190.5,200.1L211.6,192.5Z","蘇澳鎮":"M322.1,229.1L326.4,227.9L332.3,233.6L337.4,232.8L343.3,246.7L349.2,272.6L351.2,290.8L349.3,295.0L335.7,299.3L334.8,311.2L340.1,313.4L340.4,318.8L325.9,333.5L315.2,346.8L305.3,334.3L308.3,330.9L322.5,325.4L329.6,306.2L329.8,301.6L339.2,290.5L332.3,282.9L322.6,278.7L322.7,267.2L313.3,256.0L319.5,252.1L321.1,245.0L326.5,242.4L327.3,235.2L322.1,229.1Z","南澳鄉":"M313.3,256.0L322.7,267.2L322.6,278.7L332.3,282.9L339.2,290.5L329.8,301.6L329.6,306.2L322.5,325.4L308.3,330.9L305.3,334.3L315.2,346.8L311.8,355.7L309.1,377.9L301.1,398.5L302.5,409.4L295.4,409.7L288.4,404.9L273.2,402.8L259.9,395.7L255.0,397.2L247.6,389.7L241.6,390.7L233.5,379.9L228.0,383.3L227.9,392.9L220.1,401.7L218.5,409.2L198.6,405.1L196.9,401.0L179.9,394.2L168.5,396.2L162.4,391.3L152.4,387.5L145.4,382.2L138.8,372.6L143.7,359.0L149.0,355.9L149.3,348.1L154.0,344.1L158.6,334.0L157.3,328.7L161.1,323.4L167.1,325.6L177.0,321.6L182.3,312.2L192.1,312.4L200.3,305.2L203.3,298.7L209.1,299.7L225.8,280.2L233.2,281.3L241.4,277.0L256.8,277.6L261.2,271.1L269.0,266.9L275.9,271.6L278.2,268.9L284.0,274.8L289.9,275.1L295.8,270.8L283.3,260.9L278.3,252.2L278.6,246.9L294.3,246.6L312.1,257.1L313.3,256.0Z"}};
+
+const civicMapInfo = {
+  north: {
+    label: "臺灣北部與東北部", box: "-47 0 372 380", sea: [233, 247],
+    spots: {
+      "桃園市": [12, 133], "新北市": [116, 127], "臺北市": [103, 79],
+      "基隆市": [162, 70, 216, 63], "宜蘭縣": [148, 213], "新竹縣": [8, 249], "花蓮縣": [133, 356]
+    }
+  },
+  yilan: {
+    label: "宜蘭縣鄉鎮市", box: "48 25 396 410", sea: [375, 286],
+    spots: {
+      "頭城鎮": [341, 98], "礁溪鄉": [270, 143], "壯圍鄉": [319, 170, 372, 156],
+      "宜蘭市": [295, 178, 365, 183], "員山鄉": [249, 184],
+      "羅東鎮": [306, 211, 367, 210], "五結鄉": [329, 211, 380, 233],
+      "三星鄉": [242, 225], "冬山鄉": [283, 246], "大同鄉": [157, 276],
+      "蘇澳鎮": [334, 283], "南澳鄉": [253, 341]
+    }
+  }
+};
+
+const highlightedPlaces = ["宜蘭縣", "宜蘭市", "羅東鎮", "大同鄉"];
+const mapSelections = { north: "宜蘭縣", yilan: "宜蘭市" };
+
+function placeType(name, layer) {
+  if (layer === "yilan") return name.endsWith("市") ? "city" : name.endsWith("鎮") ? "town" : "rural";
+  if (["新北市", "桃園市", "臺北市"].includes(name)) return "metro";
+  return name.endsWith("縣") ? "county" : "city";
+}
+
+function placeDetails(name, layer) {
+  const type = placeType(name, layer);
+  if (layer === "north") {
+    if (type === "metro") return ["直轄市", `${name}政府｜${name}議會`, "全臺的直轄市與縣、與縣同級的市，都是地方自治團體。"];
+    if (type === "city") return ["與縣同級的市", `${name}政府｜${name}議會`, "基隆市與宜蘭縣同級，也與縣轄的宜蘭市不同級。"];
+    return ["縣", `${name}政府｜${name}議會`, name === "宜蘭縣" ? "宜蘭市、羅東鎮與大同鄉是宜蘭縣所轄的不同鄉鎮市。" : "縣政府與縣議會是同一層級的行政與立法機關。"];
+  }
+  const level = { city: "縣轄市", town: "縣轄鎮", rural: "縣轄鄉" }[type];
+  const example = {
+    "宜蘭市": "宜蘭市的「市」與基隆市、新北市的「市」代表不同層級。",
+    "羅東鎮": "北成國小、羅東高商周邊的通學改善案例在羅東鎮，縣府是該工程規畫的公部門之一。",
+    "大同鄉": "大同鄉是宜蘭縣的山地鄉，和新北市烏來區所屬層級不同。"
+  }[name] ?? "宜蘭縣轄下的鄉、鎮、市同級。民眾可依法選出地方首長與民意代表。";
+  return [level, `${name}公所｜${name}民代表會`, example];
+}
+
+function mapDrawing(layer, mode = "interactive") {
+  const info = civicMapInfo[layer];
+  const selected = mapSelections[layer];
+  const [x, y, w, h] = info.box.split(" ").map(Number);
+  const active = mode === "hero" ? "宜蘭縣" : mode === "quiz" ? "" : selected;
+  const shapes = Object.entries(civicGeography[layer]).map(([name, path]) =>
+    `<path class="region ${placeType(name, layer)}${name === active ? " selected" : ""}" d="${path}"
+      ${mode === "interactive" ? `data-place="${name}"` : ""} fill-rule="evenodd"/>`
+  ).join("");
+  const labels = Object.entries(info.spots).filter(([name]) => mode !== "hero" || ["新北市", "基隆市", "宜蘭縣", "花蓮縣"].includes(name))
+    .map(([name, [cx,cy,lx,ly]]) => `<g class="map-label" ${mode === "interactive" ? `data-place="${name}"` : ""}>
+      ${lx ? `<path d="M${cx},${cy} L${lx - 12},${ly}"/><circle cx="${cx}" cy="${cy}" r="2.7"/>` : ""}
+      <text x="${lx ?? cx}" y="${ly ?? cy}">${name}</text></g>`).join("");
+  return `<svg viewBox="${info.box}" aria-hidden="true" focusable="false">
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" class="civic-water"/>
+    <g class="civic-grid">${[1,2,3,4].map(i => `<path d="M${x+w*i/5} ${y}v${h} M${x} ${y+h*i/5}h${w}"/>`).join("")}</g>
+    ${shapes}${labels}
+    <text class="map-sea-label" x="${info.sea[0]}" y="${info.sea[1]}">太平洋</text>
+    <g class="map-north" transform="translate(${x+w-29},${y+36})"><text y="-9">北</text><path d="M0,0 l-5,12 h10 Z M0,12 v13"/></g>
+  </svg>`;
+}
+
+function mapLegend(layer) {
+  const colors = layer === "north"
+    ? [["metro", "直轄市"], ["county", "縣"], ["city", "與縣同級的市"]]
+    : [["city", "縣轄市"], ["town", "縣轄鎮"], ["rural", "縣轄鄉"]];
+  return `<ul class="map-colors" aria-label="行政區圖例">
+    ${colors.map(([type, label]) => `<li><span class="chip ${type}" aria-hidden="true"></span>${label}</li>`).join("")}</ul>`;
+}
+
+function mapBody(layer) {
+  const selected = mapSelections[layer];
+  const [type, offices, note] = placeDetails(selected, layer);
+  return `<div class="map-layout">
+    <div>${mapDrawing(layer)}${mapLegend(layer)}</div>
+    <div class="map-tools">
+      <div class="place-controls" role="group" aria-label="選擇行政區">
+        ${Object.keys(civicMapInfo[layer].spots).map(name => `<button type="button" data-place="${name}"
+          aria-pressed="${name === selected}">${name}</button>`).join("")}
+      </div>
+      <div class="place-card reading" role="status"><strong>${selected} · ${type}</strong>
+        <p class="place-offices">${offices}</p><p class="place-note">${note}</p></div>
+    </div>
+  </div>`;
+}
+
+function interactiveMap() {
+  return `<div class="civic-map" data-map="north">
+    <div class="switcher" role="group" aria-label="地圖範圍">
+      ${Object.entries(civicMapInfo).map(([key, label]) => `<button type="button" data-map-layer="${key}"
+        aria-pressed="${key === "north"}">${label.label}</button>`).join("")}
+    </div>
+    <div class="map-body">${mapBody("north")}</div>
+    <p class="source">教學用行政區簡圖 · 底圖 <a href="https://github.com/g0v/twgeojson" target="_blank" rel="noopener">g0v/twgeojson（CC0）</a>。行政區名稱依現行制度標示。</p>
+  </div>`;
+}
+
+function selectPlace(atlas, name) {
+  const layer = atlas.dataset.map;
+  if (!Object.hasOwn(civicMapInfo[layer].spots, name)) return;
+  mapSelections[layer] = name;
+  for (const node of atlas.querySelectorAll("[data-place]")) {
+    const active = node.dataset.place === name;
+    if (node.tagName === "BUTTON") node.setAttribute("aria-pressed", String(active));
+    else if (node.classList.contains("region")) node.classList.toggle("selected", active);
+  }
+  const [type, offices, note] = placeDetails(name, layer);
+  atlas.querySelector(".place-card strong").textContent = `${name} · ${type}`;
+  atlas.querySelector(".place-offices").textContent = offices;
+  atlas.querySelector(".place-note").textContent = note;
+}
+
+function mapSnapshot() {
+  return `<div class="quiz-map">${mapDrawing("north", "quiz")}${mapLegend("north")}
+    <p>另有宜蘭市，位置在宜蘭縣內。</p></div>`;
+}
+
+function heroMap() {
+  return `<figure class="hero-visual civic-cover">
+    ${mapDrawing("north", "hero")}
+    <figcaption>宜蘭縣與臺灣北部與東北部 · 行政區簡圖</figcaption>
+  </figure>`;
+}
+
+</script>
+<script>
+"use strict";
+
+const citations = {
+  yilan: ["宜蘭縣政府｜115 年 1 月 30 日規劃說明", "https://www.e-land.gov.tw/News_Content.aspx?_CSN=4717&n=2720&s=392147"],
+  election: ["中央選舉委員會｜115 年地方選舉公告", "https://info.cec.gov.tw/vote2026/article/content/?target=%2Farticle%2FA0046"],
+  electionDay: ["中央選舉委員會｜全國性公投投票日期與工作程序", "https://www.cec.gov.tw/central/article/64320"],
+  results: ["中央選舉委員會｜第 22 案結果公告", "https://web.cec.gov.tw/central/article/66571"],
+  scheduling: ["全國法規資料庫｜公民投票法第 23 條修正", "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195391"],
+  law: ["全國法規資料庫｜公民投票法第 29 條", "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020050&flno=29"],
+  curriculum: ["國家教育研究院｜社會領域課程綱要", "https://stv.naer.edu.tw/data/course_outline/pta_18535_6408773_60398.pdf"]
+};
+
+function sourceLinks(...keys) {
+  return `<p class="source">${keys.map(key => {
+    const [label, url] = citations[key];
+    return `<a href="${url}" target="_blank" rel="noopener">${label}</a>`;
+  }).join(" · ")}</p>`;
+}
+
+function table(caption, columns, rows) {
+  return `<div class="table-wrap"><table><caption>${caption}</caption>
+    <thead><tr>${columns.map(value => `<th scope="col">${value}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map(([heading, ...entries]) => `<tr><th scope="row">${heading}</th>${entries.map(value => `<td>${value}</td>`).join("")}</tr>`).join("")}</tbody>
+    </table></div>`;
+}
+
+const governmentRows = [
+  ["直轄市", "市政府", "市議會"],
+  ["縣／與縣同級的市", "縣政府／市政府", "縣議會／市議會"],
+  ["縣轄鄉／鎮／市", "鄉公所／鎮公所／市公所", "鄉民代表會／鎮民代表會／市民代表會"],
+  ["直轄市山地原住民區", "區公所", "區民代表會"]
+];
+
+const roadFacts = [
+  ["地點", "宜蘭縣羅東鎮北成國小、羅東高商及全民運動館周邊"],
+  ["中央的角色", "內政部國土管理署於 114 年 8 月核定補助"],
+  ["地方的角色", "宜蘭縣政府規畫串聯步行路網，於 115 年 1 月 30 日舉辦地方說明會"],
+  ["規畫內容", "改善範圍約 1,136 公尺，規畫包含步行動線、家長接送與停車管理"]
+];
+
+const officialVotes = { total: 20003835, yes: 7434677, no: 4557768 };
+const numberText = new Intl.NumberFormat("zh-TW");
+
+function resultTable() {
+  return table("全國性公投第 22 案計票資料", ["項目", "人數或票數"], [
+    ["全體投票權人", numberText.format(officialVotes.total)],
+    ["有效同意票", numberText.format(officialVotes.yes)],
+    ["有效不同意票", numberText.format(officialVotes.no)]
+  ]);
+}
+
+function electionTable() {
+  return table("115 年 11 月 28 日，同日舉行的兩種投票", ["活動", "票的用途", "年齡門檻"], [
+    ["地方公職人員選舉", "選出地方首長或民意代表，例如宜蘭縣長與縣議員", "年滿 20 歲"],
+    ["全國性公民投票第 22 案", "就能源政策提案投同意票或不同意票", "年滿 18 歲"]
+  ]);
+}
+
+const organizers = {
+  powers: {
+    title: "分類思考圖｜一件事，先看權責",
+    direction: "根據每件事的範圍及需求，把它放在中央、地方或需要協作的位置。",
+    flow: false,
+    labels: ["跨層級協作", "中央為主", "地方依規處理"],
+    boxes: [
+      ["代表國家與他國談判", 1, "外交需要代表全國一致對外。"],
+      ["依當地災情研判停止上班上課", 2, "風雨與交通條件因地而異，地方依規定研判。"],
+      ["中央補助、地方規畫辦理河川整治", 0, "同時找資源提供者和執行者。"]
+    ],
+    takeaway: "先判斷事務需不需要全國一致，再看地方差異與協作需求。這是在辨認中央與地方的垂直分權。"
+  },
+  budget: {
+    title: "權責流程圖｜從規畫到追蹤",
+    direction: "用假設的縣管通學工程，排出合理的政府分工。議會的監督也會持續到執行後。",
+    flow: true,
+    labels: ["縣議會審議預算", "議員詢問進度，監督成效", "縣府規畫、提出預算", "縣府依預算執行"],
+    boxes: [
+      ["提出改善案", 2, "先找實際規畫與推動服務的行政機關。"],
+      ["把關經費", 0, "注意編列預算與審議預算的角色不同。"],
+      ["推動工程", 3, "施工執行是行政工作，可依法由縣府辦理。"],
+      ["追蹤結果", 1, "對行政機關質詢與監督是民意代表的職權。"]
+    ],
+    takeaway: "縣府負責規畫與執行，縣議會審議預算並監督。這是同一層級的水平分權。"
+  },
+  fairness: {
+    title: "概念分類圖｜什麼樣的投票才公平？",
+    direction: "觀察每個情境的問題，對照它最直接影響的投票原則。",
+    flow: false,
+    labels: ["直接", "普通", "無記名", "平等"],
+    boxes: [
+      ["自行規定只有繳社團費的合格選民可投票", 1, "重點在誰能參加。"],
+      ["准許幹部的票算兩票", 3, "重點在同一票種的每一票是否等值。"],
+      ["小組長代替其他組員決定圈選誰", 0, "重點在誰親自作決定。"],
+      ["每張選票要寫下投票者的姓名", 2, "重點在能否從選票辨認個人選擇。"]
+    ],
+    takeaway: "投票的公平也取決於資格、票值、本人選擇及投票保密。公開開票可讓大家核對總票數，同時保護每人的選擇。"
+  }
+};
+
+function organizer(key) {
+  const content = organizers[key];
+  const saved = data.organizers[key] ?? [];
+  return `<section class="panel inquiry-panel">
+    <h2>${content.title}</h2><p>${content.direction}</p>
+    ${content.flow ? "" : `<ul class="category-bank" aria-label="可選類別">${content.labels.map(label => `<li>${label}</li>`).join("")}</ul>`}
+    <form data-organizer="${key}">
+      <ol class="thinking-grid ${content.flow ? "has-flow" : ""}" style="--steps:${content.boxes.length}">
+        ${content.boxes.map(([label], i) => `<li class="thinking-cell"><label for="${key}-${i}">${label}</label>
+          <select id="${key}-${i}" required><option value="">請選一張卡</option>
+          ${content.labels.map((answer, j) => `<option value="${j}"${saved[i] === j ? " selected" : ""}>${answer}</option>`).join("")}
+          </select><small class="cell-feedback" aria-live="polite"></small></li>`).join("")}
+      </ol>
+      <button type="submit" class="button outline">核對思考圖</button>
+      <div class="feedback" role="status" tabindex="-1"></div>
+    </form>
+  </section>`;
+}
+
+function checkOrganizer(form) {
+  const key = form.dataset.organizer;
+  const { boxes, takeaway } = organizers[key];
+  const selections = Array.from(form.querySelectorAll("select"), select => select.value === "" ? null : Number(select.value));
+  let correct = 0;
+  form.querySelectorAll(".cell-feedback").forEach((cell, i) => {
+    const matches = selections[i] === boxes[i][1];
+    if (matches) correct += 1;
+    cell.textContent = matches ? "判斷正確" : boxes[i][2];
+    cell.dataset.state = matches ? "good" : "try";
+  });
+  const feedback = form.querySelector(".feedback");
+  feedback.className = correct === boxes.length ? "feedback good" : "feedback try";
+  feedback.textContent = correct === boxes.length ? takeaway : `已選對 ${correct}／${boxes.length} 格。看看提示，再試一次。`;
+  feedback.focus();
+}
+
+const evidenceCards = [
+  ["校門口", "放學時段記錄到 12 次人車交會，最值得先查行人等候區是否足夠。", 12],
+  ["公車站", "放學時段記錄到 6 次人車交會，可檢查排隊行人是否被迫走入車道。", 6],
+  ["店家卸貨處", "放學時段記錄到 8 次人車交會，可對照卸貨時段，聽取店家的需求。", 8]
+];
+
+function streetSketch() {
+  return `<div class="sketch" data-sketch>
+    <p class="source">模擬路口圖 · 位置與觀察數字皆為練習設定</p>
+    <div class="sketch-display">
+      <svg viewBox="0 0 620 254" aria-hidden="true"><rect width="620" height="254" fill="#edf2ea"/>
+        <rect x="0" y="101" width="620" height="60" rx="3" fill="#334761"/>
+        <rect x="343" y="0" width="66" height="254" fill="#334761"/>
+        <path d="M0 131h620 M376 0v254" fill="none" stroke="#e5e7e6" stroke-width="2" stroke-dasharray="12 7"/>
+        <rect x="31" y="22" width="161" height="56" rx="7" fill="#d1dfec" stroke="#58738f" stroke-width="2"/>
+        <rect x="209" y="176" width="94" height="56" rx="7" fill="#dae5da" stroke="#527263" stroke-width="2"/>
+        <rect x="442" y="31" width="144" height="47" rx="7" fill="#f1dfc5" stroke="#93714a" stroke-width="2"/>
+        <path d="M313 104h20 M313 114h20 M313 124h20 M313 134h20 M313 144h20 M313 154h20" stroke="#f9f8ed" stroke-width="5"/>
+      </svg>
+      ${evidenceCards.map(([name], index) => `<button type="button" class="sketch-pin" data-sketch-point="${index}"
+        aria-pressed="${index === data.sketch}">${name}</button>`).join("")}
+    </div>
+    <p class="reading sketch-result" role="status">${evidenceCards[data.sketch][1]}</p>
+  </div>`;
+}
+
+const actions = [
+  ["觀察與證據", "你在哪個位置看到什麼？寫出時段或一筆資料。", "例：模擬紀錄中，校門口的放學時段記錄到 12 次人車交會。"],
+  ["主張與理由", "你建議怎麼做？如何同時回應至少兩種人的需求？", "例：先試行行人等候區，並與店家商量調整卸貨時段。"],
+  ["行動管道", "你會怎麼提出意見，給哪個機關或對象？", "例：請學校彙整意見，向道路管理機關提出書面建議。"],
+  ["追蹤成效", "你要用什麼資料判斷改善有沒有效？", "例：在相近時段比較前後人車交會次數，並蒐集學生、家長與店家的回饋。"]
+];
+
+function actionPlan() {
+  return `<section class="panel inquiry-panel">
+    <h2>行動思考圖｜完成我的通學提案</h2>
+    <p>參考模擬路口圖和各方意見，從證據寫到行動。這份練習只在瀏覽器中儲存。</p>
+    <form data-plan>
+      ${actions.map(([label, instruction, placeholder], i) => `<div class="plan-field">
+        <label for="plan-${i}"><strong>${label}</strong>　${instruction}</label>
+        <textarea id="plan-${i}" data-plan-field="${i}" maxlength="300" required placeholder="${placeholder}">${escapeHtml(data.plan[i] ?? "")}</textarea></div>`).join("")}
+      <button class="button outline" type="submit">儲存並核對提案</button>
+      <div class="feedback" role="status" tabindex="-1"></div>
+    </form>
+  </section>`;
+}
+
+function teacherGuide() {
+  return `<details class="teacher-guide">
+    <summary>教師參考｜文本分析與 108 課綱對照</summary>
+    <p><strong>核心提問</strong>　當相同的公共問題出現在不同地方，怎麼找到有權處理的機關，並讓意見有機會影響決策？</p>
+    <p><strong>概念通則</strong>　地方自治讓政策回應在地差異。分權與程序使權力可受監督。公民透過合宜管道帶入不同需求與證據，能促進公共決策的回應與檢驗。</p>
+    ${table("兩課與四站的學習證據", ["歷程", "文本、概念與課綱", "可觀察的表現"], [
+      ["投入", "L05 第 184–187、192 頁 · 地方自治及垂直分權 · 公 Be-IV-1、3", "從新聞情境與地圖辨認層級，說明層級和權責的關聯。"],
+      ["聚焦", "L05 第 188–193 頁 · 水平分權及府會監督 · 公 Be-IV-1、3", "用真實地方案例區分中央與地方合作，再用模擬流程圖解釋縣府、縣議會的分工。"],
+      ["組織", "L06 第 194–203 頁 · 人民主權及程序公平 · 公 Cc-IV-1、2、3", "交叉比對票種與資格，用公告數據檢驗公投門檻，辨識投票原則。"],
+      ["遷移", "L06 第 196、201、207 頁 · 參與及公共利益 · 公 Cc-IV-1、Ca-IV-2、3", "就新情境提出有證據的方案，選擇參與管道並設計追蹤指標。"]
+    ])}
+    <p><strong>學習表現</strong>　社 1b-IV-1 應用概念解析生活。公 1c-IV-1 以公民知識提出見解。社 3b-IV-3 運用圖表、地圖及數據呈現探究結果。</p>
+    <p><strong>評量方式</strong>　每站有即時回饋。通學提案供自評及課堂討論，25 題單選檢核則依主題及能力顯示表現。</p>
+    ${sourceLinks("curriculum")}
+  </details>`;
+}
+
+const skillBands = ["概念辨識", "資料判讀", "權責與程序分析", "生活應用與評估"];
+const quizSkills = [2,0,1,0,3,2,0,0,2,2,1,3,0,2,1,1,1,2,2,3,3,3,3,3,3];
+
+function quizEvidence(index) {
+  switch (index) {
+    case 2: return mapSnapshot();
+    case 6: return table("宜蘭縣與羅東鎮", ["行政區", "行政機關", "立法機關"], [
+      ["宜蘭縣", "縣政府", "縣議會"], ["羅東鎮", "鎮公所", "鎮民代表會"]
+    ]);
+    case 10: return table("宜蘭通學環境改善｜縣府公布的規畫資訊", ["項目", "公告摘要"], roadFacts) + sourceLinks("yilan");
+    case 14: return electionTable() + sourceLinks("election", "electionDay");
+    case 15: return resultTable() + sourceLinks("results");
+    case 16: return table("模擬公投開票數據", ["投票權人", "有效同意票", "有效不同意票"], [
+      ["1,200 人", "280 票", "210 票"]
+    ]);
+    case 21: return table("同一議題的兩份資料", ["資料", "內容"], [
+      ["甲 · 群組轉傳", "聲稱所有居民都支持改設接送區，沒有標明原始來源。"],
+      ["乙 · 課堂訪談", "列出訪問日期、方式與人數，但只有部分家長參與。"]
+    ]);
+    case 23: return table("模擬路口觀察｜放學 20 分鐘", ["位置", "人車交會"], evidenceCards.map(([name,, count]) => [name, `${count} 次`]));
+    default: return "";
+  }
+}
+
+</script>
+<script>
+"use strict";
+
+const storageKey = "yilan-civic-inquiry-l05-l06-v2";
+const root = document.querySelector("main");
+const optionLetters = ["A", "B", "C", "D"];
+let data = readProgress();
+let submittedQuestion = null;
+
+function readProgress() {
+  const empty = { completed: [], answers: [], organizers: {}, plan: [], sketch: 0 };
+  try {
+    const stored = JSON.parse(localStorage.getItem(storageKey));
+    if (!stored || typeof stored !== "object") return empty;
+    const completed = Array.isArray(stored.completed) ? stored.completed.slice(0, stations.length) : [];
+    const firstGap = completed.findIndex((item, i) => item !== i);
+    if (firstGap >= 0) completed.length = firstGap;
+    const answers = Array.isArray(stored.answers)
+      ? stored.answers.slice(0, quiz.length).filter(item => Number.isInteger(item) && item >= 0 && item < 4)
+      : [];
+    const savedOrganizers = Object.fromEntries(Object.entries(organizers).map(([key, content]) => [
+      key, content.boxes.map((_, i) => validChoice(stored.organizers?.[key]?.[i], content.labels.length))
+    ]));
+    const plan = actions.map((_, i) => typeof stored.plan?.[i] === "string" ? stored.plan[i].slice(0, 300) : "");
+    return { completed, answers, organizers: savedOrganizers, plan, sketch: validChoice(stored.sketch, evidenceCards.length) ?? 0 };
+  } catch {
+    return empty;
+  }
+}
+
+function validChoice(value, count) {
+  return Number.isInteger(value) && value >= 0 && value < count ? value : null;
+}
+
+function saveProgress() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(data));
+  } catch {
+    // In restricted browsing contexts, progress stays available for the current page session.
+  }
+}
+
+function stationUrl(index) {
+  return `#station-${index + 1}`;
+}
+
+function escapeHtml(value) {
+  return value.replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]);
+}
+
+function quizLinkLabel() {
+  if (data.answers.length === quiz.length) return "查看檢核結果";
+  return data.answers.length > 0 ? "繼續 25 題檢核" : "開始 25 題檢核";
+}
+
+function nextStudyLink() {
+  return data.completed.length === stations.length
+    ? `<a class="button light" href="#quiz">${quizLinkLabel()}</a>`
+    : `<a class="button light" href="${stationUrl(data.completed.length)}">${data.completed.length ? `繼續第 ${data.completed.length + 1} 站` : "從第 1 站開始"}</a>`;
+}
+
+function showHome() {
+  const route = stations.map((station, i) => {
+    const finished = i < data.completed.length;
+    const unlocked = i <= data.completed.length;
+    const content = `<span class="route-stage">${station.stage}</span><h3>${station.short}</h3><p>${station.summary}</p>
+      <span class="status">${finished ? "已完成 · 可複習" : unlocked ? "可以開始" : "完成前一站後開放"}</span>`;
+    const style = `style="--accent:${station.color};--tint:${station.tint}"`;
+    const card = unlocked
+      ? `<a class="route-card" ${style} href="${stationUrl(i)}">${content}</a>`
+      : `<div class="route-card" ${style} aria-disabled="true">${content}</div>`;
+    return `<li>${card}</li>`;
+  }).join("");
+
+  return `
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="hero-kicker">八年級公民自學</p>
+        <h1 id="page-title">公共問題<span>找誰？怎麼參與？</span></h1>
+        <p class="desc">從颱風停課、羅東通學到同日選舉與公投，辨認誰有權處理，也練習用證據參與公共決策。</p>
+        ${nextStudyLink()}
+      </div>
+      ${heroMap()}
+    </section>
+    <section aria-labelledby="route-title">
+      <div class="route-head"><h2 id="route-title">你的學習路線</h2><p>已完成 ${data.completed.length}／${stations.length} 站</p></div>
+      <ol class="route">${route}</ol><p class="route-thinking">每一站都用這個順序推理：先找有權處理的機關，再選參與管道，最後用證據追蹤結果。</p>
+    </section>
+    <section class="band">
+      <div><h2>學後檢核 · 25 題</h2><p>完成四站後，練習讀地圖和公告、分析政府權責與投票規則。每一題送出後都能看解析。</p></div>
+      ${data.completed.length === stations.length ? `<a class="button" href="#quiz">${quizLinkLabel()}</a>` : ""}
+    </section>
+    ${teacherGuide()}`;
+}
+
+function sidebar(active) {
+  const links = stations.map((station, i) => {
+    const number = i < data.completed.length ? '<span aria-label="已完成">✓</span>' : i + 1;
+    const content = `<span class="number">${number}</span><span>${station.short}</span>`;
+    return i <= data.completed.length
+      ? `<a href="${stationUrl(i)}"${i === active ? ' aria-current="step"' : ""}>${content}</a>`
+      : `<span class="blocked" title="完成前一站後開放">${content}</span>`;
+  }).join("");
+  return `<nav class="sidebar" aria-label="學習路線">
+    <a class="home-link" href="#home">自學首頁</a>
+    <p>學習進度 ${data.completed.length}／${stations.length} 站</p>
+    <progress value="${data.completed.length}" max="${stations.length}" aria-label="學習進度"></progress>
+    ${links}
+    <a class="quiz-nav" href="#quiz"${active === "quiz" ? ' aria-current="page"' : ""}>學後檢核 · 25 題</a>
+  </nav>`;
+}
+
+function layout(active, content) {
+  return `<div class="layout">${sidebar(active)}<div class="study stack">${content}</div></div>`;
+}
+
+function switches(key, prompt) {
+  const [first] = lessonViews[key];
+  return `<div class="switcher" role="group" aria-label="${prompt}">
+    ${lessonViews[key].map(([label], i) =>
+      `<button type="button" data-view="${key}" data-index="${i}" aria-controls="read-${key}" aria-pressed="${i === 0}">${label}</button>`
+    ).join("")}
+  </div>
+  <div class="reading" id="read-${key}" aria-live="polite">${reading(first)}</div>`;
+}
+
+function reading([, ...paragraphs]) {
+  return paragraphs.map(line => `<p>${line}</p>`).join("");
+}
+
+function showLessonContent(index) {
+  if (index === 0) return `
+    <section class="panel">
+      <h2>同一個颱風，兩地可以作不同決定嗎？</h2>
+      <p>假設同一場颱風接近，甲地山路可能中斷，乙地交通仍能通行。在看說明前，先猜一猜：如果各地一律採相同安排，可能忽略了哪些情況？</p>
+      ${switches("powers", "中央與地方權責的三個例子")}
+      <p class="source">L05 第 184–186、191 頁 · 《天然災害停止上班及上課作業辦法》</p>
+    </section>
+    <section class="panel">
+      <h2>地圖上，三個「市」在哪一層？</h2>
+      <p>先點選新北市、基隆市與宜蘭縣。切換到宜蘭縣圖層，再點宜蘭市、羅東鎮與大同鄉，觀察行政區的位置、隸屬和機關名稱。</p>
+      ${interactiveMap()}
+      <details><summary>同樣名為「區」，自治地位就一樣嗎？</summary>
+        <p>以新北市為例，板橋區是一般區，區公所為市政府派出機關，區長由市長依法任用。烏來區是直轄市山地原住民區，具有地方自治團體地位，依法設區公所與區民代表會，選區長和代表。</p>
+        <p>村（里）有民選村（里）長。判斷該區域是否為地方自治團體，仍要看法律規定。</p>
+      </details>
+      <p class="source">L05 第 186–187、192 頁 · 《地方制度法》第 14、58、59、83-2 條</p>
+    </section>
+    ${organizer("powers")}`;
+
+  if (index === 1) return `
+    <section class="panel civic-news">
+      <p class="topic-marker">宜蘭時事 · 115 年 1 月 30 日</p>
+      <h2>羅東通學路網，誰提供資源？誰負責規畫？</h2>
+      <p>宜蘭縣政府在羅東高商辦理步行環境改善說明會。從公告找出補助與在地規畫分別由誰負責，再想一想：接送動線要改變時，誰的意見應被聽見？</p>
+      ${table("宜蘭通學環境改善｜縣府公布的規畫資訊", ["項目", "公告摘要"], roadFacts)}
+      <p class="source">這份資料是當時的規畫說明。判斷工程目前進度或改善效果，需要再查新公告或現場資料。</p>
+      ${sourceLinks("yilan")}
+    </section>
+    <section class="panel">
+      <h2>同一層級，誰執行？誰監督？</h2>
+      ${table("地方政府的行政與立法", ["層級", "行政機關", "立法機關"], governmentRows)}
+      <p class="notes">同一層級內，行政機關規畫、提供公共服務，也可依法辦理委辦事項。立法機關議決預算及自治條例，民意代表能質詢與監督。地方自治機關行使地方行政與立法職權，設在各地的法院仍屬國家司法體系。</p>
+      <details><summary>自治條例由誰通過？能用在哪裡？</summary><p>自治條例由地方立法機關通過，由地方行政機關公布。條例可處理地方自治事項，仍須符合適用的上位法規。</p></details>
+      ${switches("services", "日常服務的權責機關")}
+      <p class="source">L05 第 188–193 頁 · 《地方制度法》第 25、30、35–37、40 條</p>
+    </section>
+    ${organizer("budget")}`;
+
+  if (index === 2) return `
+    <section class="panel civic-news">
+      <p class="topic-marker">全國時事 · 115 年 11 月 28 日</p>
+      <h2>同一天領到不同選票，各是用來做什麼？</h2>
+      ${electionTable()}
+      <p>年齡只是資格的一部分，還要核對國籍、居住等法定條件。兩種投票能在同一天舉行，也各有用途與計票規則。</p>
+      ${switches("votes", "選舉、罷免、公民投票")}
+      <details><summary>公投的創制與複決</summary><p>創制指人民依程序提出某些新制度的立法原則或重大政策。複決指人民依程序就既有法律或重大政策表態。公投提案須符合法定適用範圍。</p></details>
+      <details><summary>區域立委的候選人票和政黨票</summary><p>候選人票決定該選區選出的立委，政黨票用於分配全國不分區及僑居國外國民立委席次。</p></details>
+      <details><summary>公投時程｜教材對照現行規定</summary><p>依 114 年 12 月 3 日修正公布的《公民投票法》第 23 條，公投案公告成立後，應在三個月起至六個月內舉行。這段期間有全國性選舉時，應同日舉行。115 年公告可用來核對這項規定如何運作。</p>
+      ${sourceLinks("scheduling")}</details>
+      ${sourceLinks("election", "electionDay")}
+    </section>
+    <section class="panel inquiry-panel">
+      <h2>讀開票表，驗算第 22 案的兩道門檻</h2>
+      <p>這是有關能源政策的全國性公投。請先用表格判斷有效同意票是否較多，再檢查是否達全體投票權人的四分之一。</p>
+      ${resultTable()}
+      <details><summary>核對中選會公告結果</summary><p>中選會於 115 年 12 月 4 日公告通過。有效同意票多於不同意票，且占全體投票權人 37.17%，兩道門檻都符合。這些數字可驗證投票結果。要判斷政策的實際影響，還須其他資料。</p></details>
+      <details><summary>比較課本第 17 案</summary><p>課本第 198 頁以公投第 17 案為例。該案同意票占有效票 47.16%，少於不同意票，因此第一道門檻就未達成。兩案比較時，可留意「有效票」和「全體投票權人」是不同的分母。</p></details>
+      <form data-referendum>
+        <fieldset>
+          <legend>公投模擬器｜換一組數字試試看</legend>
+          <p>可以改動票數，也可以把上表的資料帶入，核對自己的推理。</p>
+          <div class="vote-inputs">
+            <label>投票權人總數<input name="total" type="number" min="1" max="100000000" step="1" value="1000" required></label>
+            <label>有效同意票<input name="yes" type="number" min="0" max="100000000" step="1" value="240" required></label>
+            <label>有效不同意票<input name="no" type="number" min="0" max="100000000" step="1" value="200" required></label>
+          </div>
+        </fieldset>
+        <div class="actions calculation-actions">
+          <button class="button" type="submit">判斷是否通過</button>
+          <button class="button outline" type="button" data-vote-example>帶入第 22 案資料</button>
+        </div>
+        <div class="feedback" id="vote-result" role="status" tabindex="-1"></div>
+      </form>
+      ${sourceLinks("results", "law")}
+    </section>
+    <section class="panel">
+      <h2>公平投票的四個檢查問題</h2>
+      ${switches("fairness", "普通、平等、直接、無記名")}
+      <p class="notes">從候選人登記、政見發表，到投票、開票及公告結果，每一步都有規則。選民可以查對政見與來源，拒絕利益交換，行使自己的判斷。</p>
+      <p class="source">L06 第 199–206 頁 · 《中華民國憲法》第 129 條</p>
+    </section>
+    ${organizer("fairness")}`;
+
+  return `
+    <section class="panel">
+      <h2>還沒有投票權，也能參與哪些公共事務？</h2>
+      <p>國中生可以查證資訊、參與學校討論、向機關提出意見，也能留意地方說明會的參與方式。依目標選管道，讓建議送到有權評估的地方。課本中還介紹集會遊行、政黨活動與參選等依法參與的方式。</p>
+      ${table("從問題找合適的參與管道", ["我想做什麼？", "可以怎麼做？", "可準備的證據"], [
+        ["改善校內接送動線", "透過班會、學生代表或學校的意見管道反映", "動線簡圖、使用時段與學生經驗"],
+        ["建議調整校外縣管道路", "由學校彙整或向道路管理機關提出建議，也可參與相關說明會", "位置、現場紀錄與不同用路人的需求"],
+        ["了解工程預算與後續", "查主管機關的公開資料，也可向議員反映監督重點", "公告日期、計畫範圍和可追蹤的指標"]
+      ])}
+      <p class="source">L06 第 196、201、207 頁</p>
+    </section>
+    <section class="panel">
+      <h2>模擬通學路口｜先讀圖，再聽各方需求</h2>
+      <p>課堂模擬情境設定校外是縣管道路。放學時學生與接送車交會，店家也需要卸貨。點選地圖上的位置，再聽不同角色的看法。</p>
+      ${streetSketch()}
+      ${switches("voices", "通學路口的各方觀點")}
+    </section>
+    ${actionPlan()}`;
+}
+
+function checkReferendum(form) {
+  const fields = new FormData(form);
+  const counts = ["total", "yes", "no"].map(name => {
+    const value = fields.get(name);
+    return typeof value === "string" && value.trim() ? Number(value) : NaN;
+  });
+  const [total, yes, no] = counts;
+  const feedback = document.getElementById("vote-result");
+  if (counts.some(count => !Number.isInteger(count) || count < 0 || count > 100000000)
+      || total === 0 || yes + no > total) {
+    feedback.className = "feedback try";
+    feedback.textContent = "請確認投票權人總數至少為 1，且有效同意票與不同意票的合計沒有超過投票權人總數。";
+  } else {
+    const threshold = Math.ceil(total / 4);
+    const first = yes > no;
+    const second = yes >= threshold;
+    feedback.className = `feedback ${first && second ? "good" : "try"}`;
+    feedback.innerHTML = `<strong>${first && second ? "兩項都達成，本案通過。" : "本案未通過。"}</strong>
+      <p>同意票多於不同意票：${first ? "符合" : "未符合"}（${numberText.format(yes)} 票對 ${numberText.format(no)} 票）。</p>
+      <p>同意票達全體投票權人四分之一：${second ? "符合" : "未符合"}（至少 ${numberText.format(threshold)} 票，實得 ${numberText.format(yes)} 票）。</p>`;
+  }
+  feedback.focus();
+}
+
+function optionsHtml(options, selected = null, correct = null) {
+  return options.map((label, i) => {
+    const answered = selected !== null;
+    const state = answered && i === correct ? " correct"
+      : answered && i === selected ? " incorrect" : "";
+    return `<label class="option${state}"><input type="radio" name="answer" value="${i}" required${i === selected ? " checked" : ""}${answered ? " disabled" : ""}>
+      <span><strong>${optionLetters[i]}.</strong> ${label}</span></label>`;
+  }).join("");
+}
+
+function showStation(index) {
+  const station = stations[index];
+  const [question, options] = checkpoints[index];
+  const finished = index < data.completed.length;
+  const next = index === stations.length - 1 ? "#quiz" : stationUrl(index + 1);
+  const nextLabel = index === stations.length - 1 ? "前往 25 題檢核" : `前往第 ${index + 2} 站`;
+  const lesson = `<header class="lesson-head">
+    <p class="kicker">第 ${index + 1} 站 · ${station.stage} · ${station.concept}</p>
+    <h1>${station.title}</h1><p>${station.summary}</p>
+  </header>
+  ${showLessonContent(index)}
+  <section class="panel">
+    <h2>過站練習</h2>
+    <form data-check="${index}">
+      <fieldset><legend>${question}</legend><div class="options">${optionsHtml(options)}</div></fieldset>
+      <div class="feedback" id="checkpoint-feedback" role="status" tabindex="-1"></div>
+      <div class="actions">
+        <button type="submit" class="button outline">核對答案</button>
+        ${finished ? `<a class="button" href="${next}">${nextLabel}</a>` :
+          `<button type="button" class="button" data-finish="${index}" disabled>完成本站並${nextLabel}</button>`}
+      </div>
+    </form>
+  </section>`;
+  return layout(index, lesson);
+}
+
+function showQuizLocked() {
+  return layout("quiz", `<header class="lesson-head"><p class="kicker">學後檢核</p><h1>完成四站，開啟 25 題</h1><p>接著完成第 ${data.completed.length + 1} 站，就能繼續下一步。</p></header>
+    <section class="panel"><a class="button" href="${stationUrl(data.completed.length)}">前往第 ${data.completed.length + 1} 站</a></section>`);
+}
+
+function showQuiz() {
+  if (data.completed.length < stations.length) return showQuizLocked();
+  if (data.answers.length === quiz.length && submittedQuestion === null) return showResults();
+  const index = submittedQuestion ?? data.answers.length;
+  const [, question, options, correct, explanation, source] = quiz[index];
+  const evidence = quizEvidence(index);
+  const answered = submittedQuestion !== null;
+  const selected = answered ? data.answers[index] : null;
+  const feedback = answered ? `<div class="feedback ${selected === correct ? "good" : "try"}" id="quiz-feedback" tabindex="-1">
+    <strong>${selected === correct ? "答對了！" : `答錯了。正確答案是 ${optionLetters[correct]}. ${options[correct]}`}</strong>
+    <p>${explanation}</p><p class="source">複習線索 · ${source}</p></div>` : "";
+
+  return layout("quiz", `<header class="lesson-head"><p class="kicker">四站學習完成</p><h1>學後檢核</h1><p>每題 4 分。選好並送出後，閱讀解析再進入下一題。</p></header>
+    <section class="panel">
+      <div class="quiz-meta"><strong>第 ${index + 1}／${quiz.length} 題</strong><span class="source">${skillBands[quizSkills[index]]}</span></div>
+      <progress class="quiz-progress" value="${data.answers.length}" max="${quiz.length}" aria-label="作答進度"></progress>
+      ${evidence ? `<div class="quiz-evidence"><h2>題目資料</h2>${evidence}</div>` : ""}
+      <form data-quiz="${index}">
+        <fieldset><legend id="quiz-question" tabindex="-1">${question}</legend><div class="options">${optionsHtml(options, selected, correct)}</div></fieldset>
+        ${feedback}
+        <div class="actions">${answered
+          ? `<button type="button" class="button" id="next-question">${index === quiz.length - 1 ? "看成績與複習提醒" : "下一題"}</button>`
+          : '<button type="submit" class="button">送出答案</button>'}
+        </div>
+      </form>
+    </section>`);
+}
+
+function showResults() {
+  const correctTotal = quiz.filter((item, i) => item[3] === data.answers[i]).length;
+  const categories = stations.map((station, n) => {
+    const items = quiz.map((item, i) => ({ item, i })).filter(({ item }) => item[0] === n);
+    const good = items.filter(({ item, i }) => item[3] === data.answers[i]).length;
+    return `<li><div><a href="${stationUrl(n)}">${station.short}</a><strong>${good}／${items.length}</strong></div>
+      <progress value="${good}" max="${items.length}" aria-label="${station.short}答對題數"></progress></li>`;
+  }).join("");
+  const abilities = skillBands.map((label, group) => {
+    const indices = quizSkills.flatMap((skill, i) => skill === group ? [i] : []);
+    const correct = indices.filter(i => quiz[i][3] === data.answers[i]).length;
+    return [label, String(indices.length), String(correct)];
+  });
+  const corrections = quiz.map(([station, question, options, correct, explanation, source], i) => {
+    const picked = data.answers[i];
+    if (picked === correct) return "";
+    return `<details><summary>第 ${i + 1} 題 · ${question}</summary>
+      <p>你的答案：${optionLetters[picked]}. ${options[picked]}</p>
+      <p><strong>正確答案：${optionLetters[correct]}. ${options[correct]}</strong></p>
+      <p>${explanation}</p><p class="source">${source} · <a href="${stationUrl(station)}">回第 ${station + 1} 站複習</a></p></details>`;
+  }).join("");
+
+  return layout("quiz", `<header class="lesson-head"><p class="kicker">已作答 ${quiz.length} 題</p><h1>你的學習結果</h1>
+      <p class="score"><strong>${correctTotal * 4}</strong><small>分／100 分</small></p><p>答對 ${correctTotal}／${quiz.length} 題。</p></header>
+    <section class="panel"><h2>各主題答對題數</h2><p>點主題名稱可以回該站複習。</p><ul class="result-bars">${categories}</ul></section>
+    <section class="panel">${table("各項能力表現", ["能力", "題數", "答對"], abilities)}</section>
+    <section class="panel quiz-review"><h2>錯題回顧</h2>
+      ${corrections || "<p>全部答對。試著向同學說明一項公共問題該找哪個機關，以及國中生可以如何參與。</p>"}
+      <div class="actions"><a class="button outline" href="#home">回到自學首頁</a><button class="button" type="button" id="restart-quiz">重新作答 25 題</button></div>
+    </section>`);
+}
+
+function render(focus = false) {
+  const hash = location.hash;
+  const match = hash.match(/^#station-([1-4])$/);
+  const index = match ? Number(match[1]) - 1 : null;
+  if (index !== null && index > data.completed.length) {
+    location.replace(stationUrl(data.completed.length));
+    return;
+  }
+  root.innerHTML = index !== null ? showStation(index) : hash === "#quiz" ? showQuiz() : showHome();
+  if (focus) {
+    window.scrollTo(0, 0);
+    root.focus({ preventScroll: true });
+  }
+}
+
+function focusOn(id) {
+  document.getElementById(id)?.focus();
+}
+
+root.addEventListener("click", event => {
+  const mapTarget = event.target.closest("[data-place]");
+  const atlas = event.target.closest("[data-map]");
+  if (atlas && mapTarget) {
+    selectPlace(atlas, mapTarget.dataset.place);
+    return;
+  }
+  const button = event.target.closest("button");
+  if (!button) return;
+  const view = button.dataset.view;
+  if (view) {
+    const group = button.closest(".switcher");
+    group.querySelector('[aria-pressed="true"]').setAttribute("aria-pressed", "false");
+    button.setAttribute("aria-pressed", "true");
+    const index = Number(button.dataset.index);
+    document.getElementById(`read-${view}`).innerHTML = reading(lessonViews[view][index]);
+  }
+  if (atlas && button.hasAttribute("data-map-layer")) {
+    const layer = button.dataset.mapLayer;
+    atlas.dataset.map = layer;
+    for (const option of atlas.querySelectorAll("[data-map-layer]")) {
+      option.setAttribute("aria-pressed", String(option === button));
+    }
+    atlas.querySelector(".map-body").innerHTML = mapBody(layer);
+  }
+  if (button.hasAttribute("data-sketch-point")) {
+    const sketch = button.closest("[data-sketch]");
+    data.sketch = Number(button.dataset.sketchPoint);
+    for (const point of sketch.querySelectorAll("[data-sketch-point]")) {
+      point.setAttribute("aria-pressed", String(point === button));
+    }
+    sketch.querySelector(".sketch-result").textContent = evidenceCards[data.sketch][1];
+    saveProgress();
+  }
+  if (button.hasAttribute("data-vote-example")) {
+    for (const [key, value] of Object.entries(officialVotes)) {
+      button.form.elements.namedItem(key).value = value;
+    }
+    document.getElementById("vote-result").textContent = "";
+  }
+  if (button.hasAttribute("data-finish") && !button.disabled) {
+    const index = Number(button.dataset.finish);
+    if (index === data.completed.length) {
+      data.completed.push(index);
+      saveProgress();
+      location.hash = index === stations.length - 1 ? "#quiz" : stationUrl(index + 1);
+    }
+  }
+  if (button.id === "next-question") {
+    submittedQuestion = null;
+    render();
+    if (data.answers.length < quiz.length) {
+      document.getElementById("quiz-question").scrollIntoView({ block: "center" });
+      focusOn("quiz-question");
+    }
+    else {
+      window.scrollTo(0, 0);
+      root.focus({ preventScroll: true });
+    }
+  }
+  if (button.id === "restart-quiz") {
+    data.answers = [];
+    submittedQuestion = null;
+    saveProgress();
+    render(true);
+  }
+});
+
+root.addEventListener("input", event => {
+  const field = event.target;
+  if (field.hasAttribute("data-plan-field")) {
+    field.setCustomValidity("");
+    data.plan[Number(field.dataset.planField)] = field.value;
+    saveProgress();
+  }
+  if (field.form?.hasAttribute("data-referendum")) document.getElementById("vote-result").textContent = "";
+});
+
+root.addEventListener("change", event => {
+  const field = event.target;
+  if (field.tagName !== "SELECT" || !field.form?.dataset.organizer) return;
+  const form = field.form;
+  data.organizers[form.dataset.organizer] = Array.from(form.querySelectorAll("select"), select =>
+    select.value === "" ? null : Number(select.value));
+  field.closest("li").querySelector(".cell-feedback").textContent = "";
+  form.querySelector(".feedback").textContent = "";
+  saveProgress();
+});
+
+root.addEventListener("submit", event => {
+  event.preventDefault();
+  const form = event.target;
+  if (form.dataset.organizer) return checkOrganizer(form);
+  if (form.hasAttribute("data-plan")) {
+    const fields = Array.from(form.querySelectorAll("textarea"));
+    const empty = fields.find(field => !field.value.trim());
+    if (empty) {
+      empty.setCustomValidity("請寫下這一欄的想法。");
+      empty.reportValidity();
+      return;
+    }
+    data.plan = fields.map(field => field.value);
+    saveProgress();
+    const feedback = form.querySelector(".feedback");
+    feedback.className = "feedback good";
+    feedback.innerHTML = `<strong>已儲存。用這四點檢核自己的提案。</strong>
+      <ul><li>我的證據可指出位置、時段或數量。</li><li>我的方案回應至少兩種人的需求。</li>
+      <li>我選了有權處理的機關和合適的管道。</li><li>我寫出改善後可以比較的指標。</li></ul>`;
+    feedback.focus();
+    return;
+  }
+  if (form.hasAttribute("data-referendum")) {
+    checkReferendum(form);
+    return;
+  }
+  const submitted = new FormData(form).get("answer");
+  if (submitted === null) return;
+  const selected = Number(submitted);
+  if (form.hasAttribute("data-check")) {
+    const station = Number(form.dataset.check);
+    const [, , correct, explanation] = checkpoints[station];
+    const feedback = document.getElementById("checkpoint-feedback");
+    const isCorrect = selected === correct;
+    feedback.className = `feedback ${isCorrect ? "good" : "try"}`;
+    feedback.innerHTML = `<strong>${isCorrect ? "答對了，可以前往下一步。" : "再試一次，先看這個線索。"}</strong><p>${explanation}</p>`;
+    const next = form.querySelector("[data-finish]");
+    if (next) next.disabled = !isCorrect;
+    feedback.focus();
+  }
+  if (form.hasAttribute("data-quiz") && submittedQuestion === null) {
+    const index = Number(form.dataset.quiz);
+    if (index !== data.answers.length) return;
+    data.answers.push(selected);
+    submittedQuestion = index;
+    saveProgress();
+    render();
+    focusOn("quiz-feedback");
+  }
+});
+
+window.addEventListener("hashchange", () => {
+  if (location.hash === "#main") {
+    root.focus();
+    return;
+  }
+  render(true);
+});
+render();
+
+</script>
+</body>
+</html>
